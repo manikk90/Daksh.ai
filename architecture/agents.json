@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-07",
+  "updated_on": "2026-11-30",
   "root_agent_id": "daksh-brain",
   "human_authority": "user",
   "status": "architecture specification with existing repository skill references; not a running agent fleet",
@@ -247,7 +247,7 @@
         "screenplay and exact dialogue"
       ],
       "must_preserve": [
-        "legacy Writer dossier is reconstructed; AI-film writer is a distinct pinned source, not recovery of that original",
+        "Current canonical Writer is reconstructed; the lost original remains unrecovered and AI-film Writer is distinct.",
         "approved wording and reveal timing",
         "screenplay dialogue is not moved under the video-prompt-only rule",
         "AI-film newly authored scripts require independent critique and explicit owner approval before media work"
@@ -262,6 +262,7 @@
         "dialogue and scene IDs preserved"
       ],
       "skill_paths": [
+        "skills/ai-writer/SKILL.md",
         "modules/ai-film/skills/ai-writer/SKILL.md",
         "modules/ai-film/skills/screenplay-breakdown/SKILL.md"
       ],
@@ -314,6 +315,8 @@
         "media claims require actual inspection"
       ],
       "skill_paths": [
+        "skills/filmmaking-grammar/SKILL.md",
+        "skills/ai-art-direction/SKILL.md",
         "skills/ai-native-director/SKILL.md",
         "modules/ai-film/.claude/skills/mann-edit/SKILL.md",
         "modules/ai-film/.claude/skills/mann-style-lab/SKILL.md",
@@ -1323,6 +1326,70 @@
       ],
       "execution_status": "specified role; instantiate only through current available runtime",
       "contract": "agents/contracts/ai-consultant.md"
+    },
+    {
+      "id": "art-director",
+      "label": "AI Art Direction",
+      "kind": "specialist",
+      "parent": "daksh-brain",
+      "mission": "Design story-led visual worlds, materials, palette and composition/light meaning.",
+      "inputs": [
+        "Current source/version, requested artifact, approved references and scoped locks"
+      ],
+      "owns": [
+        "Relevant source procedure and scoped handoff"
+      ],
+      "must_preserve": [
+        "Exact words/tags/identities, approved geometry/light and user scope"
+      ],
+      "outputs": [
+        "Requested task-local result, evidence and pending review domains"
+      ],
+      "done_checks": [
+        "Artifact and affected constraints checked; no inferred media approval"
+      ],
+      "skill_paths": [
+        "skills/ai-art-direction/SKILL.md"
+      ],
+      "external_domains": [],
+      "write_scope": "Assigned task-local drafts; canonical merge belongs to Daksh Brain.",
+      "escalate_when": [
+        "Essential source missing or same-scope conflict"
+      ],
+      "execution_status": "Source available; instantiate through current authorized runtime only.",
+      "contract": "agents/contracts/art-director.md"
+    },
+    {
+      "id": "film-grammar",
+      "label": "Filmmaking Grammar",
+      "kind": "specialist",
+      "parent": "daksh-brain",
+      "mission": "Review drama, POV, perception, continuity, coverage, sound and timing.",
+      "inputs": [
+        "Current source/version, requested artifact, approved references and scoped locks"
+      ],
+      "owns": [
+        "Relevant source procedure and scoped handoff"
+      ],
+      "must_preserve": [
+        "Exact words/tags/identities, approved geometry/light and user scope"
+      ],
+      "outputs": [
+        "Requested task-local result, evidence and pending review domains"
+      ],
+      "done_checks": [
+        "Artifact and affected constraints checked; no inferred media approval"
+      ],
+      "skill_paths": [
+        "skills/filmmaking-grammar/SKILL.md"
+      ],
+      "external_domains": [],
+      "write_scope": "Assigned task-local drafts; canonical merge belongs to Daksh Brain.",
+      "escalate_when": [
+        "Essential source missing or same-scope conflict"
+      ],
+      "execution_status": "Source available; instantiate through current authorized runtime only.",
+      "contract": "agents/contracts/film-grammar.md"
     }
   ]
 }

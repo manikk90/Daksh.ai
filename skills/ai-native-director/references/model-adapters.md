@@ -20,7 +20,13 @@ Exact @tags are production identifiers, not universally recognized model tokens.
 
 Keep supported negative constraints separate where the tool exposes such a field. For models discouraging negatives, express a positive state (locked camera; statue remains supported; gaze stays unfocused) instead. Never invent a negative_prompt parameter.
 
+## Critical-control routing
+
+For current model, version and surface classify each output requirement as actual setting, prompt cue, post control or pending. Do not equate requested seconds, anchors, seed, lens, aspect ratio, resolution or exact Hindi lip-sync with measured output. Preserve the approved production binding and change one material input per controlled comparison. Read [field manual sections 4–5](ai-filmmaking-field-manual.md#4-compile-the-smallest-prompt-that-preserves-the-shot) for compilation and recovery.
+
 ## Verified guidance sources
+
+Rechecked 2026-11-24: [Runway Gen-4.5](https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5) distinguishes Web T2V/I2V and motion-first I2V; [Google Cloud Veo first/last frame](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-first-and-last-frames) documents roles on eligible models. Do not transfer either surface's support to STAGE or use examples as local benchmark evidence.
 
 Checked 2026-10-14 (Asia/Kolkata); recheck capability details on use:
 - Runway Gen-4 Video Prompting Guide: https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide — motion-centric I2V, concise positive phrasing, one element per iteration.

@@ -24,6 +24,40 @@ def nonempty(value):
     return isinstance(value, str) and bool(value.strip())
 
 
+REFERENCE_TRANSFERS = {
+    "face_identity": {"facial_identity"},
+    "garment": {"wardrobe", "garment_details"},
+    "palette": {"palette"},
+    "location": {"location", "geography"},
+    "prop": {"prop_design"},
+    "composition": {"crop", "camera", "blocking", "pose"},
+    "opening_frame": {"crop", "camera", "blocking", "pose", "lighting", "wardrobe", "visible_inventory"},
+    "final_frame": {"crop", "camera", "blocking", "pose", "lighting", "wardrobe", "visible_inventory"},
+}
+
+
+def validate_reference_transfer(binding: dict[str, object]) -> None:
+    """Check optional declared source-role boundaries, not actual pixels/tool inputs."""
+    fields = {"reference_role", "transfer_fields", "input_slot"}
+    if not fields.intersection(binding):
+        return
+    role = binding.get("reference_role")
+    require(isinstance(role, str) and role in REFERENCE_TRANSFERS, "Unknown reference_role")
+    transfers = binding.get("transfer_fields")
+    require(isinstance(transfers, list) and bool(transfers)
+            and all(isinstance(item, str) for item in transfers),
+            "Reference transfer_fields must be a nonempty string list")
+    require(len(transfers) == len(set(transfers)), "Duplicate reference transfer_fields")
+    require(set(transfers).issubset(REFERENCE_TRANSFERS[role]),
+            f"Reference transfer exceeds {role} scope")
+    if role in {"opening_frame", "final_frame"}:
+        require(binding.get("input_slot") == role,
+                f"Endpoint role must retain its {role} input slot")
+    else:
+        require(binding.get("input_slot") in {None, "reference"},
+                "A non-endpoint reference cannot claim an endpoint input slot")
+
+
 def validate(data, run_id, scene_version, artifact_id, required_domains=()):
     require(isinstance(data, dict), "Handoff must be an object")
     for key, expected in [("run_id", run_id), ("scene_version", scene_version),
@@ -83,6 +117,7 @@ def validate(data, run_id, scene_version, artifact_id, required_domains=()):
             require(isinstance(bindings, list), f"Input bindings required for {sid}")
             for binding in bindings:
                 require(isinstance(binding, dict), "Input binding must be an object")
+                validate_reference_transfer(binding)
                 eid = binding.get("entity_id")
                 require(eid in eids and nonempty(binding.get("asset_id"))
                         and binding["asset_id"] == register[eid].get("asset_id"),
@@ -93,6 +128,7 @@ def validate(data, run_id, scene_version, artifact_id, required_domains=()):
             require(isinstance(proposed, list), f"Proposed bindings must be a list in {sid}")
             for binding in proposed:
                 require(isinstance(binding, dict), "Proposed binding must be an object")
+                validate_reference_transfer(binding)
                 eid = binding.get("entity_id")
                 require(eid in eids and nonempty(binding.get("asset_id"))
                         and binding["asset_id"] == register[eid].get("asset_id"),

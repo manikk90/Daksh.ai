@@ -7,7 +7,7 @@ description: 'Run AI Fashion Campaigner, mapped to the fashion-campaign-director
 
 **Agent name:** AI Fashion Campaigner. **Mapped skill ID:** `fashion-campaign-director`.
 
-Read [Manik integration](references/manik-integration.md) with this workflow before acting. It defines reference/identity/product locks, scoped exceptions, specialist handoffs and the update policy. Current explicit user instructions and strict references override generic scene-density, outfit-variation and no-logo defaults below.
+Read [Manik integration](references/manik-integration.md) with this workflow before acting. It defines reference/identity/product locks, scoped exceptions, specialist handoffs and the update policy. Current explicit user instructions and strict references override generic scene-density, outfit-variation and no-logo defaults below. For multiple source roles or outputs use its optional campaign source/output contract; keep source transfer permissions, requested count and observed delivery evidence explicit.
 
 **Evidence note:** The original study and test claims retained below and in the references are source-supplied and unverified. They are not research or model tests conducted during this import.
 # AI Fashion Campaigner

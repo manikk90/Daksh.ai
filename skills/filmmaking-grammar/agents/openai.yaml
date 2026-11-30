@@ -1,0 +1,14 @@
+interface:
+  display_name: Film Grammar and Continuity
+  short_description: Scene drama, continuity, editorial and sound checks
+  default_prompt: Use $filmmaking-grammar to plan scene meaning, POV, continuity,
+    editable coverage and sound, then check the requested artifact.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

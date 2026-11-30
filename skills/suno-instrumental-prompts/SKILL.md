@@ -49,8 +49,8 @@ Combine categories when the scene demands it, such as devotional tragedy or sacr
 - Do not imitate a living artist. Translate references into musical attributes instead.
 - Preserve explicit must-use instruments, tempo, raga, mood, and exclusions. When revising, retain unaffected constraints and change only the requested dimensions.
 
+For a requested duration, retain it as a target in the musical brief; do not claim the prompt or lyric-free structure proves elapsed runtime. For a substantial timed cue, use AI Music Director's optional duration-contract audit and actual file measurement when available. Keep this helper's output to one Styles block and its no-voice contract; a vocal/humming revision belongs to Music Director's vocal route.
+
+Source/scope: current8November capability request plus supplied4November emotional-map duration correction. Example: a240-second target stays pending until actual measurement; boundary: unrelated cues do not inherit4minutes and instrumental-only cannot gain humming. Validation: helper structure and source/text boundary checks only; audio duration/quality not tested.
+
 Before answering, silently verify: paste-ready, instrumental constraint present, emotional arc audible in the structure, instrumentation coherent, dynamics and mix useful, exclusions concise, and character count compliant.
-
-## 2 November 2026 Suno compatibility note
-
-Suno's current release notes list v6/v6-wild/v6-mini and a Suno MCP beta. This helper still outputs one compact Styles-field instrumental prompt, normally within Manik's 800-character preference. Do not auto-run MCP, spend credits or expand the prompt merely because newer Suno routes exist. If execution is requested, verify current connector/account/model access first.

@@ -1,0 +1,15 @@
+interface:
+  display_name: AI Writer
+  short_description: High-end writing, rewriting, screenplay, dialogue, long-form,
+    source-bound and commercial copy with anti-slop editing.
+  default_prompt: Write or rewrite the requested piece with strong voice, precise
+    detail, source fidelity, and no filler.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

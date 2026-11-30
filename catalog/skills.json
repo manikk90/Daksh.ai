@@ -13,23 +13,26 @@
     "bodies_copied": false,
     "credentials_included": false,
     "version_semantics": "Each canonical source file is a record; separate installed versions are separate records.",
-    "availability_semantics": "A recorded skill is not an authorized, installed-in-repository, connected, or tested runtime capability."
+    "availability_semantics": "A recorded skill is not an authorized, installed-in-repository, connected, or tested runtime capability.",
+    "refresh_semantics": "Custom repository sources refreshed; external/session snapshot retains original dates."
   },
   "counts": {
-    "canonical_readable_skills": 669,
-    "source_file_aliases": 669,
+    "canonical_readable_skills": 673,
+    "source_file_aliases": 673,
     "session_listed": 390,
     "session_listed_policy_disabled": 4,
-    "repository_skill_sources": 11,
+    "repository_skill_sources": 15,
     "repository_external_dependencies": 0,
     "disk_inventory_only": 268,
     "by_source_kind": {
       "plugin_skill": 611,
-      "repository_skill": 11,
+      "repository_skill": 15,
       "system_skill": 5,
       "user_installed_skill": 42
     },
     "by_owner_agent_id": {
+      "ai-consultant": 1,
+      "art-director": 1,
       "brain-evals": 1,
       "business-strategy": 2,
       "capability-operator": 15,
@@ -40,6 +43,7 @@
       "dubbing-director": 2,
       "engineering": 207,
       "fashion-campaigner": 1,
+      "film-grammar": 1,
       "finance": 18,
       "independent-qc": 14,
       "knowledge": 19,
@@ -55,7 +59,7 @@
       "socials": 10,
       "suno-helper": 1,
       "support": 7,
-      "writer": 5
+      "writer": 6
     },
     "by_provider": {
       "claude-cowork": 144,
@@ -66,7 +70,7 @@
       "openai-curated": 11,
       "openai-curated-remote": 72,
       "openai-primary-runtime": 6,
-      "repository": 11,
+      "repository": 15,
       "system-skills": 5
     }
   },
@@ -23493,7 +23497,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-76ec577492c09433",
@@ -23507,8 +23512,8 @@
       "provider": "repository",
       "package": null,
       "version": null,
-      "description": "Design consistent AI film locations and four-view prop photo references; run an AI Location Agent that understands context, researches setting, approves a plan, finalizes one master image, and builds connected locations. Use for location agent, location research/planning, location ke angles, environment continuity, 3D blueprints, reverse views, attached interiors/exteriors, prop sheets, props ke 4 views and grey-background object turnarounds. Preserve exact asset/tag mapping, shared spatial layout, camera references, 360 views and QC. Learn from scoped corrections and tested periodic research; coordinate with AI Native Director.",
-      "metadata_sha256": "3bfb534147ea4224b3caf624629504427a1e0bafee9b88980f1f6f6e172cc590",
+      "description": "Design consistent AI film locations and four-view prop photo references; run an AI Location Agent that understands context, researches setting, approves a plan, finalizes one master image, and builds connected locations. Use for location agent, location research/planning, location ke angles, environment continuity, village and town master plans, large-scale settlement layouts, 3D blueprints, reverse views, attached interiors/exteriors, prop sheets, props ke 4 views and grey-background object turnarounds. Preserve exact asset/tag mapping, shared spatial layout, camera references, 360 views and QC. Learn from scoped corrections and tested periodic research; coordinate with AI Native Director.",
+      "metadata_sha256": "3bf4542566a78cfa6c0faa224ef683ad2a10a053d1128bd8c9e7730d7d73a46a",
       "domain": "locations",
       "owner_agent_id": "location-director",
       "secondary_owner_agent_ids": [
@@ -23531,7 +23536,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-8f45b078895a463c",
@@ -23569,7 +23575,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-2fc8821182404aed",
@@ -23583,8 +23590,8 @@
       "provider": "repository",
       "package": null,
       "version": null,
-      "description": "Direct AI films from screenplay and context: select camera, story-led composition and focus using a 26-pattern reference library; develop identity-consistent cast and costume reference sheets; direct dialogue, acting, body movement and special actions; choose storyboard instants and compile image/video prompts. Coordinate reference/tag mapping and independent QC with continuity, sound and editing. Learn from saved scoped user corrections and verified, tested periodic research. Use for cast design, character/costume sheets, turnarounds, scene/panel planning, creative camera suggestions, performance direction, storyboard generation, video prompts, revisions, coverage review and Director research/learning, especially Laddu Gopal.",
-      "metadata_sha256": "f7903f0c4c4d3f291c2d337afde3e8afccff66232732e5504c9ea19c0e28d892",
+      "description": "Direct AI films from screenplay and context: select camera, story-led composition and focus using a 26-pattern reference library; develop identity-consistent cast and costume reference sheets; direct dialogue, acting, body movement and special actions; choose storyboard instants and compile image/video prompts. Coordinate reference/tag mapping and independent QC with continuity, sound and editing. Learn from saved scoped user corrections and verified, tested periodic research. Use for cast design, character/costume sheets, turnarounds, scene/panel planning, creative camera suggestions, performance direction, storyboard generation, video prompts, full composition revisions with fx, coverage review and Director research/learning, especially Laddu Gopal.",
+      "metadata_sha256": "544b0de87ecf911de71380e728a9bf910077dea8166b963092273283967e3ea6",
       "domain": "filmmaking",
       "owner_agent_id": "native-director",
       "secondary_owner_agent_ids": [
@@ -23607,7 +23614,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-d409bb659e3f166a",
@@ -23645,7 +23653,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-eb4e61cabf143f8a",
@@ -23683,7 +23692,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-548a660dab1172c9",
@@ -23718,7 +23728,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-cd449a3fbb9bca84",
@@ -23756,7 +23767,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-a856a7c78a37ef5f",
@@ -23794,7 +23806,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-1b27e3e8d07b87d9",
@@ -23832,7 +23845,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-083addfa6cef4194",
@@ -23870,7 +23884,8 @@
       "session_manifest_key": null,
       "redistribution": "existing_repository_source; upstream terms still apply",
       "upstream_license_review_required": false,
-      "reconstruction_status": "existing_source_metadata"
+      "reconstruction_status": "existing_source_metadata",
+      "repository_source_checked_on": "2026-11-30"
     },
     {
       "id": "skill-8299ea649943737a",
@@ -25686,8 +25701,165 @@
       "redistribution": "metadata_only; install from licensed upstream source",
       "upstream_license_review_required": true,
       "reconstruction_status": "existing_source_metadata"
+    },
+    {
+      "id": "skill-3a40555d47cf014a",
+      "name": "ai-art-direction",
+      "qualified_name": "ai-art-direction",
+      "source_kind": "repository_skill",
+      "source_locator": "repository/skills/ai-art-direction/SKILL.md",
+      "source_aliases": [
+        "repository/skills/ai-art-direction/SKILL.md"
+      ],
+      "provider": "repository",
+      "package": null,
+      "version": "2026.11.30.1",
+      "description": "Develop story-led art direction for films, AI images/video, storyboards, locations, characters, posters and campaigns. Use for art-direction briefs, visual concepts, reference analysis, production design, colour/material palettes, set dressing, props, costume-world relationships, composition/lighting exploration, visual metaphors, style systems and art-direction QC. Select techniques by intended meaning; preserve approved identity, exact tags, spatial continuity and strict frame locks; compile only frame-relevant information. Includes 40 technique cards, sourced cases, operational rules and worked good/bad examples.",
+      "metadata_sha256": "a82c1c27d68217f1e780d367e114802196c35e62b0dd8156288531b79c9753e5",
+      "domain": "filmmaking",
+      "owner_agent_id": "art-director",
+      "secondary_owner_agent_ids": [
+        "daksh-brain",
+        "independent-qc"
+      ],
+      "ownership_basis": "curated_name_mapping",
+      "metadata": {},
+      "metadata_warning": null,
+      "availability": {
+        "on_disk_readable": true,
+        "session_listed": false,
+        "policy_disabled": false,
+        "repository_present": true,
+        "runtime_verified": false,
+        "credentials_verified": false,
+        "adapter_required": true,
+        "activation": "repository_source_requires_adapter"
+      },
+      "session_manifest_key": null,
+      "redistribution": "user-authorized source export with private runtime bindings redacted",
+      "upstream_license_review_required": false,
+      "reconstruction_status": "current_authored_source",
+      "repository_source_checked_on": "2026-11-30"
+    },
+    {
+      "id": "skill-15a98657d7a9d779",
+      "name": "ai-writer",
+      "qualified_name": "ai-writer",
+      "source_kind": "repository_skill",
+      "source_locator": "repository/skills/ai-writer/SKILL.md",
+      "source_aliases": [
+        "repository/skills/ai-writer/SKILL.md"
+      ],
+      "provider": "repository",
+      "package": null,
+      "version": "2026.11.30.1",
+      "description": "General-purpose high-end writing, rewriting, story development, screenplay, dialogue, long-form narrative, essays, reports, speeches, proposals, marketing copy, ads, trailers, UX/product copy, technical writing, adaptation, localization, source-bound writing, and production breakdown. Use when Manik asks AI Writer to write, rewrite, develop, polish, expand, compress, humanize, adapt, translate, structure, critique, or deeply improve text. Optimize for specificity, voice, coherence, emotional truth, source fidelity, and high information density without filler or AI-sounding slop.",
+      "metadata_sha256": "fc804080ecafc9f03e1f52adf289918562eaace31356afdd9f9b0acf283a9c59",
+      "domain": "filmmaking",
+      "owner_agent_id": "writer",
+      "secondary_owner_agent_ids": [
+        "daksh-brain",
+        "independent-qc"
+      ],
+      "ownership_basis": "curated_name_mapping",
+      "metadata": {},
+      "metadata_warning": null,
+      "availability": {
+        "on_disk_readable": true,
+        "session_listed": false,
+        "policy_disabled": false,
+        "repository_present": true,
+        "runtime_verified": false,
+        "credentials_verified": false,
+        "adapter_required": true,
+        "activation": "repository_source_requires_adapter"
+      },
+      "session_manifest_key": null,
+      "redistribution": "user-authorized source export with private runtime bindings redacted",
+      "upstream_license_review_required": false,
+      "reconstruction_status": "reconstructed_in_repository",
+      "repository_source_checked_on": "2026-11-30"
+    },
+    {
+      "id": "skill-66533ae13e71a782",
+      "name": "ai-consultancy",
+      "qualified_name": "ai-consultancy",
+      "source_kind": "repository_skill",
+      "source_locator": "repository/skills/daksh/references/ai-consultant/SKILL.md",
+      "source_aliases": [
+        "repository/skills/daksh/references/ai-consultant/SKILL.md"
+      ],
+      "provider": "repository",
+      "package": null,
+      "version": "2026.11.30.1",
+      "description": "Run Maniik's one-person AI consulting practice: validate offers and pricing, build rights-cleared portfolio samples, draft pitches and quotes, qualify briefs, check private sharing, deliver work, and review paid-pilot traction. Use for AI consulting operations rather than ordinary filmmaking with no client-service context.",
+      "metadata_sha256": "f7f591a505e0fa438ca491b84447f473a8b7ef9b5424cd2ca75b85da771b3390",
+      "domain": "filmmaking",
+      "owner_agent_id": "ai-consultant",
+      "secondary_owner_agent_ids": [
+        "daksh-brain",
+        "independent-qc"
+      ],
+      "ownership_basis": "curated_name_mapping",
+      "metadata": {},
+      "metadata_warning": null,
+      "availability": {
+        "on_disk_readable": true,
+        "session_listed": false,
+        "policy_disabled": false,
+        "repository_present": true,
+        "runtime_verified": false,
+        "credentials_verified": false,
+        "adapter_required": true,
+        "activation": "repository_source_requires_adapter"
+      },
+      "session_manifest_key": null,
+      "redistribution": "user-authorized source export with private runtime bindings redacted",
+      "upstream_license_review_required": false,
+      "reconstruction_status": "current_authored_source",
+      "repository_source_checked_on": "2026-11-30"
+    },
+    {
+      "id": "skill-3433eaf93300b4fd",
+      "name": "filmmaking-grammar",
+      "qualified_name": "filmmaking-grammar",
+      "source_kind": "repository_skill",
+      "source_locator": "repository/skills/filmmaking-grammar/SKILL.md",
+      "source_aliases": [
+        "repository/skills/filmmaking-grammar/SKILL.md"
+      ],
+      "provider": "repository",
+      "package": null,
+      "version": "2026.11.30.1",
+      "description": "Plan and review film scenes using dramaturgy, POV/audience knowledge, mise-en-scene, spatial/action continuity, editorial grammar, coverage priorities, performance progression, optics, lighting/exposure, sound perspective, motifs/grandeur, timed animatics and technical finishing. Use for scene development, substantive shot/storyboard planning, continuity repairs, editability audits, sound/score spotting, previs/animatics and final delivery checks. Preserve approved source, identities, exact tags, world geometry, dialogue and existing production gates. Includes operational rules, examples, handoff fields and a declared-sequence audit helper; text checks never certify generated media.",
+      "metadata_sha256": "7370ae0c12a9b0cd482cdff830a6a1e8e805e01bdd33eedd907fc6e977a9b224",
+      "domain": "filmmaking",
+      "owner_agent_id": "film-grammar",
+      "secondary_owner_agent_ids": [
+        "daksh-brain",
+        "independent-qc"
+      ],
+      "ownership_basis": "curated_name_mapping",
+      "metadata": {},
+      "metadata_warning": null,
+      "availability": {
+        "on_disk_readable": true,
+        "session_listed": false,
+        "policy_disabled": false,
+        "repository_present": true,
+        "runtime_verified": false,
+        "credentials_verified": false,
+        "adapter_required": true,
+        "activation": "repository_source_requires_adapter"
+      },
+      "session_manifest_key": null,
+      "redistribution": "user-authorized source export with private runtime bindings redacted",
+      "upstream_license_review_required": false,
+      "reconstruction_status": "current_authored_source",
+      "repository_source_checked_on": "2026-11-30"
     }
   ],
   "scan_errors": [],
-  "session_manifest_unmatched": []
+  "session_manifest_unmatched": [],
+  "repository_source_refresh_date": "2026-11-30"
 }

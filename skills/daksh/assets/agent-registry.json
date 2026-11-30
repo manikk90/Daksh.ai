@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-11-25",
   "availability": "Resolve from the current skill catalog and tools at invocation. Entries are routing hints, not installed-worker claims.",
   "defaults": {
     "direct_for_microtasks": true,
@@ -161,19 +161,6 @@
       "handoff": "Resolve current availability; sources, platform, voice and image locks. Publishing needs its own authority."
     },
     {
-      "id": "fashion",
-      "kind": "skill",
-      "label": "AI Fashion Campaigner",
-      "skill_name": "fashion-campaign-director",
-      "tasks": [
-        "fashion campaign concept",
-        "editorial styling",
-        "locked visual system",
-        "hero and supporting fashion prompts"
-      ],
-      "handoff": "Strict identity/garment/frame locks; video -> AI Native Director, connected environments/props -> AI Location Director, captions -> AI Socials. Publishing/generation needs separate authority."
-    },
-    {
       "id": "data",
       "kind": "skill",
       "label": "Data Analysis",
@@ -220,7 +207,7 @@
         "Slack/mail work priorities",
         "morning work briefing"
       ],
-      "handoff": "Current user assignments and real due times; distinguish native calendar task/reminder from meeting. Reuse existing verified automation; no sending implied."
+      "handoff": "Source-backed owner, confirmed baseline, per-stage completion evidence and dependencies; latest ChatGPT-only/no-calendar/no-send limits; reuse existing work automations."
     },
     {
       "id": "apps",
@@ -234,6 +221,44 @@
         "explicit communication"
       ],
       "handoff": "Discover only task-needed capability; exact action, authority and verified recipients where applicable."
+    },
+    {
+      "id": "fashion",
+      "kind": "skill",
+      "label": "AI Fashion Campaigner",
+      "skill_name": "fashion-campaign-director",
+      "tasks": [
+        "editorial campaigns",
+        "lookbooks",
+        "product/model reference roles"
+      ],
+      "handoff": "Approved model/product references, face/garment constraints, actual requested shot count and per-shot source/output contract; do not expand into a film pipeline."
+    },
+    {
+      "id": "art_direction",
+      "kind": "skill",
+      "label": "AI Art Direction",
+      "skill_name": "ai-art-direction",
+      "tasks": [
+        "visual world",
+        "material and palette logic",
+        "composition/light meaning",
+        "art-direction QC"
+      ],
+      "handoff": "Approved world/identity, exact tags, frame-local design and no unrequested relighting."
+    },
+    {
+      "id": "film_grammar",
+      "kind": "skill",
+      "label": "Filmmaking Grammar",
+      "skill_name": "filmmaking-grammar",
+      "tasks": [
+        "dramaturgy/POV",
+        "continuity and coverage",
+        "sound and timing",
+        "sequence audit"
+      ],
+      "handoff": "Source/version, perception permissions, beat/state transitions, evidence and pending media checks."
     }
   ]
 }

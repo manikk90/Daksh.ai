@@ -35,6 +35,8 @@ QC each affected prompt against its loaded profile: wrong-character mannerism, g
 
 ## Performance and dialogue contract
 
+Use the [spoken-turn and action rules](direct-a-shot.md) for released prompts. Preserve supplied cues; where the ordinary portable handoff has no supplied cue, supply one from the speaker's intention at the first audible words. Place the speaking window and addressee in the direction, keep the exact line in the last block, and separate a timed take from an estimated read. Silent reaction shots do not acquire a spoken turn.
+
 Read the exact scene and approved changes. For each meaningful turn identify objective, addressee, obstacle, tactic and subtext; distinguish what is said from what the character wants to achieve. Preserve wording, dialect, order and speaker unless rewriting is authorized. Use playable intention verbs (reassure, tease, conceal, warn, persuade), not an adjective inventory.
 
 Retain requested English bracketed delivery/emotion tags in tagged dialogue handoffs, as well as every spoken word, repetition and the exact speaker token. Bind each tag to its intended phrase; preserve supplied tags unless the user changes that delivery. An explicit newer intention such as teasing may replace conflicting hesitant/curious direction within that shot, without rewriting the Hindi. Keep tags as non-spoken direction. Separate a visual identity tag from a supplied dialogue-speaker token when they differ; record that source mapping rather than silently renaming either. For a named generation tool, compile supported delivery controls or separate direction as its verified interface requires; a portable `[teasing]` cue is not proof of native model support.

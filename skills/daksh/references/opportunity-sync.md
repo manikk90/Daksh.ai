@@ -10,4 +10,4 @@ The existing daily 02:00 Asia/Kolkata opportunity scan is the single scheduled c
 
 The designated private Daksh Brain repository holds only reusable, sanitized skill sources, role contracts, templates and workflow rules. Live task state, client/prospect records, private findings, IDs, credentials, account links and receipts stay in their permissioned applications. No proactive scan writes to GitHub. If a later authorized rule change should sync, compare source versions, merge intended scoped edits without overriding unrelated work, keep a single writer, and check both remote read-back and live runtime save. Report repo, live skill, automation and specialist status separately. A repository file is not a live install. Do not alter upstream module pins or unrelated agents under this workflow.
 
-See [AI Consultant operating procedure](ai-consultant/SKILL.md). Relevant research is evidence for an experiment, not permission to contact, share, publish or spend.
+See [AI Consultant operating procedure](ai-consultant-workflow.md). Relevant research is evidence for an experiment, not permission to contact, share, publish or spend.

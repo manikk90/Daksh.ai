@@ -1,5 +1,3 @@
-# AI Writer source status
+# Current AI Writer source — 30 November 2026
 
-The detailed agent dossier is included at `agents/AI_WRITER.md`.
-The original installable `ai-writer` skill source was not available in the current saved skill catalog during V5 assembly, so no fake skill folder is included here.
-Use the dossier and existing pending-maintenance record as documentation only until the canonical source is recovered and revalidated.
+[Canonical reconstructed source](ai-writer/SKILL.md) and [provenance](ai-writer/references/provenance.md) are available. The lost historical original is not recovered; the pinned AI-film Writer remains distinct. Older unavailable-folder/paused-patch records remain history and do not describe current package presence.

@@ -4,7 +4,8 @@
 Input: {"shots": [{"shot_id": "@s1p1s1", "prompt": "...",
 "required_tags": [], "allowed_tags": [], "exact_dialogue": []}]}.
 Pass only exact, task-approved visible tags in allowed_tags. The shot ID is separate.
-Supply expectations from source/locks, not by extracting them from the draft itself.
+Supply expectations from source/locks, not by extracting them from the draft itself. Set "require_dialogue_last": true on an applicable shot to require a
+DIALOGUE header and the last expected words at the end of the prompt block.
 """
 import argparse
 import json
@@ -55,13 +56,26 @@ def audit(data):
             findings.append({'shot_id': sid, 'issue': 'missing_tag', 'value': tag})
         for tag in sorted(actual - allowed):
             findings.append({'shot_id': sid, 'issue': 'unexpected_tag', 'value': tag})
+        last_rule = shot.get('require_dialogue_last', False)
+        if not isinstance(last_rule, bool):
+            raise ValueError(f'require_dialogue_last must be boolean for {sid}')
         cursor = 0
+        if last_rule:
+            if not values['exact_dialogue']:
+                raise ValueError(f'exact_dialogue required for dialogue-last check in {sid}')
+            header = re.search(r'(?m)^\s*DIALOGUE\b[^:\n]*:', prompt)
+            if header is None:
+                findings.append({'shot_id': sid, 'issue': 'missing_dialogue_header'})
+                continue
+            cursor = header.end()
         for line in values['exact_dialogue']:
             position = prompt.find(line, cursor)
             if position < 0:
                 findings.append({'shot_id': sid, 'issue': 'missing_or_reordered_exact_dialogue', 'value': line})
             else:
                 cursor = position + len(line)
+        if last_rule and not re.fullmatch(r"\s*[\x22\x27”’»]?\s*(?:" + chr(96)*3 + r")?\s*", prompt[cursor:]):
+            findings.append({'shot_id': sid, 'issue': 'content_after_final_dialogue'})
     return {'literal_contract': 'FAIL' if findings else 'PASS', 'shots_checked': len(seen),
             'findings': findings,
             'limits': 'Literal text only. Does not establish complete dialogue, semantics, source approval, asset binding, camera, anatomy or media quality.'}

@@ -12,8 +12,8 @@
       "models": ["v6", "v6-wild", "v6-mini"],
       "parameters": {"instrumental": {"type": "boolean"}, "model": {"enum": ["v6", "v6-wild", "v6-mini"]}},
       "verify_before_use": ["weirdness", "style_influence", "audio_influence"],
-      "sources": ["https://help.suno.com/en/articles/13924801", "https://help.suno.com/en/articles/6141377"],
-      "notes": "800 is the user's normal instrumental preference. The 2025 slider guide does not establish v6-specific availability/ranges. Do not invent provider character caps."
+      "sources": ["https://help.suno.com/en/articles/13924801", "https://help.suno.com/en/articles/6141377", "https://suno.com/v6"],
+      "notes": "800 is the user's normal instrumental preference. The 2025 slider guide does not establish v6-specific availability/ranges. Current v6 documentation names Variety and optional Max Mode; verify exposure and displayed credits per account. Do not translate legacy slider settings or invent provider character caps."
     },
     "eleven-music": {
       "interface": "Music compose API; prompt or v2 chunk-plan modes",

@@ -34,6 +34,8 @@ Blocker: essential beat missing, wrong approved identity/source, impossible requ
 
 When source evidence is partial, check what can be checked and flag the rest. Do not pretend to measure timing without audio/video. Model-rejection cause remains unknown if not specified. Report omitted content rather than falsely proving complete coverage.
 
+For rough-cut recommendations, record beat, operation, source/take/version and in/out (unknown when unmeasured), affected joins and separate picture/motion/audio evidence. Sampled frames can support composition claims, not playback timing, edit or audio PASS. Require a demonstrated essential gap and reviewed reuse alternatives for a confirmed pickup; otherwise label it provisional.
+
 For every executable shot, compare visual text and actual visual reference bindings with a source-derived frame-local required/allowed inventory. A globally valid but off-frame character, prop, crowd or alternate location is still an extra-tag/binding failure. Do not include hidden subjects in Refs to state absence. Preserve actual partial/reflected owners and explicitly on-frame crowd; keep requested offscreen dialogue/sound separate from visual bindings. Use the literal auditor for visible tag omission/extra detection, then check audio roles and attachments manually; a global scene-register allow-list cannot certify this gate.
 
 Use recheck PASS, FAIL or PENDING. Keep resolved findings in the review history; report active findings against the current artifact. Name the requested domains in the handoff scope. A valid partial-domain envelope does not prove that omitted required domains passed; the Director must reconcile the review with the task's required gates.

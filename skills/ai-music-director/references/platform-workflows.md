@@ -14,6 +14,8 @@ Baseline checked **2026-10-19**. See `assets/model-registry.json` for official s
 
 ## Suno
 
+For a full Library scan or actual Suno deliverables use [the Suno production workflow](suno-production.md). Prefer a supported connected MCP if available to the authorized account; documented provider support does not prove a connection in the current workspace. Recheck visible control names, plan, export and credits before executing.
+
 Official snapshot: v6, v6-wild and v6-mini. Vendor positions v6 for control, wild for exploration, mini for faster ideas; do not call one empirically superior for Hindi without tests. Plan availability and current model picker require account confirmation. Studio 2.0 is a separate editing surface, not the generation model.
 
 1. Draft core design: genre/context, tempo/groove, lead/support roles, playable arc, production and exclusions.
@@ -23,6 +25,12 @@ Official snapshot: v6, v6-wild and v6-mini. Vendor positions v6 for control, wil
 5. Treat advanced stems and custom-model training as separate documented features with access/data requirements. Do not claim isolated clean parts or trained personal models without execution/evidence.
 
 Sources: [v6 help](https://help.suno.com/en/articles/13924801), [model selection](https://help.suno.com/en/articles/13924737), [Studio 2.0](https://help.suno.com/en/articles/13670529), [stems](https://help.suno.com/en/articles/13925185).
+
+### Studio editing and connector boundary — checked8November2026
+
+The [29October Studio release](https://suno.com/release-notes/more-studio-updates-oct26) documents automatic tempo-stretch for added library/upload audio. Generated clips, non-steady-beat clips and simultaneously uploaded stem groups are excluded; inspect timing instead of assuming automatic alignment. Fine pitch uses semitones.cents: `2.38` means2semitones38cents. These are Studio editing controls, not new Styles syntax or proof of clean stretching. Example: consider auto-stretch for an added steady-beat loop; boundary: a free-time devotional humming clip needs its own timing review. Validation: official-page comparison only; no audio/editor test.
+
+The [28October Suno MCP beta release](https://suno.com/release-notes/suno-mcp-beta) lists all-plan eligibility but early-access signup and generation-credit use. Documentation is not an installed/authorized connector or this account's availability. Do not connect or generate during maintenance. The normal ≤800character instrumental Styles preference remains unchanged.
 
 ## Eleven Music
 
@@ -101,13 +109,3 @@ Source: [original API spec](https://github.com/Beatoven/public-api/blob/main/doc
 ## Selection rule
 
 Recommend by task fit, verified controls, editable output, usable exports, language evidence and actual access—not a universal “best platform” ranking. If a requested destination lacks a feature, produce the best supported route plus a clearly labelled editorial/DAW handoff. Do not buy credits, connect accounts or start training just to make a recommendation.
-
-## Official Suno updates checked 2 November 2026
-
-Source-backed capability notes, not automatic workflow changes:
-
-- **Suno v6 family**: v6, v6-wild and v6-mini; v6/v6-wild are paid-tier models, v6-mini is broadly available. Current help/release notes also describe multimodal starts and edit/remix workflows. Verify actual account/model availability before choosing one.
-- **Suno MCP beta (28 Oct 2026)**: Suno says MCP can connect to clients including ChatGPT for conversational creation, audio-start workflows and remixing. Treat this as a possible execution route only after the current host/account exposes and authorizes it; do not pretend the connector exists from documentation alone.
-- **Studio updates (29 Oct 2026)**: clearer clip settings/info, auto-stretch for added audio, fine pitch adjustment and grid controls. These are useful for timing/tuning repair after generation; they do not prove audio quality or change the creative brief.
-
-Keep existing platform-specific prompt budgets and exact lyrics/hooks. Prefer v6-mini for cheap ideation only when access and the task justify it; this is a routing hypothesis, not a measured quality claim.

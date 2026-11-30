@@ -2,19 +2,19 @@
   "schema_version": 1,
   "skill": "ai-socials",
   "created_on": "2026-10-20",
-  "last_successful_review": "2026-10-22",
+  "last_successful_review": "2026-11-24",
   "review_window": [
-    "2026-10-21",
-    "2026-10-22"
+    "2026-11-08",
+    "2026-11-24"
   ],
-  "source_coverage": "Two Personal Context query results plus supplied project conversation summaries for 21–22 October; not exhaustive history or original images.",
-  "performance_data": "not supplied",
+  "source_coverage": "Direct current-chat user messages and inspected selected media/output; focused Personal Context excerpts for14,20,22 November; not exhaustive history. Live automation state verified24November.",
+  "performance_data": "No comparable published performance dataset supplied; performance learning pending.",
   "automation": {
-    "id": "6adb7de8023c8191bd2acd6bf088ca3b",
+    "id": "<private-runtime-id>",
     "coordinator": "daksh",
-    "enabled": true,
+    "enabled": false,
     "confirmation_pending": false,
-    "binding_status": "configured",
+    "binding_status": "paused",
     "interval_days": 1,
     "daily_not_before": "23:00",
     "local_time": "23:00",
@@ -26,11 +26,11 @@
       "mode": "conditional_branch_in_same_daily_automation"
     },
     "authorization_evidence_id": "E17",
-    "note": "Configured nightly coordinator with Sunday research branch; configuration is not evidence of a completed future run.",
+    "note": "User paused all automatic updates 14Nov; manual upgrades do not resume schedule. Historical schedule retained as configuration only.",
     "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Kolkata:20261027T230000\nRRULE:FREQ=DAILY\nEND:VEVENT",
-    "verified_on": "2026-10-27",
-    "verification_source": "Root coordinator update result supplied in nightly-schedule-confirmed-2026-10-22.json",
-    "binding_evidence": "Observed current automation list27October; coordinator enabled; Writer paused, Location enabled; neither modified."
+    "verified_on": "2026-11-24",
+    "verification_source": "Live automations peek in current manual review",
+    "binding_evidence": "Found existing Daksh coordinator is_enabled=false; updated_at=2026-11-14T12:49:38.967310+00:00; last_run_time=2026-11-13T17:25:08.941220+00:00"
   },
   "lessons": [
     {
@@ -270,6 +270,87 @@
       "example": "Zoom this photo30% and fix light: preserve existing subjects; inspect crop so flying ducks are not lost.",
       "counterexample": "Another explicit no-crop resize preserves the entire original image.",
       "validation": "PASS text/source scope: independent /root/qc30 matching-photo and no-crop counterexample; JSON/preservation and skill checks. Original/output image and actual30% crop/clarity/light remain pending."
+    },
+    {
+      "id": "shared-fb-ig-pinterest-fields-20261102",
+      "scope": "Current social caption delivery preference; explicit per-request platform/version overrides win",
+      "rule": "When both FB and Instagram are requested use one shared caption body, retaining both platform labels/coverage. Full pack: X, LinkedIn, Pinterest, shared FB/IG, WhatsApp. Pinterest Title and Description are separate copyable fields.",
+      "source": "Supplied1Nov Caption writing request/2Nov Dual Platform Captions; user-summary timestamps1Nov11:58:14Z/19:12:34Z.",
+      "source_date": "2026-11-02",
+      "access_type": "supplied_user_excerpt_and_retrieved_user_summary",
+      "status": "adopted-instructions",
+      "example": "captions do gives5 groups for6 platforms; Pinterest fields separated.",
+      "failure_boundary": "Explicit distinct FB/IG variants are allowed; singular caption do stays Instagram. No cross-post/API/algorithm claim. Preserve earlier editorial limits as relevant stricter shared guidance.",
+      "validation": "Source/text scope; fresh boundary/structure checks recorded in nightly review."
+    },
+    {
+      "id": "selected-two-photo-hands-biceps-20261105",
+      "scope": "Selected5November requested two-photo output set; original/reference/output mappings uninspected",
+      "source": "Supplied current Image Banao user excerpts; retrieved user summaries U2026-11-05T14:51:17Z/14:55:27Z/15:01:29Z; pose/contact preservation is inherited unrequested-content protection, not a newly quoted pose instruction.",
+      "source_date": "2026-11-05",
+      "access_type": "supplied_user_excerpt_and_retrieved_user_summary; no original/output image inspection",
+      "status": "adopted-instructions",
+      "rule": "Match hand shape and arm/biceps proportions to the applicable selected original/pose reference, correct prior exaggeration and retain requested natural appearance. Preserve unrequested pose/contact and identity under existing edit-scope defaults. When executing the authorized edit, deliver two separate final photos with the actual reference mapping.",
+      "example": "Map each of the two requested final outputs to its actual supplied source/pose reference and compare source proportions; do not infer distinct originals or duplicate-reference intent from count alone.",
+      "counterexample": "Do not replace2finals with1collage, duplicate one image, invent a crop/hand mapping, infer body measurements or apply a global muscle-size preset.",
+      "failure_boundary": "Later explicit changes govern only their targets. Source-specific black-T-shirt clarification does not change wardrobe for other photos. Text/count checks cannot certify anatomy, likeness or actual delivery.",
+      "validation": "PASS source/text scope:53 preservation assertions, skill structure, git whitespace check and5independent text cases (/root/review_nov5). Source/output mapping and media anatomy/likeness/delivery remain pending."
+    },
+    {
+      "id": "selected-phone-hand-removal-20261106",
+      "scope": "Only the image selected by the6Nov photo edit; exact asset ID unresolved, not the whole prior two-photo set",
+      "source": "Personal Context broad5–6Nov and focused lookup: user-message summary U2026-11-06T04:02:45Z (09:32:45 Asia/Kolkata), phone and hand on phone removal; ambiguous literal granny retained. Raw message/media not retrieved.",
+      "source_date": "2026-11-06",
+      "access_type": "retrieved_dated_user_summary; no raw transcript or image inspection",
+      "status": "adopted-instructions",
+      "refines": "selected-two-photo-hands-biceps-20261105",
+      "rule": "When the selected image is resolved, remove its requested phone and the phone-associated hand. This explicit regional edit overrides unrequested-content/hand preservation only there; retain other hands, source proportions, identity, pose, outfit, framing and other outputs outside that edit. Resolve the actual selection before editing; do not infer it from output count or filenames.",
+      "example": "In the identified selected image, remove the phone and its associated hand while retaining an unrelated visible hand and the source-matched arm/body proportions elsewhere.",
+      "counterexample": "Do not erase every hand, apply the edit to every prior photo, silently retain the explicitly removed hand, infer a particular source/output pair, or turn granny into an approved grain preset or age change.",
+      "failure_boundary": "The meaning of granny remains unresolved; grain/texture is at most a proposed interpretation, not user-confirmed. Another explicit age/texture request can govern its own scope. No actual removal, likeness or natural anatomy success without inspected source/output media. Two authorized variants may share one source; merely duplicating a file does not establish two corrected finals.",
+      "validation": "PASS text/source scope:55 preservation assertions, current skill structure and whitespace checks;5independent text/scope decisions by /root/review_nov6. Actual image mapping, removal, anatomy/likeness and granny clarification remain pending."
+    },
+    {
+      "id": "selected-poster-reference-roles-20261107",
+      "source_date": "2026-11-07",
+      "source": "Supplied poster user excerpt; retrieved U2026-11-07T04:50:56Z. Emoji user excerpt and U05:48:17Z/05:51:00Z separately corroborate existing identity rule. No media inspected.",
+      "access_type": "supplied_user_excerpt_and_retrieved_user_summary",
+      "scope": "Only selected7Nov Laddu Gopal poster; title references images2–3, exact attachment-to-role mapping pending inspection",
+      "status": "adopted-instructions",
+      "rule": "Make the selected poster9:16; correct Laddu Gopal title using supplied images2–3 as title references, remove other information while retaining the corrected title and only Stage AI Studio at top. Resolve actual numbered references before execution; do not transfer identity/composition from title-only references.",
+      "example": "Keep the corrected title and requested top branding; remove other informational copy from this poster.",
+      "counterexample": "Do not remove the requested title as other info, make the16:9 series globally9:16, infer which Library filename is image2/3, or replace character faces from title references.",
+      "failure_boundary": "Existing exact-face rule applies to the separate emoji request with bottom text kya baat h sir g. Execution permission ok krdo does not establish a verified face match or completed delivery. Poster and emoji are distinct assets.",
+      "validation": "PASS source/text scope,68preservation assertions,two skill validations and6independent text cases (/root/review_nov7); actual title-reference mapping, visual ratio/legibility/likeness and delivery pending."
+    },
+    {
+      "id": "selected-portraits-and-poster-scope-20261108",
+      "source_date": "2026-11-08",
+      "source": "Supplied direct Ai socials user excerpts plus root-retrieved dated user-summary pointers U08:15:21Z, U12:31:54Z and U14:50:14Z; later half-sleeve/face correction in supplied excerpt. Actual attachments and raw chats not inspected.",
+      "access_type": "supplied_user_excerpt_and_retrieved_user_summary",
+      "scope": "Only8Nov selected five portrait edits, More Saware poster variants and orange reference portrait; distinct assets/requests",
+      "status": "adopted-instructions",
+      "rule": "For the selected five-photo batch improve composition, remove specs from each selected output and keep the kurta light pink. For the separate orange portrait preserve the supplied reference lighting, texture, composition and shot, using Manik facial identity and the latest half-sleeve T-shirt correction. Keep each More Saware vertical9:16 and separately requested horizontal16:9 poster mapped to its own request; do not treat one ratio as replacing both.",
+      "example": "Removing specs from the five light-pink-kurta portraits must not transfer the orange portrait half-sleeve outfit or a poster ratio onto that batch.",
+      "counterexample": "The historical same-glasses lesson does not override this explicit remove-specs batch; the half-sleeve T-shirt is not a new default for every portrait, and More Saware poster variants do not change Laddu Gopal series ratio.",
+      "failure_boundary": "Style/composition and facial identity references keep separate roles. Current source/output mapping, likeness, garment detail, composition and dimensions need actual media inspection; filenames and generation receipts do not establish success.",
+      "validation": "PASS same-context source/scope boundary review of three distinct briefs and two negative transfer cases; no media inspected/generated. Current media-contract regression result recorded separately by root."
+    },
+    {
+      "id": "selected-portrait-face-reference-revision-20261108",
+      "scope": "8Nov orange half-sleeve portrait and comparable explicit face-match revisions",
+      "rule": "Latest supplied close-up is the primary identity anchor; earlier generated outputs preserve only selected composition/style. Compare actual face geometry/landmarks and beard/hair pattern on every output; do not claim exact likeness from prompting or one output. Preserve selected outfit and lighting.",
+      "source": "Direct user corrections and visually inspected references/output in current conversation; user did not approve final likeness",
+      "status": "adopted-instructions",
+      "validation": "Text scope/boundary review; no objective identity score or user approval."
+    },
+    {
+      "id": "selected-pasta-edit-20261110",
+      "scope": "10Nov selected pasta photograph only",
+      "rule": "Preserve actual pasta, sauce, peas, plate and spoon while changing requested background/lighting; do not add unrequested garnish or recipe changes.",
+      "source": "Direct user request and source/output inspection in current conversation",
+      "status": "adopted-instructions",
+      "validation": "Visual output was inspected in prior turn; no permanent food-style preference inferred."
     }
   ],
   "pending": [
@@ -354,7 +435,7 @@
     "limits": "No full raw-chat coverage, original image/video inspection, generated media, live API, official-source research, independent behavioral evaluation, algorithm, reach, likeness or speed test performed. Existing 82-test pass record is historical, not this review."
   },
   "rollback_reference": "Initial AI Socials import; prior voice SHA retained in source-manifest.json; changes versioned in Git.",
-  "update_status": "Saved bounded20–23October chat-learning and frame-local visual-QC rules; confirmed scoped feature push. Historical research/performance checkpoints retained. No media-quality or unavailable full-suite pass claimed.",
+  "update_status": "Manual instruction update prepared and validated; persistence requires scoped push verification.",
   "review_history": [
     {
       "covered_through": "2026-10-20",
@@ -399,7 +480,7 @@
   "automation_history": [
     {
       "configuration": {
-        "id": "6ad7addcbde88191b30916df95178cd6",
+        "id": "<private-runtime-id>",
         "enabled": true,
         "interval_days": 3,
         "local_time": "23:00",
@@ -411,10 +492,10 @@
       "state_note": "Root confirmed the prior AI Socials timer is paused; retained as configuration history only."
     }
   ],
-  "last_attempted_review": "2026-10-22",
+  "last_attempted_review": "2026-11-24",
   "last_attempted_window": [
-    "2026-10-20",
-    "2026-10-22"
+    "2026-11-08",
+    "2026-11-24"
   ],
   "reviews": [
     {
@@ -657,21 +738,7 @@
     },
     "note": "Latest saved22October review/checkpoint and all per-angle/glasses/collage lessons retained. New nightly binding reflects observed later coordinator; current environment test limitations remain explicit."
   },
-  "last_successful_chat_review_checkpoint": {
-    "reviewed_on": "2026-10-23",
-    "coverage_start": "2026-10-20",
-    "coverage_end": "2026-10-23",
-    "coverage": "Supplied recent user excerpts, two bounded history retrievals for20–22October and a targeted23October QC lookup; exact current user correction. Not a complete raw-chat archive. Original images/videos/audio not inspected.",
-    "skill_save": {
-      "status": "saved",
-      "confirmed_feature_commit": "24787a80c02e21e537749d7d934bf534c7254cbf",
-      "push_observed": true,
-      "verified_at": "2026-10-23T20:40:56.786110+05:30",
-      "scope": "Bounded20–23October chat review; no new live research or media validation."
-    },
-    "media_tests": 0,
-    "research_checkpoint_advanced": false
-  },
+  "last_successful_chat_review_checkpoint": "2026-11-24",
   "caption_mode": {
     "enabled": true,
     "configured_on": "2026-10-23",
@@ -717,11 +784,20 @@
       "runtime_code_changed": false,
       "core_tests": "Not rerun for this instruction-only feature; historical core results retained.",
       "limits": "No actual image/likeness, live account, posting, popularity, reach, latency or new analytics integration test."
-    }
+    },
+    "delivery_groups": [
+      "x",
+      "linkedin",
+      "pinterest_title_and_description_separate",
+      "shared_instagram_facebook",
+      "whatsapp"
+    ],
+    "delivery_refined_on": "2026-11-03",
+    "latest_delivery_source": "Supplied1–2November user corrections: sharedFB/IG, separatePinterest fields; existing6platform coverage retained."
   },
   "binding_history": [
     {
-      "id": "6ad5d8166eec8191b8ab50b313c4aa13",
+      "id": "<private-runtime-id>",
       "coordinator": "daksh",
       "enabled": true,
       "confirmation_pending": false,
@@ -744,47 +820,57 @@
     }
   ],
   "last_partial_chat_review": {
-    "id": "nightly-chat-20261030-2300",
-    "reviewed_on": "2026-10-30",
-    "scheduled_for": "2026-10-30T23:00:00+05:30",
-    "started_at": "2026-10-30T23:04:27.188688+05:30",
+    "id": "nightly-chat-20261108-2300",
+    "reviewed_on": "2026-11-08",
+    "scheduled_for": "2026-11-08T23:00:00+05:30",
+    "started_at": "2026-11-08T23:00:02+05:30",
     "window": {
-      "from": "2026-10-29T23:04:24+05:30",
-      "through": "2026-10-30T23:04:28+05:30"
+      "from": "2026-10-23",
+      "through": "2026-11-08T23:03:28+05:30"
     },
     "coverage_kind": "partial",
-    "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+    "coverage": "Broad23Oct–8Nov retrieval; focused4–8Nov and retained-gap24–31Oct/5–7Nov checks. Prior saved partial nightly reviews and8Nov manual review reused. Direct supplied excerpts separated from dated user summaries, assistant reports/proposals and inspected software/docs. Gap retrieval c0 was query echo and excluded. No full raw chat or original/output media.",
     "complete_history_checkpoint_advanced": false,
     "research_checkpoint_advanced": false,
-    "research_review_performed": false,
-    "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
-    "pending": [
-      "Unretrieved raw chats and sparse dates/ranges retained",
-      "Original source/output photo, exact crop and bird visibility inspection",
-      "Actual audio quality, sync, pending research/control/customer tests",
-      "Writer separately-owned paused/unapplied result retained; not resumed"
-    ],
+    "research_review_performed": true,
+    "research_extent": "Selected official dated docs/changelogs and original paper/repo only; per-source records retain dates and coverage gaps. No complete ecosystem/release scan.",
     "media_tests": 0,
     "timer_changes": false,
-    "validation": {
-      "preservation_checks": 28,
-      "structures_valid": 3,
-      "music_qc": "PASS resources7platforms14lessons",
-      "music_runtime_validate": "PASS",
-      "media_tests": 0,
-      "independent_text_cases": 6,
-      "independent_review": "/root/qc30",
-      "status": "passed",
-      "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
-    },
-    "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
     "agent_outcomes": {
-      "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
-      "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
-      "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
-      "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
-      "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
-      "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
+      "Daksh": "Retained source-role/continuation rules; bounded research baseline review and pilot acceptance-case increment recorded.",
+      "Director": "No new chat rule; exact identity/frame/cast locks retained. Dated export/Flow/research candidates pending media/account checks.",
+      "Dubbing": "Current remote directory absent; prior recovery HTTP422 recorded in current saved state. Official clone-strength/SFX findings returned unapplied; no checkpoint moved.",
+      "Music/Suno": "Retained scoped lyrics/4minute target; verified Studio added-audio exclusions/fine pitch and MCP boundaries. Helper unchanged.",
+      "Socials": "Saved-source candidate:8Nov five portrait remove-specs/light-pink batch separate from orange half-sleeve portrait and vertical/horizontal poster variants.",
+      "maniik": "No new responsibility/plan correction. Refined pagination evidence completeness from official baseline; no monitoring duplicated."
+    },
+    "pending": [
+      "Raw account chats/sparse retained dates and exact media/reference mappings",
+      "Current Dubbing skill unavailable; known-good and validated8Nov candidate recovery still unapplied",
+      "Prior unresolved independent media/audio/native-resolution/voice/duration/geometry/customer tests",
+      "Meta changelog429 transient gap; no finding inferred",
+      "Writer original task paused;29Oct pending result consumed with8Nov manual recovery status; not executed/resumed",
+      "Location skill untouched; separately saved/result history only; earlier unverified missed runs not backfilled"
+    ],
+    "validation": {
+      "status": "passed",
+      "preservation_assertions": 107,
+      "skill_structures": 5,
+      "director_ledger": "VALID40",
+      "music_runtime_regressions": 37,
+      "socials_media_contract_regressions": 14,
+      "daksh_source_audit_regressions": 8,
+      "music_resource_and_runtime": "PASS7platforms18lessons and runtime validator",
+      "independent_text_cases": 10,
+      "independent_text_review": "PASS /root/integration_qc; source/scope only",
+      "media_tests": 0,
+      "limits": "No media/audio/native resolution/model/account/customer/speed or whole-archive proof"
+    },
+    "persistence_contract": "Actual scoped Git push and reconciled remote content verification required; canonical Brain replacement separately guarded.",
+    "start_evidence": "Clock gate observed23:00:02IST; maintenance retrieval initiated after gate. Initial22:58runtime wake used only preflight/discovery.",
+    "separately_owned_results": {
+      "Writer": "Own original task observedpaused; matching29Oct resultunapplied.8Nov manual recovery separately saved, not nightly execution.",
+      "Location": "Own8Nov00:00 matching result reports saved no-change review; original media pending. Result only consumed; no skill read/write."
     }
   },
   "partial_chat_review_history": [
@@ -851,6 +937,310 @@
       "persistence_contract": "This partial-review record is durable only after scoped save and remote verification; complete-history and research checkpoints retained.",
       "agent": "ai-socials",
       "outcome": "No new lesson; selected-image/order, Devanagari retro-carousel and caption-count rules already saved; no reach claim."
+    },
+    {
+      "id": "nightly-chat-20261030-2300",
+      "reviewed_on": "2026-10-30",
+      "scheduled_for": "2026-10-30T23:00:00+05:30",
+      "started_at": "2026-10-30T23:04:27.188688+05:30",
+      "window": {
+        "from": "2026-10-29T23:04:24+05:30",
+        "through": "2026-10-30T23:04:28+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
+      "pending": [
+        "Unretrieved raw chats and sparse dates/ranges retained",
+        "Original source/output photo, exact crop and bird visibility inspection",
+        "Actual audio quality, sync, pending research/control/customer tests",
+        "Writer separately-owned paused/unapplied result retained; not resumed"
+      ],
+      "media_tests": 0,
+      "timer_changes": false,
+      "validation": {
+        "preservation_checks": 28,
+        "structures_valid": 3,
+        "music_qc": "PASS resources7platforms14lessons",
+        "music_runtime_validate": "PASS",
+        "media_tests": 0,
+        "independent_text_cases": 6,
+        "independent_review": "/root/qc30",
+        "status": "passed",
+        "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
+      },
+      "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
+      "agent_outcomes": {
+        "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
+        "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
+        "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
+        "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
+        "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
+        "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
+      }
+    },
+    {
+      "id": "nightly-chat-20261103-2300",
+      "reviewed_on": "2026-11-03",
+      "scheduled_for": "2026-11-03T23:00:00+05:30",
+      "started_at": "2026-11-03T23:04:46.352147+05:30",
+      "window": {
+        "from": "2026-10-30T23:04:28+05:30",
+        "through": "2026-11-03T23:04:50+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad31Oct–3Nov retrieval plus focused1–2Nov and3Nov partitions; supplied direct recent user excerpts; reused saved23–30 partial baseline. Current remote38874e1, current brainv16 and Director MD V5.1 overlay/reports inspected. Raw chats/media and gaps remain unavailable; query restatements/assistant claims excluded as approvals.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Tuesday chat review;31Oct interrupted review not reported saved;1–2Nov completed coordinator results and1Nov Sunday research remain unverified, not fabricated or backfilled.",
+      "agent_outcomes": {
+        "Daksh": "Current source/package-vs-install evidence audit; requested character-trait asset absent from current remote, no invented traits/completion.",
+        "Director": "Current modes/compiler/frame correction/eye/tag defaults reconciled; older scoped exceptions and physical blocking retained.",
+        "Dubbing": "No new supported domain rule; current audible/visual and exact-word controls retained.",
+        "Music/Suno": "Scoped vocal/humming/flute progression, separate high-peak cue and both-fields reference delivery; helper unchanged.",
+        "Socials": "Shared FB/IG and separate Pinterest fields applied to active routing; source-local outfit restoration retained.",
+        "maniik": "Dated review-first/Director-PC/attribution addendum; no new claimed assignments or completed tasks."
+      },
+      "pending": [
+        "Full raw history and source/output visual/audio inspection",
+        "Actual composition previews/corrected images and current face-sheet mapping",
+        "3Nov character-performance request: canonical asset/approved traits and mirror evidence unavailable",
+        "Writer paused/unapplied; canonical source absent; no maintenance executed",
+        "Sunday1Nov research and intervening coordinator save outcomes unverified; old research checkpoints retained",
+        "V6.2 motion selector/catalog and other exports not treated as live-installed from report alone"
+      ],
+      "validation": {
+        "preservation_assertions": 105,
+        "skill_structures": 5,
+        "literal_tag_cases": 3,
+        "music_mode_cases": 2,
+        "director_ledger": "VALID38",
+        "music_resources": "PASS7platforms16lessons",
+        "music_runtime": "PASS",
+        "media_tests": 0,
+        "independent_text_review": "10 cases reviewed by /root/qc_nov3; root repaired both active-case contradictions and retained historical copies",
+        "independent_text_cases": 10,
+        "status": "passed",
+        "limits": "Text/source/structure only; no media, live model, native-resolution, speed, popularity or archive-completeness claim"
+      },
+      "persistence_contract": "Saved only after actual scoped pushes/remote content verification and same-identity brain replacement."
+    },
+    {
+      "id": "nightly-chat-20261105-2300",
+      "reviewed_on": "2026-11-05",
+      "scheduled_for": "2026-11-05T23:00:00+05:30",
+      "dispatch_started_at": "2026-11-05T22:58:40.556695+05:30",
+      "maintenance_started_not_before": "2026-11-05T23:00:08+05:30",
+      "start_gate_evidence": "Only clock/wait operations before23:00; observed UTC17:29:11 then waited50seconds; clock17:30:08 before first maintenance retrieval/source read. No timer changed.",
+      "window": {
+        "from": "2026-11-04T23:00:13+05:30",
+        "through": "2026-11-05T23:00:08+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad4–5November query plus5November-only photo/agent gap check; supplied direct current user excerpts and saved baseline reused. Focused retrieval corroborates hand/biceps/two-photo corrections. Query echoes, older out-of-window items, assistant output/briefing/monitoring claims and an inconsistent future-dated item beyond cutoff excluded. No full raw account archive or source/output media inspection.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "agent_outcomes": {
+        "Daksh": "Reviewed scope/result-count and actual-not-before gate; no new global rule or task/completion invented.",
+        "Director": "Current20–40% sourced eye default, scoped exceptions and partial registry retained; older generic20% summary is not a new correction.",
+        "Dubbing": "No new supported domain correction.",
+        "Music/Suno": "Existing reference/duration/humming rules retained; no new supported correction or provider claim.",
+        "Socials": "Selected two-photo hand/biceps/source-proportion and separate-output lesson; original-clothing clarification scoped.",
+        "maniik": "No new direct plan/responsibility correction; assistant-only monitoring claims not adopted as task/baseline changes."
+      },
+      "pending": [
+        "Full raw history and source/output photo pair mappings",
+        "Actual anatomy/likeness/pose and delivery inspection",
+        "Existing full-cast registry/source audit, audio QA and unverified earlier research",
+        "Writer paused/unapplied; excluded maintenance and Location untouched"
+      ],
+      "validation": {
+        "preservation_assertions": 53,
+        "skill_structures": 1,
+        "changed_files": 3,
+        "no_other_agent_or_code_changes": true,
+        "media_tests": 0,
+        "independent_text_review": "PASS /root/review_nov5 five text/scope cases after source-count clarification; other-agent current scoped records reviewed read-only",
+        "status": "passed",
+        "independent_text_cases": 5,
+        "limits": "Text/source/record validation only; no media, delivery, exact source pairing, popularity, speed or full-history pass"
+      },
+      "persistence_contract": "Saved only after scoped skill push/verification and same-identity guarded brain replacement."
+    },
+    {
+      "id": "nightly-chat-20261106-2300",
+      "reviewed_on": "2026-11-06",
+      "scheduled_for": "2026-11-06T23:00:00+05:30",
+      "started_at": "2026-11-06T23:01:57.036022+05:30",
+      "start_gate_evidence": "Live coordinator scheduled_for17:30UTC and started_at17:31:57UTC; first bounded retrieval at17:33UTC, after23:00 local. Friday chat-only branch; no timer changed.",
+      "window": {
+        "from": "2026-11-05T23:06:53+05:30",
+        "through": "2026-11-06T23:05:00+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad5–6November bounded retrieval, focused phone/hand/ambiguous-style lookup, and partitioned5Nov17:36–6Nov04:00UTC /6Nov04:00–17:35UTC gap query. Reused successfully saved23Oct–5Nov partial reviews/current owned-agent records. New correction is a dated retrieved user-message summary, not an independently read raw transcript or inspected image. Current coordinator instruction is direct. Query echoes, old baseline and assistant product/work/output reports excluded as new user evidence. Whole raw account history and original media unavailable.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "agent_outcomes": {
+        "Daksh": "Current binding/version/result evidence reviewed; canonical partial receipt only, no new global rule, assignment or completion.",
+        "Director": "Current frame-local locks,20–40% eye default/local exceptions and partial source-backed performance registry retained; no new domain rule.",
+        "Dubbing": "No new supported correction; assistant audio digest not adopted as fresh capability evidence.",
+        "Music/Suno": "No new supported correction; existing cue/reference/lyrics/duration controls retained; helper unchanged.",
+        "Socials": "Selected6Nov phone and phone-associated hand removal is a local explicit edit exception; exact image mapping and meaning of granny unresolved. Earlier natural/source-matched hand rules retained elsewhere.",
+        "maniik": "No new direct responsibility/confirmed-plan correction; saved work-report completion gaps retained without inventing user tasks or duplicating monitoring."
+      },
+      "pending": [
+        "Raw23Oct–6Nov account ranges remain partial; no complete-history watermark advance",
+        "Exact selected6Nov image/reference/output mapping, actual removal/anatomy/likeness QA and intended meaning of granny",
+        "Existing character-source, product/media/audio tests and unverified1Nov research branch remain pending",
+        "Writer current task paused with saved unapplied packet; no new result; Location maintenance excluded"
+      ],
+      "validation": {
+        "preservation_assertions": 55,
+        "skill_structures": 1,
+        "changed_files": 3,
+        "no_other_agent_or_code_changes": true,
+        "media_tests": 0,
+        "independent_text_cases": 5,
+        "independent_text_review": "PASS /root/review_nov6 selected/unknown image, explicit regional override, ambiguous wording, filename evidence and later distinct age/texture instruction. Earlier5Nov evidence retains its separate provenance, not independently revalidated by this5case review.",
+        "status": "passed",
+        "limits": "Text/source/record validation only; no media, exact pairing, delivered outputs, speed, quality or full-history pass."
+      },
+      "persistence_contract": "Claim saved only after actual scoped skill push/content verification and same-identity guarded Brain replacement."
+    },
+    {
+      "id": "nightly-chat-20261107-2300",
+      "reviewed_on": "2026-11-07",
+      "scheduled_for": "2026-11-07T23:00:00+05:30",
+      "started_at": "2026-11-07T23:04:05.937516+05:30",
+      "window": {
+        "from": "2026-11-06T23:05:00+05:30",
+        "through": "2026-11-07T23:06:00+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad6–7Nov retrieval plus focused6Nov17:40–7Nov06:00UTC and7Nov06:00–17:36UTC gap partitions. Supplied poster/emoji user excerpts and dated retrieved user summaries; work-plan evidence is retrieved user summary, not inspected Slack or raw transcript. Reused saved23Oct–6Nov partial baseline. Query echoes, old baseline, assistant news and proposed deadlines excluded as new approvals. No original/output media inspected. Raw account ranges remain unavailable.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "agent_outcomes": {
+        "Daksh": "Canonical partial review and dated user-reported project progress; no task closure or proposed deadline confirmation.",
+        "Director": "Current20–40% eye default, local exceptions/frame locks/partial registry retained; poster ratio is asset-local, no series-canon change.",
+        "Dubbing": "No new supported correction; exact dialogue/control scopes retained.",
+        "Music/Suno": "No new supported music-domain correction; prepare-music is a user-reported work next step, not a new cue/arrangement approval.",
+        "Socials": "7Nov selected poster9:16, title-reference roles and top-only studio branding saved; exact-face emoji request deduplicated into existing identity rule.",
+        "maniik": "Copy-ready portion alone in a box; keep user-reported generation/edit/screenplay/trailer states separate, assistant-proposed9–14Nov dates unconfirmed and Arun dependency attributed."
+      },
+      "pending": [
+        "Unretrieved raw chats and original/output image/title/emoji likeness/ratio QA",
+        "Existing source, full-cast, audio, product/customer tests and unverified1Nov research",
+        "Writer original task remains paused with29Oct unapplied result; no fresh result; Location excluded"
+      ],
+      "validation": {
+        "status": "passed",
+        "preservation_assertions": 68,
+        "skill_structures": 2,
+        "changed_files": 5,
+        "independent_text_cases": 6,
+        "independent_text_review": "PASS fresh read-only /root/review_nov7: numbered title references, unrelated series ratio, emoji execution-vs-approval, generation-vs-edit stage, proposed dates/Arun ownership and boxed copy boundaries.",
+        "media_tests": 0,
+        "limits": "Source/text/record checks only; no image/audio, actual delivery, popularity/speed or whole-history validation."
+      },
+      "persistence_contract": "Durable only after scoped skill pushes/content verification and guarded same-identity Brain replacement."
+    }
+  ],
+  "capability_reviews": [
+    {
+      "id": "social-media-contract-20261108",
+      "reviewed_on": "2026-11-08",
+      "scope": "Multi-image edit requests and mixed role references only; current selected assets govern.",
+      "sources": [
+        "Existing5November selected hand/biceps/two-final-photo lesson",
+        "Existing6November selected phone/associated-hand exception",
+        "Supplied7November poster title-only reference and emoji own-face excerpts",
+        "Current8November explicit capability improvement request"
+      ],
+      "change": "Add declared image source/role/request/final-output map validator and internal preflight; source count never inferred from requested final count.",
+      "example": "Two requested final photos may intentionally use one original; each final maps to its own request.",
+      "boundary": "Title-only source cannot become identity; structural/file-existence success does not prove image quality, dimensions, likeness or user approval.",
+      "validation": {
+        "kind": "executed-local-contract-boundary-software",
+        "result": "PASS",
+        "cases": 17,
+        "skill_structure": "PASS",
+        "media_inspected": false,
+        "limits": "Declarations/file existence only; no production media, model service, speed or reach tests.",
+        "breakdown": {
+          "core_contract_cases": 14,
+          "additional_malformed_phase_case": 1,
+          "cli_smokes": 2
+        },
+        "persisted_regression_suite": {
+          "file": "tests/test_media_contract.py",
+          "result": "PASS",
+          "tests": 14,
+          "scope": "Declared source/role/output maps; shared base allowed; duplicate exact, relative, absolute and symlink output paths rejected; no media-quality proof."
+        },
+        "fresh_qc_repair": "Fresh QC found distinct request IDs mapped to one same.png; resolved-path uniqueness added and14 persisted unit tests PASS."
+      },
+      "checkpoints_changed": false,
+      "save_status": "Requires root scoped commit/push verification; this local review is not persistence evidence."
+    }
+  ],
+  "bounded_research_reviews": [
+    {
+      "id": "sunday-research-20261108-socials",
+      "reviewed_on": "2026-11-08",
+      "coverage": "Selected official X, LinkedIn, Pinterest changelogs and Pinterest Pin specs. No complete platform-release coverage or published performance dataset.",
+      "checkpoint_advanced": false,
+      "sources": [
+        {
+          "url": "https://docs.x.com/changelog",
+          "event_dates": [
+            "2026-11-05",
+            "2026-10-29",
+            "2026-10-26"
+          ],
+          "finding": "Livestream, app-conversion ads and DM changes not relevant to this caption/organic-media maintenance; no adoption."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/recent-changes",
+          "version": "202610",
+          "finding": "Read-only creative metadata/paid metrics exist in named Marketing API version; not organic benchmark evidence or proof of account availability. No adapter or performance-rule adoption."
+        },
+        {
+          "url": "https://developers.pinterest.com/docs/changelog/changelog/",
+          "event_date": "2026-10-15",
+          "finding": "Business media assets distinguished from published Pins. Earlier baseline, not new8Nov release; no endpoint execution or external mutations."
+        },
+        {
+          "url": "https://help.pinterest.com/en/article/review-pin-specs",
+          "publication_date": null,
+          "finding": "Undated current format baseline rechecked. Specs are interface-specific, no blanket global ratio change or measured reach claim."
+        }
+      ],
+      "gaps": [
+        "Meta Instagram official changelog read returned429 Too Many Requests; no inferred finding.",
+        "No real published logs/comparable metric snapshots or original media inspected."
+      ],
+      "adopted_research_rules": [],
+      "validation": {
+        "kind": "primary_source_relevance_and_scope_review",
+        "result": "No supported change needed to caption routing, voice, hard limits or scoring; media/analytics/live-account tests pending."
+      }
     }
   ]
 }

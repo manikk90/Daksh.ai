@@ -247,6 +247,40 @@ class MusicRuntimeTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             runtime.validate_schedule(task, "Asia/Kolkata")
 
+    def test_duration_target_requires_measurement(self):
+        package = self.instrumental()
+        package['duration_contract'] = {'target_min_s': 240}
+        result = runtime.audit(package)
+        self.assertEqual(result['status'], 'PENDING')
+        self.assertIn('DURATION_PENDING', ' '.join(result['warnings']))
+
+    def test_duration_evidenced_metadata_within_target(self):
+        package = self.instrumental()
+        package['duration_contract'] = {'target_min_s': 240, 'target_max_s': 300,
+            'measured_duration_s': 244.5, 'measurement_evidence_id': 'synthetic_probe_only'}
+        self.assertEqual(runtime.audit(package)['status'], 'PASS')
+        self.assertEqual(runtime.audit(package)['audio_review'], 'NOT_PERFORMED')
+
+    def test_duration_under_minimum_fails(self):
+        package = self.instrumental()
+        package['duration_contract'] = {'target_min_s': 240, 'measured_duration_s': 239,
+            'measurement_evidence_id': 'synthetic_probe_only'}
+        self.assertEqual(runtime.audit(package)['status'], 'FAIL')
+
+    def test_duration_without_evidence_remains_pending(self):
+        package = self.instrumental()
+        package['duration_contract'] = {'target_min_s': 240, 'measured_duration_s': 250}
+        self.assertEqual(runtime.audit(package)['status'], 'PENDING')
+
+    def test_duration_numeric_and_order_boundaries(self):
+        for value in ({'target_min_s': True}, {'target_min_s': float('nan')},
+            {'target_min_s': -1}, {'target_min_s': 5, 'target_max_s': 4}, {}, [],
+            {'target_min_s': 240, 'measured_duration_s': float('inf')}):
+            package = self.instrumental()
+            package['duration_contract'] = value
+            with self.subTest(value=value):
+                self.assertEqual(runtime.audit(package)['status'], 'FAIL')
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "project": "Laddu Gopal",
+  "reviewed_on": "2026-11-04",
+  "coverage": "PARTIAL_TWO_SOURCED_CHARACTERS",
+  "complete_cast_registry": false,
+  "approval_boundary": "Only supplied user traits/current sourced continuity are included. No assistant-proposed traits, generated performance, complete cast audit or all-character behavior approval.",
+  "sources": [
+    {
+      "id": "provided-naina-memory-nov4",
+      "kind": "supplied_user_knowledge_excerpt",
+      "origin_timestamp": null,
+      "content": "Naina main protagonist, blind, deeply innocent/sweet/lovable, perceptive/emotionally intelligent; thoughtful sincere questions/simple insightful answers; gentle/curious/compassionate/truthful even when brave/firm. Default eyelids20%–40%, lowered/unfocused, no tracking."
+    },
+    {
+      "id": "retrieved-naina-nov3-184005Z",
+      "kind": "retrieved_user_summary",
+      "origin_timestamp": "2026-11-03T18:40:05Z",
+      "content": "Naina main character, blind/lovable/innocent, asks good questions and gives good answers."
+    },
+    {
+      "id": "retrieved-vikram-nov3-183907Z",
+      "kind": "retrieved_user_summary",
+      "origin_timestamp": "2026-11-03T18:39:07Z",
+      "content": "Vikram whole-series main villain: very shrewd, sharp, clever, highly manipulative."
+    },
+    {
+      "id": "provided-current-cast-bindings",
+      "kind": "supplied_user_context_and_prompt_excerpt",
+      "origin_timestamp": null,
+      "content": "Current supplied KEY CAST approved identities: @naina-01 and @vikram-01. Current supplied Nov1 Revised Camera Movement Prompt @s16p8s4 uses visual @vikram-01 and separate dialogue speaker @vikram. Trait summary source is not claimed to establish identity tags."
+    }
+  ],
+  "characters": [
+    {
+      "tag": "@naina-01",
+      "source_ids": [
+        "provided-naina-memory-nov4",
+        "retrieved-naina-nov3-184005Z",
+        "provided-current-cast-bindings"
+      ],
+      "traits": [
+        "innocent",
+        "sweet/lovable",
+        "perceptive/emotionally intelligent",
+        "gentle curiosity",
+        "compassionate/truthful",
+        "thoughtful sincere questions and simple insightful answers"
+      ],
+      "continuity_reference": "Current DIR-LG-002 and actual approved shot/ref:20%–40% unspecified eye baseline, sound/touch-led behavior, no tracking; explicit eye/reveal/crop/hand exceptions remain authoritative.",
+      "reaction_direction": "Preserve innocence while brave/firm; use the actual source beat instead of a preachy or precocious default.",
+      "walking_direction": "Use existing sourced blindness/navigation continuity only; exact movement follows current shot.",
+      "speech_direction": "Thoughtful/sincere/gentle intent where compatible; preserve exact supplied dialogue and scene-specific vocal direction.",
+      "face_reference_inspected": false
+    },
+    {
+      "tag": "@vikram-01",
+      "source_ids": [
+        "retrieved-vikram-nov3-183907Z",
+        "provided-current-cast-bindings"
+      ],
+      "traits": [
+        "series main villain",
+        "shrewd",
+        "sharp",
+        "clever",
+        "highly manipulative"
+      ],
+      "reaction_direction": null,
+      "walking_direction": null,
+      "speech_direction": null,
+      "pending": "Specific stable reaction/gait/speech pattern not established by this source; follow approved scene instructions, do not hardcode invented gestures."
+    }
+  ],
+  "pending": [
+    "Remaining cast traits and complete approved screenplay/profile audit",
+    "Actual prepared assistant registry from earlier report, if recoverable",
+    "Shared production-context mirror, visual/temporal/audio checks"
+  ]
+}

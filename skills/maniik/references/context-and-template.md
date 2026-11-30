@@ -1,11 +1,11 @@
 # Verified anchors and template
 
 Verified through Slack on 26 October 2026:
-- Maniik Prajapati, mohit.k@stage.in, Slack U089MA16V1S; AI Filmmaker & Creative Technologist. Use Maniik Prajapati for plan name; confirm pod from current evidence.
-- #weekly-plans: C0CBT97V5GV.
-- #ai-native-agentic-framework-content: C0AFDSFD3PA.
-- Original guidance: https://stagedotin.slack.com/archives/C0CBT97V5GV/p1792917014390249 . Plans before Monday 9am; 3–5 quantified outcomes; Saturday EOD review under the same plan. Re-read for newer instructions.
-- Template: https://stagedotin.slack.com/archives/C0CBT97V5GV/p1792917284692879 .
+- Maniik Prajapati, <private-email>, Slack <private-slack-binding>; AI Filmmaker & Creative Technologist. Use Maniik Prajapati for plan name; confirm pod from current evidence.
+- #weekly-plans: <private-slack-binding>.
+- #ai-native-agentic-framework-content: <private-slack-binding>.
+- Original guidance: <private-slack-reference> . Plans before Monday 9am; 3–5 quantified outcomes; Saturday EOD review under the same plan. Re-read for newer instructions.
+- Template: <private-slack-reference> .
 - Recent user messages concern Laddu Gopal generation/loading issues and reference workflows; these show context, not approved weekly delivery targets. Refresh evidence on each run.
 
 ## Plan

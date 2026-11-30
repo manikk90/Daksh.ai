@@ -1,6 +1,17 @@
 # Laddu Gopal continuity baseline
 
-Use these as known project rules; re-read the actual screenplay and approved references before detailed planning. New explicit user instructions supersede this baseline.
+## Current sourced character update — reviewed4November2026
+
+This paragraph overrides the earlier20%-only unspecified baseline below: Naina's current default is **about20%–40% eyelid opening**, lowered/unfocused with no visual tracking; explicit closed `@s2p6s9`, scoped10% and newer local states still win. Do not add eye prose to non-face crops or reveal withheld information early.
+
+Load `assets/laddu-gopal-character-performance.json` for the **partial two-character** sourced registry. Naina remains innocent, sweet/lovable, gentle/curious/compassionate and perceptive, asking thoughtful sincere questions/giving simple insightful answers even when brave or firm. Vikram's user-stated role is shrewd/sharp/clever/highly manipulative main villain; specific gait/gestures/speech patterns are not established. Do not invent traits for the rest of the cast or claim the full requested system complete.
+
+When an unlocked beat benefits from it, reflect character-specific meaning through existing allowed objects, space, light, barriers, reflection, scale, movement or nature. Naina symbolism can serve innocence, sound/touch-led perception and moral clarity. Keep it subtle and subordinate to reference light, identity, blocking, inventory and dialogue; never add a symbolic prop/actor or force symbolism into every shot. Exact approved dialogue stays unchanged.
+
+Source: current supplied Character Traits user-knowledge excerpts (eye-range/metaphor origin timestamps unresolved) and dated retrieved user summaries U3Nov18:39:07Z/18:40:05Z. Focused4Nov search had no matches; raw/media gaps remain. Example: firm Naina stays innocent; boundary: locked fc lighting/composition cannot be changed to make a metaphor. Validation: source/text only; media and complete-cast review pending.
+
+
+Use these as known project rules; re-read the actual screenplay and approved references before detailed planning. New explicit user instructions supersede this baseline. Apply current-directing-corrections.md: unspecified blind-state eyelids about20%–40%, explicit closed/10% shots retained; current exact @mukund-03 and @pooja-02 without suffixes; no invented traits.
 
 Historical shared feedback, checked 2026-10-17: the user corrected Scene 1 stairs coverage and explicitly requested `@canvas-travel-bag` everywhere Naina's bag/strap is mentioned, across all panels (DIR-LG-008). Scope a selected panel by version and beat as well as shot ID: the supplied newer seated-opening package reuses Scene 1 panel IDs from the historical walking intro below. Do not merge their blocking or treat an older sample as the current selection. The shared messages are text evidence; the referenced CSV, selected images and native dimensions were not inspected in this review. Preserve current approved colour and exact location tags; assistant-proposed warmth, seating or full scene boundaries are not independent user approvals.
 
@@ -97,16 +108,3 @@ Use DIR-010 through DIR-012 and DIR-LG-009 through DIR-LG-012 in the learning le
 - `@s2p6s9`: Naina's eyes stay closed, her smile grows gently, loose hair responds to the breeze; slow motion plus a gentle zoom. Keep any visible bag strap bound to `@canvas-travel-bag`. `@s2p6s6`: Bal Krishna smiles and gives one mischievous wink with the requested slow motion/gentle zoom. Preserve each shot's supplied tags, including `@baal-krishna` and `@stairs.front-view` where supplied; do not normalize those strings into project aliases or make either expression every shot's default.
 - `@s3p6s7`: Krishna remains standing at the temple doorway, a soft OTS shoulder in front; Naina is already outside and walks farther into the courtyard. Hold camera position behind the shoulder while gently zooming; no crossing the stationary shoulder and no replay of exiting the threshold. Retain the stick and bag only as specified for this continuation; a different approved stick-free shot remains stick-free.
 - A retrieved 20 October entrance-shot correction binds the ground to `@krishna-temple.outer-steps.ground` and entering people to `@crowd`. The exact shot ID and media were not returned: apply only when that entrance source is identifiable; never globally replace `@village-crowd`, `@villagers` or other crowd tags.
-
-## 1 November 2026 direct prompt locks
-
-- Mukund tag is exactly `@mukund-03`; do not expand it with costume/state suffixes unless Manik explicitly changes the tag.
-- Pooja tag is exactly `@pooja-02`; do not expand it with costume/injury suffixes unless explicitly authorized.
-- Naina's default blind-eye state: eyelids approximately 20% open, eyes lowered/unfocused, no direct eye contact or visual tracking; head turns toward sound/voice. A shot-specific eyelid instruction can override only that shot.
-- Preserve established character/object blocking, facing and prop placement across subsequent panels/shots unless an approved action or explicit correction changes it.
-- Current temple base tag is `@krishna-temple`; use exact approved view parts such as `.front`, `.background`, `.left`, `.right` only when those view tags are actually established for the shot. Do not invent suffixes.
-
-### Current Panchayat crowd-tag lock — 2 November 2026
-
-For Laddu Gopal Panchayat/crowd storyboard prompts, `@crowd` and `@crowd-2` are approved crowd tags when that specific crowd is actually visible in the frame. Preserve frame-local visibility: do not add either crowd tag to a tight shot or source frame where the crowd is out of frame. This scoped rule supersedes any older wording that made `@crowd` entrance-only when the current Panchayat source clearly shows the approved crowd asset.
-

@@ -5,7 +5,7 @@
   "authorization": "Original 2026-10-19 internal improvement authorization retained; E17 current instruction sets daily after-23:00 IST accessible-chat learning and Sunday 23:00 relevant official-source research for all agents via existing Daksh coordinator.",
   "timezone": "Asia/Kolkata",
   "schedule": {
-    "task_id": "6adb7de8023c8191bd2acd6bf088ca3b",
+    "task_id": "<private-runtime-id>",
     "title": "Nightly Agent Self-Learning",
     "coordinator": "Daksh",
     "status": "ENABLED",
@@ -88,7 +88,7 @@
     "audio_review": "NOT_PERFORMED"
   },
   "previous_schedule": {
-    "task_id": "6ad5da7436c4819194185660c4a5ca7d",
+    "task_id": "<private-runtime-id>",
     "status": "ENABLED",
     "cadence": "weekly",
     "timing_mode": "exact_schedule",
@@ -98,10 +98,10 @@
     "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Kolkata:20261025T230000\nRRULE:FREQ=WEEKLY;BYDAY=SU\nEND:VEVENT",
     "first_scheduled_local_date": "2026-10-25",
     "is_enabled": true,
-    "replaced_task_id": "6ad5d7a96218819189816538e413f1e9",
+    "replaced_task_id": "<private-runtime-id>",
     "previous_task_status": "PAUSED",
     "superseded_on": "2026-10-22",
-    "superseded_by": "6ad5d8166eec8191b8ab50b313c4aa13",
+    "superseded_by": "<private-runtime-id>",
     "current_status": "PAUSED",
     "migration_evidence": "Coordinator reports scheduler-observed pause of old specialist timers on 2026-10-22; historical enabled/confirmation fields retain their original observation."
   },
@@ -125,7 +125,7 @@
   "last_successful_chat_save_at": "2026-10-23T20:40:56.786110+05:30",
   "binding_history": [
     {
-      "task_id": "6ad5d8166eec8191b8ab50b313c4aa13",
+      "task_id": "<private-runtime-id>",
       "title": "Nightly Agent Self-Learning",
       "coordinator": "Daksh",
       "status": "ENABLED",
@@ -147,48 +147,53 @@
     }
   ],
   "last_partial_chat_review": {
-    "id": "nightly-chat-20261030-2300",
-    "reviewed_on": "2026-10-30",
-    "scheduled_for": "2026-10-30T23:00:00+05:30",
-    "started_at": "2026-10-30T23:04:27.188688+05:30",
+    "id": "nightly-chat-20261104-2300",
+    "reviewed_on": "2026-11-04",
+    "scheduled_for": "2026-11-04T23:00:00+05:30",
+    "started_at": "2026-11-04T23:00:11.516362+05:30",
     "window": {
-      "from": "2026-10-29T23:04:24+05:30",
-      "through": "2026-10-30T23:04:28+05:30"
+      "from": "2026-11-03T23:04:50+05:30",
+      "through": "2026-11-04T23:00:13+05:30"
     },
     "coverage_kind": "partial",
-    "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+    "coverage": "Broad3–4Nov retrieval returned mostly3Nov UTC summaries, including lateUTC trait corrections on4Nov local;4Nov-only gap query returned no matches. Supplied current user excerpts/user-knowledge summaries reviewed separately; previous partial review reused. No raw archive/media/audio inspection; query restatements/assistant claims excluded. Current saved remotea1ba2f7/brainv17 and current Director MD read.",
     "complete_history_checkpoint_advanced": false,
     "research_checkpoint_advanced": false,
     "research_review_performed": false,
-    "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
-    "pending": [
-      "Unretrieved raw chats and sparse dates/ranges retained",
-      "Original source/output photo, exact crop and bird visibility inspection",
-      "Actual audio quality, sync, pending research/control/customer tests",
-      "Writer separately-owned paused/unapplied result retained; not resumed"
-    ],
     "media_tests": 0,
     "timer_changes": false,
-    "validation": {
-      "preservation_checks": 28,
-      "structures_valid": 3,
-      "music_qc": "PASS resources7platforms14lessons",
-      "music_runtime_validate": "PASS",
-      "media_tests": 0,
-      "independent_text_cases": 6,
-      "independent_review": "/root/qc30",
-      "status": "passed",
-      "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
-    },
-    "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
+    "branch": "Wednesday chat-only; earlier unverified Sunday research remains pending.",
     "agent_outcomes": {
-      "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
-      "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
-      "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
-      "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
-      "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
-      "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
-    }
+      "Daksh": "Registry task advances partially with two source-backed characters; all-cast/source/media gaps retained, no invented approval/completion.",
+      "Director": "Versioned20%–40% default with local exceptions; innocent/perceptive Naina, source-confirmed Vikram traits and optional locked-scope visual metaphors; MD latest layer synchronized pending save.",
+      "Music/Suno": "MUS-017 reference-preserving lyric expansion/at-least4-minute target with actual-duration boundary; helper unchanged.",
+      "Dubbing": "No new supported domain correction.",
+      "Socials": "Existing identity/outfit preservation and caption grouping retained; no new global rule from repeated image requests.",
+      "maniik": "No new sourced responsibility/plan correction; no monitoring duplicated."
+    },
+    "pending": [
+      "Raw chat/media/source coverage gaps and exact origin timestamps for supplied eye/metaphor summaries",
+      "Remaining full cast registry/source audit and shared project mirror",
+      "Actual audio duration/reference listening and image/performance QA",
+      "Writer paused/unapplied; excluded maintenance and Location untouched",
+      "Earlier1November Sunday research unverified; research checkpoint retained"
+    ],
+    "validation": {
+      "preservation_assertions": 79,
+      "skill_structures": 2,
+      "director_ledger": "VALID39",
+      "music_resource_and_runtime": "PASS7platforms17lessons",
+      "registry_characters": 2,
+      "registry_complete": false,
+      "mirror_latest_layer_matches": true,
+      "prior_md_bytes_preserved": true,
+      "media_tests": 0,
+      "independent_review": "PASS read-only /root/qc_nov4;7 text boundary decisions; separate approved tag source added",
+      "independent_text_cases": 7,
+      "status": "passed",
+      "limits": "Source/text/record validation only; no visual/audio/runtime/performance or full-history claim"
+    },
+    "persistence_contract": "Saved only after actual skill pushes and guarded same-identity Library replacements."
   },
   "manual_history_reviews": [
     {
@@ -285,6 +290,99 @@
       "persistence_contract": "This partial-review record is durable only after scoped save and remote verification; complete-history and research checkpoints retained.",
       "agent": "ai-music-director",
       "outcome": "No new domain lesson; existing controls and pending audio tests retained. Suno helper inspected by read-only worker, unchanged."
+    },
+    {
+      "id": "nightly-chat-20261030-2300",
+      "reviewed_on": "2026-10-30",
+      "scheduled_for": "2026-10-30T23:00:00+05:30",
+      "started_at": "2026-10-30T23:04:27.188688+05:30",
+      "window": {
+        "from": "2026-10-29T23:04:24+05:30",
+        "through": "2026-10-30T23:04:28+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
+      "pending": [
+        "Unretrieved raw chats and sparse dates/ranges retained",
+        "Original source/output photo, exact crop and bird visibility inspection",
+        "Actual audio quality, sync, pending research/control/customer tests",
+        "Writer separately-owned paused/unapplied result retained; not resumed"
+      ],
+      "media_tests": 0,
+      "timer_changes": false,
+      "validation": {
+        "preservation_checks": 28,
+        "structures_valid": 3,
+        "music_qc": "PASS resources7platforms14lessons",
+        "music_runtime_validate": "PASS",
+        "media_tests": 0,
+        "independent_text_cases": 6,
+        "independent_review": "/root/qc30",
+        "status": "passed",
+        "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
+      },
+      "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
+      "agent_outcomes": {
+        "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
+        "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
+        "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
+        "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
+        "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
+        "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
+      }
+    },
+    {
+      "id": "nightly-chat-20261103-2300",
+      "reviewed_on": "2026-11-03",
+      "scheduled_for": "2026-11-03T23:00:00+05:30",
+      "started_at": "2026-11-03T23:04:46.352147+05:30",
+      "window": {
+        "from": "2026-10-30T23:04:28+05:30",
+        "through": "2026-11-03T23:04:50+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad31Oct–3Nov retrieval plus focused1–2Nov and3Nov partitions; supplied direct recent user excerpts; reused saved23–30 partial baseline. Current remote38874e1, current brainv16 and Director MD V5.1 overlay/reports inspected. Raw chats/media and gaps remain unavailable; query restatements/assistant claims excluded as approvals.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Tuesday chat review;31Oct interrupted review not reported saved;1–2Nov completed coordinator results and1Nov Sunday research remain unverified, not fabricated or backfilled.",
+      "agent_outcomes": {
+        "Daksh": "Current source/package-vs-install evidence audit; requested character-trait asset absent from current remote, no invented traits/completion.",
+        "Director": "Current modes/compiler/frame correction/eye/tag defaults reconciled; older scoped exceptions and physical blocking retained.",
+        "Dubbing": "No new supported domain rule; current audible/visual and exact-word controls retained.",
+        "Music/Suno": "Scoped vocal/humming/flute progression, separate high-peak cue and both-fields reference delivery; helper unchanged.",
+        "Socials": "Shared FB/IG and separate Pinterest fields applied to active routing; source-local outfit restoration retained.",
+        "maniik": "Dated review-first/Director-PC/attribution addendum; no new claimed assignments or completed tasks."
+      },
+      "pending": [
+        "Full raw history and source/output visual/audio inspection",
+        "Actual composition previews/corrected images and current face-sheet mapping",
+        "3Nov character-performance request: canonical asset/approved traits and mirror evidence unavailable",
+        "Writer paused/unapplied; canonical source absent; no maintenance executed",
+        "Sunday1Nov research and intervening coordinator save outcomes unverified; old research checkpoints retained",
+        "V6.2 motion selector/catalog and other exports not treated as live-installed from report alone"
+      ],
+      "validation": {
+        "preservation_assertions": 105,
+        "skill_structures": 5,
+        "literal_tag_cases": 3,
+        "music_mode_cases": 2,
+        "director_ledger": "VALID38",
+        "music_resources": "PASS7platforms16lessons",
+        "music_runtime": "PASS",
+        "media_tests": 0,
+        "independent_text_review": "10 cases reviewed by /root/qc_nov3; root repaired both active-case contradictions and retained historical copies",
+        "independent_text_cases": 10,
+        "status": "passed",
+        "limits": "Text/source/structure only; no media, live model, native-resolution, speed, popularity or archive-completeness claim"
+      },
+      "persistence_contract": "Saved only after actual scoped pushes/remote content verification and same-identity brain replacement."
     }
   ]
 }

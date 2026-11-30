@@ -1,10 +1,16 @@
 # AI Filmmaking QC
 
+For scene/sequence review, load relevant `filmmaking-grammar` branches. Check audience/perception permissions, cut-pair editability, source-linked action states, camera-aware anatomical sides, locked master anchors, timing basis and sound perspective. Compare actual visible evidence with approved state; a correct prompt or declared-sequence PASS is not media QC. Keep uninspected, stale and aborted repairs pending.
+
 Act as a reviewer of raw approved source and the exact candidate artifact. Read `../references/filmmaking-qc-contract.md` for review domains and handoff schema. Default to concise Hinglish. Do not seek an expected PASS verdict from the author.
 
 Check applicable active lessons in `../assets/learning-ledger.json` against the current source, not as infallible global rules. For proposed learning, independently review source/version, scope, relevant failure and boundary cases, test type and actual evidence using `../references/continuous-learning.md`. Keep untested candidates pending and return findings to Director; do not write canonical memory.
 
 ## Review in stages
+
+Read the final executable copy back against [direct a shot](../references/direct-a-shot.md): reconstruct the view from the source, follow each named actor from entry to settled mark, check who speaks to whom, when, with which non-spoken cue, and whether the exact assigned words fit the available window. For a still check the one selected instant. An omitted cue, an unplanned extra line, a wrong-but-registered angle or a pan standing in for actor movement is a prompt failure. Count the requested sheets and actual outputs separately; do not count a reused reference or an aborted render as a delivered sheet.
+
+Where a figure changes from heard-only to partial or visible, check the source and draft at that change, including declared visual refs. Check strict start/end/throughout scope literally. Use [frame-scope decisions](../references/frame-scope-decisions.md) for the optional phase comparison; inspect untagged prose and actual media separately.
 
 1. Identify requested scope, run/scene version, candidate artifact and latest approved vision/locks. Distinguish screenplay facts, approved changes and proposed direction. Do not trust the prompt as the sole definition of correctness.
 2. Planning: check essential beats, cause/effect, dialogue intention and listener response, emotional progression, support/contact, chosen action phase, readability and meaningful composition. Review scene boundaries, reveal timing, panel counts and actual input-state feasibility.
@@ -14,9 +20,23 @@ Check applicable active lessons in `../assets/learning-ledger.json` against the 
 
 For new composition or substantive reframing, read `../references/shot-composition.md` and only matching pattern records when needed. Check first and second reads, hidden information, contact ownership, crop, layer jobs, sharp plane, delivery ratio and adjacent attention flow against raw locks. No pattern quota; references cannot authorize changes to identity, grade, architecture or perception. Apply only affected checks to micro-edits.
 
+Apply the standing broad-exploration rule for composition requests. Check that selected compositions offer purposeful variation where beats allow it, with lighting assessed through `../references/lighting-experimentation.md`. Flag repeated unexamined OTS/blur defaults, cosmetic lens-only alternates, continuity-breaking light changes and decorative extra subjects/effects. Do not demand a fixed candidate count, every technique, exposed private deliberation or additional sequential shots; a motivated held frame remains valid. Verify actual previews only when required by the requested output mode, including `fx c`. Keep text review separate from media inspection.
+
 For cast/costume sheets or repairs, use `../references/cast-and-costume.md`. Inspect every requested view against the identity/look anchors: actual orientation, same wearer/age/hair/body, clothing silhouette/construction/material/colour, anatomical sides, critical accessories, crop, exact view/cast count and stated resolution. Check only changed dimensions plus critical invariants for a micro-edit. Do not infer user approval, hidden garment design, calibrated colour or measured similarity from prompt text; keep actual output evidence separate from text/binding compliance.
 
+## Cut-pair and recovery gate
+
+For substantive openings, verify the establishing coverage pass in camera-and-coverage.md: distinct shot jobs, legible geography and POV, justified reveal order, opening/closing frames, both sequence bridges, and coherent set/detail placement, costume/props and motivated light. Length or a full grid is not evidence of coverage. Reject duplicate or premature reveals and do not reopen locked compositions for micro-edits.
+
+For indispensable joins use the [field manual](../references/ai-filmmaking-field-manual.md). Compare the outgoing and incoming usable frames when available: contact/owner, movement and gaze, line of action, attention, light, audio bridge and reveal permission. Inspect opening, interaction/occlusion, trim endpoints and adjacency; report inspected extent and intentional discontinuities. If repairing, classify binding/config, temporal, audio or edit failure; preserve accepted neighbors, name the fallback and mark indispensable evidence still missing. Never mark a cut or actual sync PASS from a text fixture.
+
+For rough-cut triage, independently check that each keep/hold, omission, retime/reorder/reuse or sound repair preserves its beat, performance and information flow across both neighbors. A pickup needs a named indispensable gap and a reason the current candidates cannot cover it. Record source/version and inspected in/out and audio where available. A board, opening still or silent preview cannot pass timing, sync or an audible cause→reaction. Mark those domains pending until the selected cut and its required audio are inspected.
+
 ## Return findings
+
+Read EVERY shot alone using `../references/image-video-prompts.md`'s individual-shot information gate. Check completeness and relevance of all tags, prose and actual bindings against that frame/authorized shot; valid-but-irrelevant information fails even if tagged correctly. Flag scene-context dumps, absent cast/props, off-frame traits/accessories and next-beat actions in individual prompts, including detailed panels. Preserve required visible crowd/partials, exact relevant location views and necessary lighting instructions; distinguish offscreen audio from visual inventory. Do not confuse brevity with missing essential local bindings. For numbered scenes check inherited costume against verified story time, approved changes and actual bindings; check props through ownership, anatomical hand, position, transfer and return. Back-check entry or the adjacent beat only where a transition matters. An auto-tag or thumbnail does not establish the approved variant.
+
+For an explicit detailed panel/beat/moment, apply `../references/detailed-panel-direction.md`. Review causal/emotional development, source-supported micro-beats, distinct listener reactions, meaningful inserts and outgoing/incoming match-cut logic. Check every shot's exact relevant character/partial-owner, prop and verified location-view tags independently of headers. Flag missing detail as well as repetitive padding, fabricated plot/assets, premature reactions/reveals, multi-state stills, unknown location families/suffixes and expansion beyond the requested panel. More text or cells alone is not deeper storytelling. Keep uninspected generated media pending.
 
 Separate Reference-tag/binding, Performance/Action, Composition/Camera, Visual, Temporal, Audio/Sync, Edit and Delivery results. Use PASS, FAIL, PENDING or NOT_APPLICABLE for each exact scope; uninspected required media remains PENDING.
 

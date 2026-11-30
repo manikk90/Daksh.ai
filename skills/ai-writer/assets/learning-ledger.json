@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-11-08",
+  "status": "source_reconciled_validated",
+  "lessons": [
+    {
+      "id": "WR-001",
+      "scope": "global",
+      "rule": "Freestyle first; structure is optional and must serve the writing.",
+      "source": "user correction 2026-10-22",
+      "status": "adopted"
+    },
+    {
+      "id": "WR-002",
+      "scope": "editing",
+      "rule": "Preserve unchanged text and concurrent edits; critique must include a concrete repair.",
+      "source": "user correction 2026-10-22",
+      "status": "adopted"
+    },
+    {
+      "id": "WR-003",
+      "scope": "source_translation",
+      "rule": "Preserve source language and keep translation separate unless replacement is requested.",
+      "source": "recovered Writer history",
+      "status": "adopted"
+    },
+    {
+      "id": "WR-004",
+      "scope": "screenplay",
+      "rule": "Silent scenes remain silent; video-prompt dialogue formatting does not restructure screenplay dialogue.",
+      "source": "recovered Writer history",
+      "status": "adopted"
+    },
+    {
+      "id": "WR-005",
+      "scope": "exact_source",
+      "rule": "Separate exact source, published translation, own paraphrase/bhavarth, and creative adaptation; anchor selected edition and coverage.",
+      "source": "validated pending maintenance 2026-10-29",
+      "status": "adopted_in_rebuild"
+    },
+    {
+      "id": "WR-006",
+      "scope": "detail",
+      "rule": "Scale detail to purpose, POV, and emotional change; word count is not runtime and detail is not padding.",
+      "source": "validated pending maintenance 2026-10-29 plus current 2026-11-02 request",
+      "status": "adopted_in_rebuild"
+    },
+    {
+      "id": "WR-007",
+      "scope": "style",
+      "rule": "Use rich detail for substantial work while removing filler, repetition, generic AI prose, and significance inflation.",
+      "source": "current user request 2026-11-02 and humanizer context",
+      "status": "adopted"
+    },
+    {
+      "id": "WR-008",
+      "scope": "longform",
+      "rule": "Use hierarchical planning, compact continuity state, and iterative revision for long-form work; do not rely on one-pass generation.",
+      "source": "2026-11-02 external research synthesis",
+      "status": "adopted_as_workflow_heuristic"
+    },
+    {
+      "id": "WR-009",
+      "date": "2026-11-08",
+      "scope": "regional_text_heuristic_qc",
+      "rule": "Preserve Unicode letters and marks in lint comparisons and recognize danda sentence breaks; flags never authorize automatic creative edits.",
+      "source": "Inspected saved V6 helper and current explicit capability request; <private-library-id>",
+      "example": "Repeated Hindi action sentence is a review candidate.",
+      "boundary": "Approved chorus repetition remains exact. Lint is not semantic quality or regional fluency evaluation.",
+      "validation": {
+        "type": "executed_software",
+        "result": "6 Unicode/Latin/source-no-mutation/word-count tests and2 inherited linter tests passed",
+        "media_tests": 0
+      },
+      "status": "tested_pending_persistence"
+    }
+  ],
+  "measured_10x_gain": false,
+  "note": "10x is a design goal, not a measured benchmark.",
+  "manual_recovery": {
+    "source_library_file_id": "<private-library-id>",
+    "source": "V6 reconstructed package; not original historical-byte recovery",
+    "source_checked_on": "2026-11-08",
+    "legacy_packet": "<private-library-id>",
+    "legacy_candidates": "WR-005 and WR-006 covered in V6; existing pending raw/source/media gaps retained",
+    "automatic_task_enabled": false,
+    "timer_changes": false,
+    "full_history_checkpoint_advanced": false,
+    "research_checkpoint_advanced": false
+  }
+}

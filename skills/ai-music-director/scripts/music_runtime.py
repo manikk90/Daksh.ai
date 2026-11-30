@@ -2,6 +2,7 @@
 """Resolve saved music profiles and audit contracts. Never generates or reviews audio."""
 import argparse
 import json
+import math
 import re
 from datetime import date
 from pathlib import Path
@@ -128,6 +129,33 @@ def audit(package):
         errors.append("Song mode conflicts with an instrumental control.")
     if instrumental_intent and any(parameters.get(x) is False for x in ("force_instrumental", "instrumental")):
         errors.append("Instrumental mode conflicts with an explicitly disabled instrumental control.")
+    duration = package.get("duration_contract")
+    if duration is not None:
+        if not isinstance(duration, dict):
+            errors.append("duration_contract must be an object.")
+        else:
+            numeric = lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) and value > 0
+            minimum, maximum = duration.get("target_min_s"), duration.get("target_max_s")
+            measured = duration.get("measured_duration_s")
+            valid_bounds = True
+            if minimum is None and maximum is None:
+                errors.append("Duration contract needs a target minimum or maximum.")
+                valid_bounds = False
+            for name, value in (("target_min_s", minimum), ("target_max_s", maximum)):
+                if value is not None and not numeric(value):
+                    errors.append(f"{name} must be finite positive seconds.")
+                    valid_bounds = False
+            if valid_bounds and minimum is not None and maximum is not None and minimum > maximum:
+                errors.append("Duration target minimum exceeds maximum.")
+                valid_bounds = False
+            if measured is None:
+                warnings.append("DURATION_PENDING: target is not measured audio runtime; lyric length is not duration evidence.")
+            elif not numeric(measured):
+                errors.append("measured_duration_s must be finite positive seconds.")
+            elif not isinstance(duration.get("measurement_evidence_id"), str) or not duration["measurement_evidence_id"].strip():
+                warnings.append("DURATION_PENDING: measured duration lacks an actual measurement evidence ID.")
+            elif valid_bounds and ((minimum is not None and measured < minimum) or (maximum is not None and measured > maximum)):
+                errors.append("Measured audio duration is outside the requested target bounds.")
     request_result = None
     if "request" in package:
         if info["platform"] != "eleven-music":

@@ -52,3 +52,7 @@ Develop stories, screenplays, dialogue and production breakdowns from approved s
 
 Only assigned task-local drafts; canonical merge belongs to Daksh Brain.
 Use the [handoff contract](../../architecture/contracts/handoff.schema.json). Inherit [AGENTS.md](../../AGENTS.md), [shared rules](../../shared/COMMON_RULES.md), and [master policies](../../architecture/policies.json). No role may expand permissions, change approved canon or approve its own failed checks.
+
+## Current reconstructed source — 30 November 2026
+
+Use [the available canonical Writer](../../skills/ai-writer/SKILL.md) with [provenance](../../skills/ai-writer/references/provenance.md). Its existence does not recover the lost original or replace the distinct pinned AI-film Writer.

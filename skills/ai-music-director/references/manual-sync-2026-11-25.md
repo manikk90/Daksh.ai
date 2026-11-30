@@ -1,0 +1,9 @@
+# Naina-only aarti: source-local handoff
+
+Evidence: relevant user correction summaries supplied in the 25 November 2026 manual-sync session (18–25 November history), plus the linked current authored source. Original source screenshots/audio and generated production media were not inspected in this sync. Adopt textual instructions in their stated scope; retain visual/audio verification as pending. A saved rule does not prove the corresponding production work was delivered.
+
+For the latest Laddu Gopal aarti request, lead with Naina alone in a sweet age-appropriate girl voice; add chorus only at the later requested entry. Keep the theme/arrangement tied to the actual supplied reference music once available. Naina's blind, innocent character does not acquire visual-perception lyrics or an eyesight cure.
+
+Return the requested Lyrics, Styles prompt and available settings as separate pasteable fields. Preserve the approved “मेरे लड्डू गोपाल / मेरे नंद के लाल” source wording only when recovered from actual supplied lyrics; a remembered refrain is not the complete original song. Do not reconstruct missing lyrics while claiming transcription of `Laddu Gopal(2).mp3`. Audio-listening, exact melody/raga/BPM, lyric transcription, voice identity and reference match stay AUDIO_PENDING until the file is inspected and results heard. Do not promise exact voice cloning from a style prompt.
+
+Keep the Vikram-villain lyrics/whistle brief separate: cunning, socially perceptive, controlled manipulation; rejected lyric drafts are not approved canon. Preserve cue-local humming-only/flute-heavy, sad->grand->flute-tail and fast-epic-raga variants independently. The instrumental helper's no-vocals rule never cancels an explicitly requested Naina vocal/chorus branch. Verify current interface controls when actually recommending platform settings; do not promote old control notes into a current researched claim.

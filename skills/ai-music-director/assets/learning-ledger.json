@@ -290,6 +290,140 @@
         "evidence": "Direct supplied user chain and current-source comparison; music resource/runtime validators PASS; independent /root/qc30 six text boundary cases; root verified premature save wording removed. AUDIO_PENDING.",
         "audio_status": "PENDING"
       }
+    },
+    {
+      "id": "MUS-015",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-03",
+      "source_kind": "current_user_instruction",
+      "source": "Supplied Ai music31Oct–3Nov and Female Humming2Nov user excerpts; dated user summaries corroborate vocal-only→flute. Assistant80/20 proposal and generated lyrics/audio claims not promoted.",
+      "scope": {
+        "skill": "ai-music-director",
+        "project": "Laddu Gopal",
+        "task": "31Oct–2Nov lyric/humming extension"
+      },
+      "rule": "Route the explicitly requested metaphorical Krishna/Laddu Gopal grief lyrics/raag-alap as vocal work, then apply the identified female wordless-humming branch. Its vocal-only request is later amended by explicit flute support/flute-heavy direction; allow only that requested instrumental addition, remove conflicting earlier no-vocal/no-instrument controls.",
+      "boundary": "Do not restore a full ensemble, sung words, fixed80/20 mix, named raga or specific voice from assistant text. The earlier instrumental master remains separately instrumental; no voice training or audio quality is proved.",
+      "example": "Latest humming plus flute request permits flute; separate high-peak cue does not inherit a quiet tail.",
+      "counterexample": "An unchanged instrumental request stays no-vocal; another Hindi song does not inherit reference-request English.",
+      "validation": {
+        "kind": "source_scope_text",
+        "status": "TEXT_RULE",
+        "evidence": "Direct supplied user text compared with saved lessons; validators/fresh cases recorded in nightly review.",
+        "audio_status": "PENDING"
+      }
+    },
+    {
+      "id": "MUS-016",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-03",
+      "source_kind": "current_user_instruction",
+      "source": "Supplied Ai music31Oct–3Nov and Female Humming2Nov user excerpts; dated user summaries corroborate vocal-only→flute. Assistant80/20 proposal and generated lyrics/audio claims not promoted.",
+      "scope": {
+        "skill": "ai-music-director",
+        "project": "Laddu Gopal",
+        "task": "3Nov raga-first epic cue and reference-song delivery"
+      },
+      "rule": "For the identified new epic cue, start with its requested raga/vocal phrase and reprise it at a high final peak with requested flute/bells/conch. Preserve this distinct ending versus MUS-014 flute tail. For the separately identified reference-track request return both Lyrics and Styles, English lyrics when requested there.",
+      "boundary": "No global English default, guessed BPM/raga/artist voice, copied reference melody/lyrics or exact-style/listening claim from uninspected audio. Audio tests remain pending.",
+      "example": "Latest humming plus flute request permits flute; separate high-peak cue does not inherit a quiet tail.",
+      "counterexample": "An unchanged instrumental request stays no-vocal; another Hindi song does not inherit reference-request English.",
+      "validation": {
+        "kind": "source_scope_text",
+        "status": "TEXT_RULE",
+        "evidence": "Direct supplied user text compared with saved lessons; validators/fresh cases recorded in nightly review.",
+        "audio_status": "PENDING"
+      }
+    },
+    {
+      "id": "MUS-017",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-04",
+      "source_kind": "current_user_instruction",
+      "source": "Supplied4November Ai music user excerpt after emotional map final.mp3: music same rkhna h or deep pr raag lyrics ho; lyrics jayada ko atleast4mintue tak. Audio not inspected;4Nov focused history query no matches.",
+      "scope": {
+        "skill": "ai-music-director",
+        "task": "Identified emotional-map reference cue, deeper raag lyrics and at-least4-minute target; no exact cue ID supplied"
+      },
+      "rule": "Keep the referenced music/arrangement as the requested anchor while developing deeper raag-oriented lyrics with enough meaningful sections/authorized repeats for an at-least4-minute target. Preserve locked words and source-specific language; include both requested Lyrics/Styles fields. Distinguish target duration, estimated delivery and actual measured audio duration.",
+      "boundary": "Do not claim same music, exact melody/BPM, listening, four-minute runtime or model support from lyric length/text alone. Do not copy reference-song lyrics/melody or invent a named raga. The older English-reference brief is not a global language change. Deeper lyrical treatment does not assign an unrequested deep-pitch singer.",
+      "example": "At least4minutes calls for a fuller structured lyric plan with timing marked provisional.",
+      "counterexample": "A short unrelated cue does not inherit4minutes, and uninspected audio cannot be called matched.",
+      "validation": {
+        "kind": "source_scope_text",
+        "status": "TEXT_RULE",
+        "evidence": "Supplied user text compared with existing reference/duration boundaries; validators/fresh review recorded separately.",
+        "audio_status": "PENDING"
+      }
+    },
+    {
+      "id": "MUS-018",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-08",
+      "source_kind": "existing_user_rule_software_enforcement",
+      "source": "MUS-017 supplied4November emotional-map at-least4-minute instruction; explicit8November learning/capability enhancement request. No new audio inspected.",
+      "scope": {
+        "skill": "ai-music-director",
+        "task": "Optional duration-constrained output package auditing;4-minute value stays emotional-map cue-local"
+      },
+      "rule": "Audit target bounds separately from measured duration/evidence. Missing actual measurement/evidence stays DURATION_PENDING; invalid bounds or evidenced out-of-target measurements fail the contract.",
+      "example": "target_min_s240 with no measurement stays pending; actual239seconds with measurement evidence fails.",
+      "counterexample": "Long lyrics or a requested240second provider setting do not prove a4-minute rendered file; unrelated cues retain their own targets.",
+      "boundary": "Offline metadata checks do not inspect audio, verify evidence authenticity, reference match, quality, speed or user approval. No new provider support or account claim.",
+      "validation": {
+        "kind": "offline_software_regression",
+        "status": "PASS",
+        "evidence": "37 music runtime tests passed including5 new duration test methods with finite/type/order/evidence/minimum boundaries; resource/runtime validators passed separately.",
+        "audio_status": "PENDING"
+      }
+    },
+    {
+      "id": "MUS-019",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-10",
+      "source_kind": "supplied_direct_user_excerpt_and_retrieved_user_summary_relay",
+      "source": "Supplied hype.mp3 (<private-library-id>) request: mujhe isme haaa haaa haaa hmm hmmm hmmm,jaisi vocals chahiye or music bhi same; later bilkul chota rkho isko. Coordinator-relayed user-summary timestamp 2026-11-10T06:15:46Z corroborates wordless vocals/reference preservation; exact timestamp for compactness request unavailable. Audio uninspected.",
+      "scope": {
+        "skill": "ai-music-director",
+        "task": "Identified hype.mp3 reference wordless-vocal revision; requested brevity with unresolved wording-versus-audio-length meaning"
+      },
+      "rule": "Treat requested haa/hmm sounds as wordless vocal material; retain the supplied reference music as the requested arrangement anchor. Keep the reply compact as an operational interpretation of requested brevity, without claiming the excerpt establishes whether wording or cue length should be shortened. Remove conflicting instrumental-only/no-vocal controls for this vocal branch and avoid unrequested lyric verses.",
+      "boundary": "Bilkul chota alone does not disambiguate wording versus cue length or specify a numeric duration. Do not infer exact melody, BPM, singer, raga, instrumentation or a successful reference match from uninspected audio. Leave this cue duration unresolved; the separate MUS-017 at-least4-minute target remains scoped there. Other strict instrumentals retain no-voice controls.",
+      "example": "Compact direction: Preserve the reference arrangement; add sustained haa phrases and gentle hmm humming, wordless vocals only. This expresses a target, not a verified match.",
+      "counterexample": "A separately requested instrumental cue keeps no vocals; the emotional-map lyric expansion retains its own duration target.",
+      "validation": {
+        "kind": "source_scope_text",
+        "status": "TEXT_RULE",
+        "evidence": "2026-11-10: source/scope comparison plus5 offline contract cases passed (compact wordless prompt, conflicting instrumental rejection, separate dark instrumental, retained240s pending target, synthetic239s failure); resource validator7platforms20lessons, runtime validator and37existing runtime tests passed. No listening/audio/model execution. Fresh source review caught compactness ambiguity; root softened wording-vs-duration claim and retained it unresolved. No numeric duration adopted.",
+        "audio_status": "PENDING"
+      }
+    },
+    {
+      "id": "MUS-020",
+      "version": 1,
+      "status": "active",
+      "recorded_at": "2026-11-10",
+      "source_kind": "supplied_direct_user_excerpt_and_retrieved_user_summary_relay",
+      "source": "Supplied dark/slow style request: ek dark or slow music k liye style dedo; thoda experiment kro instruments m unique ho jo abtk use na hui ho. Coordinator-relayed user-summary timestamps 2026-11-10T15:21:16Z and 2026-11-10T15:22:46Z. Separate kitchen.mp3 (<private-library-id>) identification request/audio not inspected; no heard instruments established.",
+      "scope": {
+        "skill": "ai-music-director",
+        "task": "10November dark, slow cue with experimental instrument selection"
+      },
+      "rule": "For this cue preserve the dark mood and slow pace while proposing a coherent, less familiar instrumental combination with clear lead, foundation and sparse accent roles. Compare with available current-brief palettes where possible; present novelty as a creative proposal rather than a verified never-used history.",
+      "boundary": "Do not impose experimental timbres on unrelated devotional or locked-reference cues, infer heard instruments from kitchen.mp3, claim exhaustive prior-use knowledge, or change an existing vocal/instrumental constraint. No generated or listened result proves timbral success.",
+      "example": "Proposed palette: glass harmonica as a sparse lead, low bowed-metal resonance as the foundation and occasional dry wood clicks; restrained slow development. Instrument choices are a proposal, not source-track identification.",
+      "counterexample": "A locked bansuri-led reference keeps its requested palette unless that revision explicitly asks to experiment.",
+      "validation": {
+        "kind": "source_scope_text",
+        "status": "TEXT_RULE",
+        "evidence": "2026-11-10: source/scope comparison plus5 offline contract cases passed (compact wordless prompt, conflicting instrumental rejection, separate dark instrumental, retained240s pending target, synthetic239s failure); resource validator7platforms20lessons, runtime validator and37existing runtime tests passed. No listening/audio/model execution.",
+        "audio_status": "PENDING"
+      }
     }
   ],
   "research_candidates": [],
@@ -417,47 +551,57 @@
     "research_checkpoint_advanced": false
   },
   "last_partial_chat_review": {
-    "id": "nightly-chat-20261030-2300",
-    "reviewed_on": "2026-10-30",
-    "scheduled_for": "2026-10-30T23:00:00+05:30",
-    "started_at": "2026-10-30T23:04:27.188688+05:30",
+    "id": "nightly-chat-20261108-2300",
+    "reviewed_on": "2026-11-08",
+    "scheduled_for": "2026-11-08T23:00:00+05:30",
+    "started_at": "2026-11-08T23:00:02+05:30",
     "window": {
-      "from": "2026-10-29T23:04:24+05:30",
-      "through": "2026-10-30T23:04:28+05:30"
+      "from": "2026-10-23",
+      "through": "2026-11-08T23:03:28+05:30"
     },
     "coverage_kind": "partial",
-    "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+    "coverage": "Broad23Oct–8Nov retrieval; focused4–8Nov and retained-gap24–31Oct/5–7Nov checks. Prior saved partial nightly reviews and8Nov manual review reused. Direct supplied excerpts separated from dated user summaries, assistant reports/proposals and inspected software/docs. Gap retrieval c0 was query echo and excluded. No full raw chat or original/output media.",
     "complete_history_checkpoint_advanced": false,
     "research_checkpoint_advanced": false,
-    "research_review_performed": false,
-    "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
-    "pending": [
-      "Unretrieved raw chats and sparse dates/ranges retained",
-      "Original source/output photo, exact crop and bird visibility inspection",
-      "Actual audio quality, sync, pending research/control/customer tests",
-      "Writer separately-owned paused/unapplied result retained; not resumed"
-    ],
+    "research_review_performed": true,
+    "research_extent": "Selected official dated docs/changelogs and original paper/repo only; per-source records retain dates and coverage gaps. No complete ecosystem/release scan.",
     "media_tests": 0,
     "timer_changes": false,
-    "validation": {
-      "preservation_checks": 28,
-      "structures_valid": 3,
-      "music_qc": "PASS resources7platforms14lessons",
-      "music_runtime_validate": "PASS",
-      "media_tests": 0,
-      "independent_text_cases": 6,
-      "independent_review": "/root/qc30",
-      "status": "passed",
-      "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
-    },
-    "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
     "agent_outcomes": {
-      "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
-      "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
-      "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
-      "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
-      "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
-      "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
+      "Daksh": "Retained source-role/continuation rules; bounded research baseline review and pilot acceptance-case increment recorded.",
+      "Director": "No new chat rule; exact identity/frame/cast locks retained. Dated export/Flow/research candidates pending media/account checks.",
+      "Dubbing": "Current remote directory absent; prior recovery HTTP422 recorded in current saved state. Official clone-strength/SFX findings returned unapplied; no checkpoint moved.",
+      "Music/Suno": "Retained scoped lyrics/4minute target; verified Studio added-audio exclusions/fine pitch and MCP boundaries. Helper unchanged.",
+      "Socials": "Saved-source candidate:8Nov five portrait remove-specs/light-pink batch separate from orange half-sleeve portrait and vertical/horizontal poster variants.",
+      "maniik": "No new responsibility/plan correction. Refined pagination evidence completeness from official baseline; no monitoring duplicated."
+    },
+    "pending": [
+      "Raw account chats/sparse retained dates and exact media/reference mappings",
+      "Current Dubbing skill unavailable; known-good and validated8Nov candidate recovery still unapplied",
+      "Prior unresolved independent media/audio/native-resolution/voice/duration/geometry/customer tests",
+      "Meta changelog429 transient gap; no finding inferred",
+      "Writer original task paused;29Oct pending result consumed with8Nov manual recovery status; not executed/resumed",
+      "Location skill untouched; separately saved/result history only; earlier unverified missed runs not backfilled"
+    ],
+    "validation": {
+      "status": "passed",
+      "preservation_assertions": 107,
+      "skill_structures": 5,
+      "director_ledger": "VALID40",
+      "music_runtime_regressions": 37,
+      "socials_media_contract_regressions": 14,
+      "daksh_source_audit_regressions": 8,
+      "music_resource_and_runtime": "PASS7platforms18lessons and runtime validator",
+      "independent_text_cases": 10,
+      "independent_text_review": "PASS /root/integration_qc; source/scope only",
+      "media_tests": 0,
+      "limits": "No media/audio/native resolution/model/account/customer/speed or whole-archive proof"
+    },
+    "persistence_contract": "Actual scoped Git push and reconciled remote content verification required; canonical Brain replacement separately guarded.",
+    "start_evidence": "Clock gate observed23:00:02IST; maintenance retrieval initiated after gate. Initial22:58runtime wake used only preflight/discovery.",
+    "separately_owned_results": {
+      "Writer": "Own original task observedpaused; matching29Oct resultunapplied.8Nov manual recovery separately saved, not nightly execution.",
+      "Location": "Own8Nov00:00 matching result reports saved no-change review; original media pending. Result only consumed; no skill read/write."
     }
   },
   "partial_chat_review_history": [
@@ -532,6 +676,212 @@
       "persistence_contract": "This partial-review record is durable only after scoped save and remote verification; complete-history and research checkpoints retained.",
       "agent": "ai-music-director",
       "outcome": "No new domain lesson; existing controls and pending audio tests retained. Suno helper inspected by read-only worker, unchanged."
+    },
+    {
+      "id": "nightly-chat-20261030-2300",
+      "reviewed_on": "2026-10-30",
+      "scheduled_for": "2026-10-30T23:00:00+05:30",
+      "started_at": "2026-10-30T23:04:27.188688+05:30",
+      "window": {
+        "from": "2026-10-29T23:04:24+05:30",
+        "through": "2026-10-30T23:04:28+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad29–30October retrieval, focused30October gap query and23–28 retained-gap query; supplied direct user excerpts/current instructions and current saved skill/brain records. Earlier partial23–29 review reused. Query restatements, assistant briefings/output claims and out-of-window results excluded as new user evidence. Raw archive and source/output media unavailable.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "branch": "Friday chat-only; separate Friday audio briefing is assistant-reported, not fresh adopted documentation evidence.",
+      "pending": [
+        "Unretrieved raw chats and sparse dates/ranges retained",
+        "Original source/output photo, exact crop and bird visibility inspection",
+        "Actual audio quality, sync, pending research/control/customer tests",
+        "Writer separately-owned paused/unapplied result retained; not resumed"
+      ],
+      "media_tests": 0,
+      "timer_changes": false,
+      "validation": {
+        "preservation_checks": 28,
+        "structures_valid": 3,
+        "music_qc": "PASS resources7platforms14lessons",
+        "music_runtime_validate": "PASS",
+        "media_tests": 0,
+        "independent_text_cases": 6,
+        "independent_review": "/root/qc30",
+        "status": "passed",
+        "limits": "Source/text scope only; no image/audio/app quality or complete raw-history review"
+      },
+      "persistence_contract": "Valid after scoped skill save/verification and canonical brain replacement; raw-history/research checkpoints retained.",
+      "agent_outcomes": {
+        "Daksh": "Remove stale recovery wording from current routing guidance; live state precedes historical restoration. No new business fact/task.",
+        "Director": "Current frame-local/dialogue/identity rules retained; no new source-backed correction.",
+        "Dubbing": "No new direct correction; Friday assistant feature report is not adoption evidence.",
+        "Music/Suno": "MUS-014 scoped cue arc added for validation/persistence; helper unchanged.",
+        "Socials": "Selected duck-photo zoom/light lesson; output inspection remains pending.",
+        "maniik": "No new direct correction; do not promote assistant deadline/support summaries into confirmed plan or user assignment."
+      }
+    },
+    {
+      "id": "nightly-chat-20261103-2300",
+      "reviewed_on": "2026-11-03",
+      "scheduled_for": "2026-11-03T23:00:00+05:30",
+      "started_at": "2026-11-03T23:04:46.352147+05:30",
+      "window": {
+        "from": "2026-10-30T23:04:28+05:30",
+        "through": "2026-11-03T23:04:50+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad31Oct–3Nov retrieval plus focused1–2Nov and3Nov partitions; supplied direct recent user excerpts; reused saved23–30 partial baseline. Current remote38874e1, current brainv16 and Director MD V5.1 overlay/reports inspected. Raw chats/media and gaps remain unavailable; query restatements/assistant claims excluded as approvals.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Tuesday chat review;31Oct interrupted review not reported saved;1–2Nov completed coordinator results and1Nov Sunday research remain unverified, not fabricated or backfilled.",
+      "agent_outcomes": {
+        "Daksh": "Current source/package-vs-install evidence audit; requested character-trait asset absent from current remote, no invented traits/completion.",
+        "Director": "Current modes/compiler/frame correction/eye/tag defaults reconciled; older scoped exceptions and physical blocking retained.",
+        "Dubbing": "No new supported domain rule; current audible/visual and exact-word controls retained.",
+        "Music/Suno": "Scoped vocal/humming/flute progression, separate high-peak cue and both-fields reference delivery; helper unchanged.",
+        "Socials": "Shared FB/IG and separate Pinterest fields applied to active routing; source-local outfit restoration retained.",
+        "maniik": "Dated review-first/Director-PC/attribution addendum; no new claimed assignments or completed tasks."
+      },
+      "pending": [
+        "Full raw history and source/output visual/audio inspection",
+        "Actual composition previews/corrected images and current face-sheet mapping",
+        "3Nov character-performance request: canonical asset/approved traits and mirror evidence unavailable",
+        "Writer paused/unapplied; canonical source absent; no maintenance executed",
+        "Sunday1Nov research and intervening coordinator save outcomes unverified; old research checkpoints retained",
+        "V6.2 motion selector/catalog and other exports not treated as live-installed from report alone"
+      ],
+      "validation": {
+        "preservation_assertions": 105,
+        "skill_structures": 5,
+        "literal_tag_cases": 3,
+        "music_mode_cases": 2,
+        "director_ledger": "VALID38",
+        "music_resources": "PASS7platforms16lessons",
+        "music_runtime": "PASS",
+        "media_tests": 0,
+        "independent_text_review": "10 cases reviewed by /root/qc_nov3; root repaired both active-case contradictions and retained historical copies",
+        "independent_text_cases": 10,
+        "status": "passed",
+        "limits": "Text/source/structure only; no media, live model, native-resolution, speed, popularity or archive-completeness claim"
+      },
+      "persistence_contract": "Saved only after actual scoped pushes/remote content verification and same-identity brain replacement."
+    },
+    {
+      "id": "nightly-chat-20261104-2300",
+      "reviewed_on": "2026-11-04",
+      "scheduled_for": "2026-11-04T23:00:00+05:30",
+      "started_at": "2026-11-04T23:00:11.516362+05:30",
+      "window": {
+        "from": "2026-11-03T23:04:50+05:30",
+        "through": "2026-11-04T23:00:13+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad3–4Nov retrieval returned mostly3Nov UTC summaries, including lateUTC trait corrections on4Nov local;4Nov-only gap query returned no matches. Supplied current user excerpts/user-knowledge summaries reviewed separately; previous partial review reused. No raw archive/media/audio inspection; query restatements/assistant claims excluded. Current saved remotea1ba2f7/brainv17 and current Director MD read.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Wednesday chat-only; earlier unverified Sunday research remains pending.",
+      "agent_outcomes": {
+        "Daksh": "Registry task advances partially with two source-backed characters; all-cast/source/media gaps retained, no invented approval/completion.",
+        "Director": "Versioned20%–40% default with local exceptions; innocent/perceptive Naina, source-confirmed Vikram traits and optional locked-scope visual metaphors; MD latest layer synchronized pending save.",
+        "Music/Suno": "MUS-017 reference-preserving lyric expansion/at-least4-minute target with actual-duration boundary; helper unchanged.",
+        "Dubbing": "No new supported domain correction.",
+        "Socials": "Existing identity/outfit preservation and caption grouping retained; no new global rule from repeated image requests.",
+        "maniik": "No new sourced responsibility/plan correction; no monitoring duplicated."
+      },
+      "pending": [
+        "Raw chat/media/source coverage gaps and exact origin timestamps for supplied eye/metaphor summaries",
+        "Remaining full cast registry/source audit and shared project mirror",
+        "Actual audio duration/reference listening and image/performance QA",
+        "Writer paused/unapplied; excluded maintenance and Location untouched",
+        "Earlier1November Sunday research unverified; research checkpoint retained"
+      ],
+      "validation": {
+        "preservation_assertions": 79,
+        "skill_structures": 2,
+        "director_ledger": "VALID39",
+        "music_resource_and_runtime": "PASS7platforms17lessons",
+        "registry_characters": 2,
+        "registry_complete": false,
+        "mirror_latest_layer_matches": true,
+        "prior_md_bytes_preserved": true,
+        "media_tests": 0,
+        "independent_review": "PASS read-only /root/qc_nov4;7 text boundary decisions; separate approved tag source added",
+        "independent_text_cases": 7,
+        "status": "passed",
+        "limits": "Source/text/record validation only; no visual/audio/runtime/performance or full-history claim"
+      },
+      "persistence_contract": "Saved only after actual skill pushes and guarded same-identity Library replacements."
+    }
+  ],
+  "research_reviews": [
+    {
+      "id": "RESEARCH-20261108-AUDIO",
+      "checked_on": "2026-11-08",
+      "scope": "Suno Studio editing/MCP and shared ElevenLabs audio release verification; no complete ecosystem review",
+      "baseline": "last_successful_research_checkpoint null in improvement-state; reuse19October model registry and29October video preflight; earlier scheduled research completion remains unverified",
+      "sources": [
+        {
+          "url": "https://suno.com/release-notes/more-studio-updates-oct26",
+          "release_date": "2026-10-29",
+          "kind": "official_release",
+          "use": "Studio editing controls and exclusions; documented support, not measured effects"
+        },
+        {
+          "url": "https://suno.com/release-notes/suno-mcp-beta",
+          "release_date": "2026-10-28",
+          "kind": "official_beta_release",
+          "use": "Eligibility/credit/access boundary only; not account access"
+        },
+        {
+          "url": "https://suno.com/release-notes",
+          "checked_on": "2026-11-08",
+          "kind": "official_release_index",
+          "use": "6November mobile Daily Song Challenge seen; unrelated to production controls, skipped"
+        },
+        {
+          "url": "https://elevenlabs.io/docs/changelog/2026/11/2",
+          "release_date": "2026-11-02",
+          "kind": "official_release",
+          "use": "SFXv3 and saved clone-strength change verified; Dubbing application remains unapplied while skill missing"
+        },
+        {
+          "url": "https://elevenlabs.io/docs/changelog/2026/10/26",
+          "release_date": "2026-10-26",
+          "kind": "official_release",
+          "use": "Clone-strength endpoint/range boundary verified; no singing-control inference"
+        }
+      ],
+      "adopted_documentation_rules": [
+        "Studio auto-stretch exclusions and fine-pitch field interpretation",
+        "MCP beta eligibility does not prove account connection or authorize spending"
+      ],
+      "proposed_test": {
+        "status": "AUDIO_PENDING",
+        "example": "At next authorized production edit compare an added steady-beat loop and non-steady-beat humming against project timing, then inspect pitch/timing artifacts.",
+        "boundary": "Do not claim generated clips auto-align or free-time humming can be made beat-exact by that setting."
+      },
+      "availability": "ACCESS_UNVERIFIED; no account inspected or changed",
+      "validation": {
+        "type": "official_source_comparison_and_existing_local_resource_checks",
+        "result": "PASS: resource validator7platforms18lessons; runtime validator7lyric-patterns;37existing music_runtime unit regressions passed; no audio/editor/model execution",
+        "media_tests": 0
+      },
+      "complete_research_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "chat_checkpoint_advanced": false,
+      "pending": [
+        "Account access and actual audio/timing/pronunciation/singing performance",
+        "Full chronological research coverage and original repository/paper scan",
+        "Existing regional/native-listening and reference-track tests retained"
+      ],
+      "persistence": "Root canonical writer must validate and save; this record alone is not a save receipt"
     }
   ]
 }

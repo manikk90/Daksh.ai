@@ -46,6 +46,8 @@ Cover cause before effect unless an intentional narrative reveal dictates otherw
 |---|---|
 | Cut on action | Cut during a readable motion; outgoing/incoming phases match |
 | Match on action | Continue the same gesture, do not repeat its start or skip necessary contact |
+| Graphic match cut | Pair outgoing/incoming shape, placement, scale, value or motion intentionally; state the shared feature and narrative link without relocating locked subjects |
+| Thematic match cut | Connect two approved images/actions through a meaningful relation; keep the time/location change clear and do not introduce an unrequested scene or prop |
 | Reaction cut | Identify stimulus and when it is processed; do not cut to an interchangeable face |
 | J-cut | Incoming sound precedes picture; preserve source/visibility and causal timing |
 | L-cut | Previous dialogue/sound continues over next image; listener does not become speaker |
@@ -53,6 +55,8 @@ Cover cause before effect unless an intentional narrative reveal dictates otherw
 | Insert/cutaway | Supplies missing action/evidence or edit bridge, not filler |
 | Emotional hold | Give performance/thought breathing room without inventing action |
 | Edit handle | Preserve useful pre/post action stability where appropriate; don't stall every clip |
+
+For detailed-panel work, apply `detailed-panel-direction.md` and map each selected connection as `outgoing shot/state -> incoming shot/state | shared cue or contrast | emotional/story effect | continuity/time boundary`. Match on action continues one event; a graphic/thematic match can connect different events. A J/L sound bridge is a separate audio choice. If the counterpart lies beyond the requested panel, record its intended destination as planning only, not delivered coverage. Use a straightforward cut when no useful match exists.
 
 Separate tool clip length from edited duration. Use recorded dialogue timing if available; label unmeasured pacing estimates. Do not inflate shot count/runtime to fill panel cells. A supplemental panel is a source sheet, not another scene segment appended wholesale.
 

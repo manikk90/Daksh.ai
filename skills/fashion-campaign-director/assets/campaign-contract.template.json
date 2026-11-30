@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "template_kind": "campaign_source_output_contract",
+  "usage": "Optional empty contract for multi-reference or multi-output briefs. Nulls are unresolved, not approved content. No generation or inspection is implied.",
+  "campaign_id": null,
+  "source_revision": null,
+  "requested_output_count": null,
+  "deliverable_type": null,
+  "global_locks": {
+    "aspect_ratio": null,
+    "approved_palette": null,
+    "light_family_direction": null,
+    "medium_grade": null
+  },
+  "sources": [],
+  "source_shape": {
+    "source_id": null,
+    "asset_id_or_path": null,
+    "source_revision": null,
+    "inspected_extent": null,
+    "reference_role": null,
+    "allowed_transfers": [],
+    "must_not_transfer": [],
+    "approval_evidence": []
+  },
+  "shots": [],
+  "shot_shape": {
+    "shot_id": null,
+    "purpose": null,
+    "visible_model_ids": [],
+    "look_id": null,
+    "source_ids": [],
+    "reference_roles": {},
+    "allowed_changes": [],
+    "protected_fields": [],
+    "requested_output_id": null,
+    "actual_output_asset_id": null,
+    "requested_dimensions": null,
+    "observed_dimensions": null,
+    "source_text_qc": "PENDING",
+    "reference_binding_qc": "PENDING",
+    "visual_qc": "PENDING",
+    "user_approval": "PENDING",
+    "save_receipt": null,
+    "unresolved": []
+  },
+  "delivery_audit": {
+    "requested_ids": [],
+    "produced_ids": [],
+    "missing_ids": [],
+    "extra_ids": [],
+    "source_output_mapping": [],
+    "actual_inspection_evidence": [],
+    "pending_checks": []
+  }
+}

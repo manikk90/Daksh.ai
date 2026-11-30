@@ -1,5 +1,7 @@
 # Daksh Brain
 
+**Current custom source edition: 2026.11.30.1.** [Full agent files](agents/), [current source map](AGENT_SKILL_MAP.md), [complete file hashes](SOURCE_MANIFEST.json), [sync report](reports/SOURCE_SYNC_2026-11-30.md). Current sources include reconstructed Writer, Art Direction and Film Grammar; the dated external inventory below retains its original snapshot.
+
 **One accountable AI controller. All agents, skills and tools work under Daksh Brain.**
 
 The human user sets goals and authority. Daksh Brain understands the task, retrieves relevant context, plans dependencies, delegates to specialists, controls budgets and permissions, reviews outputs and verifies delivery. The maniik founder/style persona is an advisor under Daksh Brain.
@@ -30,7 +32,7 @@ Human user
 
 | Component | Contents |
 |---|---|
-| [28 agent contracts](agents/contracts/) | Mission, inputs, responsibilities, source locks, outputs, completion checks and escalation |
+| [31 agent contracts](agents/contracts/) | Mission, inputs, responsibilities, source locks, outputs, completion checks and escalation |
 | [30 workflow templates](architecture/workflows.json) | Creative launch/film, location, tags, audio, fashion, socials, code, research, business, documents, data, planning, scoped learning and three AI-film workflows |
 | [AI-film module](modules/ai-film/) | Pinned production CLI and Mann editor; [61 upstream skill entrypoints](catalog/AI_FILM_SKILLS.md), 47 imported formats and source/approval/coverage checks |
 | [Complete skill inventory](catalog/skills.json) | 669 readable skill-source records; 11 bundled repo skills plus external metadata, versions and ownership |
@@ -38,7 +40,7 @@ Human user
 | [Tool inventory](catalog/tools.json) | 628 advertised capability records, with no credential or account-readiness claims |
 | [Machine contracts](architecture/contracts/) | Task, handoff, artifact and memory candidate JSON Schemas |
 | [Policy and compatibility](architecture/) | Authority, budgets, concurrency, recovery and existing role-ID mapping |
-| [Existing production source](skills/) | 11 original skill roots, runtime scripts, validators and existing regression suites |
+| [Existing production source](skills/) | 14 standalone skill roots plus the nested Consultant procedure, runtime scripts, validators and existing regression suites |
 
 Inventory is a dated 7 November 2026 snapshot. External skill implementations are not bulk-vendored; catalogued metadata does not imply installed/connected/authorized runtime capability. This is a private working repo.
 

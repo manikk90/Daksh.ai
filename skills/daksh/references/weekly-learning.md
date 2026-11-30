@@ -43,21 +43,14 @@ The explicit all-agent completion request recovered AI Writer from the exact rec
 
 The recovery/resume described above preceded the later29October Writer save failure. Current original task was observed paused on29 and30October; preserve that pause and its unapplied packet. Use current runtime/tool receipts over historical restoration prose. Source: current explicit schedule-ownership instruction plus observed original-task receipts. Example: consume its saved pending result, do not run Writer here. Boundary: this observation is neither a user deletion nor permission to recover it under nightly maintenance. Text/state validation only; no installation or scheduler change performed.
 
-## Manual all-agent update extension — 2 November 2026
+## Update propagation and exported-source audit —3November review
 
-An explicit manual **update all agents** request now includes AI Fashion Campaigner in the review roster in addition to Daksh, maniik, AI Native Director, AI Location Director, AI Writer, Ai Dubbing, AI Music Director, AI Socials and the Suno helper where relevant. This manual scope does not silently add Fashion to the existing scheduled coordinator or alter any timer. Review current user corrections first, then source-backed research where freshness matters. A no-change result for a specialist is valid.
+The1November explicit update instruction means apply relevant source-backed corrections to affected agents, mapped skills, rules and reusable workflow notes, not just summarize them. Compare current installed sources, current exported MD overlays and actual persistence receipts; a V5/V6 report or reconstructed package is not live installation. When delivering/updating a bundle, perform source-level MD/skill/rule/lock comparison plus archive/behavior checks, preserve unresolved differences and synchronize only available authorized targets. Current Director MD overlay already records newer user locks missing in the saved skill; reconcile the skill to actual user evidence without importing untested73-motion code from a report. Example: current caption routing must change with shared FB/IG preference; boundary: generic update cannot execute excluded Writer/Location, approve proposed character traits, resume timers or claim a missing asset saved. Source:1November user-message summaries09:09:50Z/19:23:41Z and inspected current source/report discrepancy. Validation: source/text only; actual saves and tests separately recorded.
 
-## Repo runtime extension — 1 November 2026
+## Bounded retrieval provenance audit — 8 November 2026
 
-The GitHub repo `manikk90/Daksh.ai` is now the brain's source of truth. In it:
-- the live memory is `brain/DAKSH_BRAIN.json` (use `scripts/brain.py` with revision guards);
-- the eval gate is `skills/brain-evals/`;
-- research lives in `research/` and `research/god-mode/`.
+Use `python scripts/review_sources.py PACKET.json` when a shared learning retrieval mixes user summaries, assistant reports and search-query echoes. Declare `sources` with unique IDs, exact locators and `kind`: direct_user, retrieved_user_summary, assistant_report, third_party, proposal, inspected_output or query_echo. Flag a mislabeled echo with `query_echo: true`. Review the actual source before assigning its kind. Candidate user summaries are pointers, not raw quotes or approved media. The helper never permits complete-history/research checkpoint advancement; genuine exhaustive reviews use their separate observed source/save evidence.
 
-When this loop runs from the repo (Claude Code or a cloud scheduled task), work on a `claude/`-prefixed branch and open a PR. Don't push straight to main. Include in the PR:
-- the changes to brain records;
-- the changes to skills;
-- a new eval case for every new lock;
-- the results of `run_evals.py selftest`/`routing` and the affected skill tests.
+Source: current8November immediate all-agent request, standing coverage gates and inspected8November gap retrieval which mislabeled the query itself USER_FACT. Scope: bounded learning retrieval and canonical integration. Example: exclude that8November query echo while retaining7November15:27/15:46 user-summary pointers in their own work-plan scope. Boundary: do not discard a genuine user message merely because it repeats a standing instruction; this helper cannot authenticate dates, summaries, approvals or files. Validation: eight executed software cases for role separation, mislabeled echo, forged completeness, duplicate/missing IDs and empty coverage; source/text extent only.
 
-A lesson or skill edit is admitted only if those pass and no regression case drops. Manik merges. The ChatGPT-side automation and Library brain stay valid as a mirror: reconcile their newer records into the repo brain by record ID, and never overwrite the whole file. A repo scheduled task is created only after Manik explicitly approves it.
+An explicit immediate all-agent update can review Writer, Location and Fashion once while leaving scheduled ownership unchanged. It is not the23:00 scheduled run and must not consume or relabel tonight's Sunday research checkpoint. Recover an unavailable Writer only from an actually read current saved source; preserve reconstruction provenance and paused scheduler state. A saved export is not installed until scoped Git persistence and current remote verification succeed.

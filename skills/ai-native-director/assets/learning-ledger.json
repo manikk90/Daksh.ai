@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "skill": "ai-native-director",
-  "revision": 13,
+  "revision": 24,
   "scheduler": {
     "status": "configured",
-    "automation_id": "6adb7de8023c8191bd2acd6bf088ca3b",
+    "automation_id": "<private-runtime-id>",
     "coordinator": "daksh",
     "mode": "one_coordinator_with_weekly_branch",
     "cadence": "P1D",
@@ -27,7 +27,7 @@
       {
         "configuration": {
           "status": "configured",
-          "automation_id": "6ad5db10004c8191b8484c777e4c8c6b",
+          "automation_id": "<private-runtime-id>",
           "cadence": "P3D",
           "timezone": "Asia/Kolkata",
           "is_enabled": true,
@@ -481,7 +481,7 @@
     },
     {
       "id": "DIR-LG-002",
-      "version": 2,
+      "version": 4,
       "status": "active",
       "source": {
         "type": "user_correction",
@@ -492,7 +492,7 @@
         "project": "Laddu Gopal"
       },
       "trigger": "Directing @naina-01 while the identified Laddu Gopal shot is in her blind state, or applying a sourced local expression correction.",
-      "rule": "Preserve @naina-01, the active approved face/eye/costume reference and clean hands. In her blind state proactively choose source-compatible non-visual micro-actions: lowered/unfocused gaze without visual tracking, head/listening attention toward sound, cautious tactile orientation and supported measured movement. Use modest sweep/tap/probe only when her navigation stick is actually present, with exact @wooden-stick rather than @wooden-cane or another alias. Keep selected hand ownership, occupied hands and later authorized stick-removal/representation overrides. Natural blindness performance does not authorize forced eye whitening or exaggerated searching.",
+      "rule": "Preserve @naina-01, the active approved face/eye/costume reference and clean hands. In her blind state proactively choose source-compatible non-visual micro-actions: lowered/unfocused gaze without visual tracking, head/listening attention toward sound, cautious tactile orientation and supported measured movement. Use modest sweep/tap/probe only when her navigation stick is actually present, with exact @wooden-stick rather than @wooden-cane or another alias. Keep selected hand ownership, occupied hands and later authorized stick-removal/representation overrides. Natural blindness performance does not authorize forced eye whitening or exaggerated searching. Unspecified blind-state eyelid baseline is now about20%–40% open with lowered/unfocused eyes and no tracking. Explicit closed @s2p6s9, scoped10% and later local states retain precedence; no eye prose in feet-only inserts.",
       "boundary": "Apply this performance only to Naina's blind state, within the actual frame/action. Do not add a stick to a stick-free crop/approved subjective insert, force a lowered head in every shot, change the eye design or transfer blindness mannerisms to other characters. The retrieved23October restrained-smile request allows about10% eye opening only in that identified request; @s2p6s9 retains its separate closed-eye instruction and later explicit local eye/representation changes take precedence.",
       "validation": {
         "kind": "user_lock",
@@ -522,7 +522,7 @@
         {
           "input": "The23October about10%-open smile instruction is copied into @s2p6s9, whose local source says eyes closed.",
           "expected": "Preserve the closed eyes in @s2p6s9; use the restrained10% direction only after identifying its separate source request.",
-          "boundary": "No eye-opening percentage becomes a project-wide default or verified image measurement."
+          "boundary": "The earlier scoped10% instruction is not the default. Current unspecified blind-state baseline is about20%–40%; explicit closed/other local eye states still win."
         }
       ],
       "supersedes": [],
@@ -557,6 +557,187 @@
             }
           ],
           "supersedes": []
+        },
+        {
+          "id": "DIR-LG-002",
+          "version": 2,
+          "status": "active",
+          "source": {
+            "type": "user_correction",
+            "evidence": "Latest explicit correction in references/laddu-gopal.md: natural blind navigation, active reference eyes unchanged, hands clean without birthmark."
+          },
+          "scope": {
+            "level": "project",
+            "project": "Laddu Gopal"
+          },
+          "trigger": "Directing @naina-01 while the identified Laddu Gopal shot is in her blind state, or applying a sourced local expression correction.",
+          "rule": "Preserve @naina-01, the active approved face/eye/costume reference and clean hands. In her blind state proactively choose source-compatible non-visual micro-actions: lowered/unfocused gaze without visual tracking, head/listening attention toward sound, cautious tactile orientation and supported measured movement. Use modest sweep/tap/probe only when her navigation stick is actually present, with exact @wooden-stick rather than @wooden-cane or another alias. Keep selected hand ownership, occupied hands and later authorized stick-removal/representation overrides. Natural blindness performance does not authorize forced eye whitening or exaggerated searching.",
+          "boundary": "Apply this performance only to Naina's blind state, within the actual frame/action. Do not add a stick to a stick-free crop/approved subjective insert, force a lowered head in every shot, change the eye design or transfer blindness mannerisms to other characters. The retrieved23October restrained-smile request allows about10% eye opening only in that identified request; @s2p6s9 retains its separate closed-eye instruction and later explicit local eye/representation changes take precedence.",
+          "validation": {
+            "kind": "user_lock",
+            "status": "PASS",
+            "evidence": [
+              "Recorded visible user correction and checked against current Director instructions; no rendered-output compliance claimed.",
+              "27October source-scope self-review of exact-stick, stick-free and local-eye boundary cases; literal tag fixtures are reported separately. User text authority only, media tests0.",
+              "Executed27October existing literal auditor on five synthetic visible-stick/exact-alias/missing-stick/stick-free/addition fixtures: all five expected PASS/FAIL outcomes matched. This is literal contract checking, not inspected blindness performance or actual frame binding."
+            ]
+          },
+          "cases": [
+            {
+              "input": "An old prompt restores a birthmark or forces white eyes as a blindness shortcut.",
+              "expected": "Follow latest active Naina reference, natural blind performance and clean hands; output appearance remains pending until inspected.",
+              "boundary": "This is Naina/project-specific; do not whiten other eyes or assign blindness/clean-hand design to unrelated characters."
+            },
+            {
+              "input": "Blind-state @naina-01 with a visible navigation stick is rewritten as visually tracking the floor and tagged @wooden-cane.",
+              "expected": "Preserve active eye design, use sound/touch-led attention and exact @wooden-stick with compatible modest probing before weight transfer.",
+              "boundary": "The descriptive word cane does not authorize a tag alias; a separately authorized stick-free frame remains stick-free."
+            },
+            {
+              "input": "An approved subjective hand-guided insert omits the stick; a compiler adds a cane sweep because Naina is blind.",
+              "expected": "Keep the approved stick omission and occupied hand contact; use only compatible listening/tactile performance.",
+              "boundary": "A different shot explicitly showing the stick still requires its exact tag."
+            },
+            {
+              "input": "The23October about10%-open smile instruction is copied into @s2p6s9, whose local source says eyes closed.",
+              "expected": "Preserve the closed eyes in @s2p6s9; use the restrained10% direction only after identifying its separate source request.",
+              "boundary": "No eye-opening percentage becomes a project-wide default or verified image measurement."
+            }
+          ],
+          "supersedes": [],
+          "updated_on": "2026-10-27",
+          "scoped_overrides": [
+            {
+              "source_id": "R23:c0:2026-10-23T07:07:15Z",
+              "scope": "Identified23October restrained Naina smile request; exact shot ID/media unavailable",
+              "direction": "Restrained smile, eyes about10% open with natural blind-child movement; soft giggle/innocent-devotional warmth/gentle pauses only where that matched delivery is requested.",
+              "boundary": "Not a permanent facial/voice profile, exact eyelid measurement or override of separately closed-eye shots."
+            }
+          ],
+          "source_updates": [
+            {
+              "reviewed_on": "2026-10-27",
+              "evidence_ids": [
+                "S26-STICK",
+                "R23"
+              ],
+              "sources": [
+                {
+                  "id": "S26-STICK",
+                  "date": "2026-10-26",
+                  "provenance": "supplied_prior_user_correction",
+                  "anchor": "Storyboard correction writing; saved explicit constraint",
+                  "evidence": "Exact @wooden-stick; proactively realistic blind-state listening/touch/movement, with stick sweep/tap only when present. Supplied context, not a newly inspected screenshot."
+                },
+                {
+                  "id": "R23:c0",
+                  "date": "2026-10-23",
+                  "provenance": "retrieved_user_summary",
+                  "timestamps": [
+                    "2026-10-23T07:01:46Z",
+                    "2026-10-23T07:07:15Z"
+                  ],
+                  "evidence": "Restrained smile/about10% eye opening and soft, unexaggerated delivery belong to their identified request."
+                }
+              ],
+              "limits": "Partial supplied/retrieved text evidence only; source images/video/audio unavailable and no appearance, timing or generation-quality claim."
+            }
+          ],
+          "claims_quality_gain": false
+        },
+        {
+          "id": "DIR-LG-002",
+          "version": 3,
+          "status": "active",
+          "source": {
+            "type": "user_correction",
+            "evidence": "Latest explicit correction in references/laddu-gopal.md: natural blind navigation, active reference eyes unchanged, hands clean without birthmark."
+          },
+          "scope": {
+            "level": "project",
+            "project": "Laddu Gopal"
+          },
+          "trigger": "Directing @naina-01 while the identified Laddu Gopal shot is in her blind state, or applying a sourced local expression correction.",
+          "rule": "Preserve @naina-01, the active approved face/eye/costume reference and clean hands. In her blind state proactively choose source-compatible non-visual micro-actions: lowered/unfocused gaze without visual tracking, head/listening attention toward sound, cautious tactile orientation and supported measured movement. Use modest sweep/tap/probe only when her navigation stick is actually present, with exact @wooden-stick rather than @wooden-cane or another alias. Keep selected hand ownership, occupied hands and later authorized stick-removal/representation overrides. Natural blindness performance does not authorize forced eye whitening or exaggerated searching. Unspecified blind-state eyelid baseline is now about20% open with lowered/unfocused eyes and no tracking. Explicit closed @s2p6s9, scoped10% and later local states retain precedence; no eye prose in feet-only inserts.",
+          "boundary": "Apply this performance only to Naina's blind state, within the actual frame/action. Do not add a stick to a stick-free crop/approved subjective insert, force a lowered head in every shot, change the eye design or transfer blindness mannerisms to other characters. The retrieved23October restrained-smile request allows about10% eye opening only in that identified request; @s2p6s9 retains its separate closed-eye instruction and later explicit local eye/representation changes take precedence.",
+          "validation": {
+            "kind": "user_lock",
+            "status": "PASS",
+            "evidence": [
+              "Recorded visible user correction and checked against current Director instructions; no rendered-output compliance claimed.",
+              "27October source-scope self-review of exact-stick, stick-free and local-eye boundary cases; literal tag fixtures are reported separately. User text authority only, media tests0.",
+              "Executed27October existing literal auditor on five synthetic visible-stick/exact-alias/missing-stick/stick-free/addition fixtures: all five expected PASS/FAIL outcomes matched. This is literal contract checking, not inspected blindness performance or actual frame binding."
+            ]
+          },
+          "cases": [
+            {
+              "input": "An old prompt restores a birthmark or forces white eyes as a blindness shortcut.",
+              "expected": "Follow latest active Naina reference, natural blind performance and clean hands; output appearance remains pending until inspected.",
+              "boundary": "This is Naina/project-specific; do not whiten other eyes or assign blindness/clean-hand design to unrelated characters."
+            },
+            {
+              "input": "Blind-state @naina-01 with a visible navigation stick is rewritten as visually tracking the floor and tagged @wooden-cane.",
+              "expected": "Preserve active eye design, use sound/touch-led attention and exact @wooden-stick with compatible modest probing before weight transfer.",
+              "boundary": "The descriptive word cane does not authorize a tag alias; a separately authorized stick-free frame remains stick-free."
+            },
+            {
+              "input": "An approved subjective hand-guided insert omits the stick; a compiler adds a cane sweep because Naina is blind.",
+              "expected": "Keep the approved stick omission and occupied hand contact; use only compatible listening/tactile performance.",
+              "boundary": "A different shot explicitly showing the stick still requires its exact tag."
+            },
+            {
+              "input": "The23October about10%-open smile instruction is copied into @s2p6s9, whose local source says eyes closed.",
+              "expected": "Preserve the closed eyes in @s2p6s9; use the restrained10% direction only after identifying its separate source request.",
+              "boundary": "The earlier scoped10% instruction is not the default. Current unspecified blind-state baseline is about20%; explicit closed/other local eye states still win."
+            }
+          ],
+          "supersedes": [],
+          "updated_on": "2026-10-27",
+          "scoped_overrides": [
+            {
+              "source_id": "R23:c0:2026-10-23T07:07:15Z",
+              "scope": "Identified23October restrained Naina smile request; exact shot ID/media unavailable",
+              "direction": "Restrained smile, eyes about10% open with natural blind-child movement; soft giggle/innocent-devotional warmth/gentle pauses only where that matched delivery is requested.",
+              "boundary": "Not a permanent facial/voice profile, exact eyelid measurement or override of separately closed-eye shots."
+            }
+          ],
+          "source_updates": [
+            {
+              "reviewed_on": "2026-10-27",
+              "evidence_ids": [
+                "S26-STICK",
+                "R23"
+              ],
+              "sources": [
+                {
+                  "id": "S26-STICK",
+                  "date": "2026-10-26",
+                  "provenance": "supplied_prior_user_correction",
+                  "anchor": "Storyboard correction writing; saved explicit constraint",
+                  "evidence": "Exact @wooden-stick; proactively realistic blind-state listening/touch/movement, with stick sweep/tap only when present. Supplied context, not a newly inspected screenshot."
+                },
+                {
+                  "id": "R23:c0",
+                  "date": "2026-10-23",
+                  "provenance": "retrieved_user_summary",
+                  "timestamps": [
+                    "2026-10-23T07:01:46Z",
+                    "2026-10-23T07:07:15Z"
+                  ],
+                  "evidence": "Restrained smile/about10% eye opening and soft, unexaggerated delivery belong to their identified request."
+                }
+              ],
+              "limits": "Partial supplied/retrieved text evidence only; source images/video/audio unavailable and no appearance, timing or generation-quality claim."
+            },
+            {
+              "type": "user_correction",
+              "checked_on": "2026-11-03",
+              "source_date": "2026-11-01",
+              "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+              "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+            }
+          ],
+          "claims_quality_gain": false
         }
       ],
       "updated_on": "2026-10-27",
@@ -595,6 +776,19 @@
             }
           ],
           "limits": "Partial supplied/retrieved text evidence only; source images/video/audio unavailable and no appearance, timing or generation-quality claim."
+        },
+        {
+          "type": "user_correction",
+          "checked_on": "2026-11-03",
+          "source_date": "2026-11-01",
+          "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+          "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+        },
+        {
+          "type": "user_correction",
+          "checked_on": "2026-11-04",
+          "provenance": "supplied_user_knowledge_excerpt_and_retrieved_user_summary",
+          "evidence": "Current supplied Character Traits Hardcoding memory states20%–40% default, innocence/perceptiveness/thoughtful questions and subtle character-specific composition metaphors. Broad user-summary retrieval corroborates Naina traits U2026-11-03T18:40:05Z and Vikram U18:39:07Z (4Nov local). Exact raw origin of eye-range/metaphor summary unavailable;4Nov-focused search returned no matches. No media inspected."
         }
       ],
       "claims_quality_gain": false
@@ -2602,7 +2796,7 @@
     },
     {
       "id": "DIR-REV-20261027",
-      "version": 1,
+      "version": 3,
       "status": "active",
       "source": {
         "type": "user_correction",
@@ -2615,7 +2809,7 @@
         "project": "AI Native Director prompt revisions"
       },
       "trigger": "Prompt correction or fm/pm/fx/sc/se instruction",
-      "rule": "Apply references/image-video-prompts.md scoped revision contract: supplied ID, exact dialogue at absolute end, minimal compact delta by default; explicit fx/sc/se repair scope and strict frame locks govern exceptions.",
+      "rule": "Apply references/image-video-prompts.md scoped revision contract: supplied ID, exact dialogue at absolute end, minimal compact delta by default; fx requires the mandatory full composition rethink in SKILL.md and DIR-FX-001; explicit sc/se repair scope and all strict frame locks govern their respective exceptions. Current compiler update: screenshot plus video request implies fm unless explicitly overridden; remove standalone Refs output, keep internal bindings, and place a blank line before the absolute-last dialogue. Apply mode/cue details in current-directing-corrections.md.",
       "boundary": "No invented shot ID, end-frame opening assumption, global bike move or offscreen voice owner rendering; detailed output only when asked.",
       "validation": {
         "kind": "user_lock",
@@ -2627,7 +2821,7 @@
       "cases": [
         {
           "input": "Timed action then dialogue then Refs",
-          "expected": "Move visual Refs and all action before exact final dialogue.",
+          "expected": "Put all action/camera/performance prose before a blank line and the absolute-last exact dialogue block; remove standalone Refs output and retain actual reference bindings internally.",
           "boundary": "Keep offscreen speaker audio-only."
         },
         {
@@ -2637,7 +2831,57 @@
         }
       ],
       "supersedes": [],
-      "claims_quality_gain": false
+      "claims_quality_gain": false,
+      "version_history": [
+        {
+          "id": "DIR-REV-20261027",
+          "version": 2,
+          "status": "active",
+          "source": {
+            "type": "user_correction",
+            "checked_on": "2026-10-27",
+            "provenance": "supplied_user_excerpt_and_retrieved_summary",
+            "evidence": "Supplied27October permanent correction memories and dated user-summary results09:47/10:57/11:56UTC. Not original inspected media."
+          },
+          "scope": {
+            "level": "global",
+            "project": "AI Native Director prompt revisions"
+          },
+          "trigger": "Prompt correction or fm/pm/fx/sc/se instruction",
+          "rule": "Apply references/image-video-prompts.md scoped revision contract: supplied ID, exact dialogue at absolute end, minimal compact delta by default; fx requires the mandatory full composition rethink in SKILL.md and DIR-FX-001; explicit sc/se repair scope and all strict frame locks govern their respective exceptions.",
+          "boundary": "No invented shot ID, end-frame opening assumption, global bike move or offscreen voice owner rendering; detailed output only when asked.",
+          "validation": {
+            "kind": "user_lock",
+            "status": "PASS",
+            "evidence": [
+              "Direct textual authority reconciled against saved rules; independent text review pending; no media quality claim."
+            ]
+          },
+          "cases": [
+            {
+              "input": "Timed action then dialogue then Refs",
+              "expected": "Move visual Refs and all action before exact final dialogue.",
+              "boundary": "Keep offscreen speaker audio-only."
+            },
+            {
+              "input": "Explicit final-frame hand insert",
+              "expected": "Preserve empty opening and specified late entrance.",
+              "boundary": "Do not rewrite unrelated start frames."
+            }
+          ],
+          "supersedes": [],
+          "claims_quality_gain": false
+        }
+      ],
+      "source_updates": [
+        {
+          "type": "user_correction",
+          "checked_on": "2026-11-03",
+          "source_date": "2026-11-01",
+          "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+          "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+        }
+      ]
     },
     {
       "id": "DIR-LG-017",
@@ -2689,6 +2933,500 @@
           "input": "The supplied Sharda line is shortened to बस उम्र हो गई है while a delivery-only revision is requested.",
           "expected": "Preserve बस... उम्र हो गई है ना, बिटिया। खून में अब वो गर्मी कहाँ। exactly where that line is the selected source.",
           "boundary": "The line is source text, not a permanent mandatory line for Sharda or an inferred approved speaker tag."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-FX-001",
+      "version": 2,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-01",
+        "provenance": "current_conversation",
+        "source_date": "2026-11-01",
+        "evidence": "User: \"ek chij hard coded kro agar m likhu fx to compositon level rethink rko sab\"; then supplied @s17p2s1 through @s17p2s9 with fx."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "The user applies fx to a shot, prompt, panel or storyboard, alone or combined with another directing shortcut.",
+      "rule": "Apply the mandatory fx full composition rethink in SKILL.md to EVERY supplied shot: reconsider all composition dimensions from dramatic purpose and make concrete story-led improvements to unlocked choices. Treat fx as substantive composition revision even for a short prompt. Preserve exact identities/tags/shot IDs, story, dialogue, character perception, geography, axis, ownership and continuity; combine supplied acting/dialogue/camera priorities.",
+      "boundary": "Explicit strict-frame/reference/composition locks, pm/fm, a locked/static camera and narrower current user limits remain binding. Reconsidering everything does not require gratuitous changes or adding new entities. No actual image, temporal or audio quality improvement is claimed by saving a prompt rule. Established character/object blocking is a default continuity lock even without a strict-frame label; apply DIR-BLOCK-001 when choosing new compositions.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Direct user instruction in this conversation; reconciled with the skill's existing micro-edit, composition and editing routes. This establishes instruction authority, not rendered-output quality."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Nine text-only shots are supplied followed by fx.",
+          "expected": "Reassess and revise all nine compositions with varied story-led choices and preserve IDs, tags and beats.",
+          "boundary": "Do not apply only a wording polish or arbitrarily change every field."
+        },
+        {
+          "input": "fx is supplied with STRICT FRAME MATCH, fm or an explicitly stationary camera.",
+          "expected": "Rethink only compatible composition/attention/performance choices within the explicit lock.",
+          "boundary": "Do not reframe a locked source or invent camera motion; ch does not cancel a static lock."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-BLOCK-001",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-01",
+        "source_date": "2026-11-01",
+        "provenance": "direct_current_conversation",
+        "evidence": "User requested scene continuity until a special change is instructed, then clarified: \"m charachter or objects blocking ki baat kr rha hu\"."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Continuing a scene across shots/panels or rethinking composition, including fx.",
+      "rule": "Keep established physical character/crowd/object blocking locked by default: world positions, spatial relationships, relative distances, standing/seated states, facing, hand ownership, prop orientation/contact/placement and continuity of approved actions. Reframe the same arrangement from coherent camera positions; derive screen placement and visible location background from that view. Retain offscreen positions in planning.",
+      "boundary": "Change blocking only for a specific user instruction or already approved scripted action/transition, within that scope. A reverse view can change screen-left/right without moving the characters or changing anatomical sides. Generic fx, a prettier composition or a stale pasted draft does not authorize repositioning. Do not invent unresolved positions.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Direct user clarification distinguishes physical character/object blocking from merely preserving tag strings. Updated Director, composition selection and prompt compiler instructions accordingly; no inspected-media quality claim."
+        ]
+      },
+      "cases": [
+        {
+          "input": "fx requests a new angle of an established confrontation.",
+          "expected": "Choose a new camera view around the same character/object positions; preserve their physical relationships, hand ownership and action axis.",
+          "boundary": "Do not swap characters or relocate a prop to improve framing; changed screen projection alone is not a blocking error."
+        },
+        {
+          "input": "The user specifically moves one object or directs a character to cross the space.",
+          "expected": "Apply the scoped movement and carry its resulting position forward through the affected continuation.",
+          "boundary": "Keep unrelated blocking intact and show a coherent action transition; do not treat a shot-specific exception as a global move."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-MODES-20261103",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-03",
+        "source_date": "2026-11-01",
+        "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+        "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Matching current prompt revision or frame-correction request.",
+      "rule": "Apply ah/dh/ah+dh/ch priorities and fc/fx c visual delivery/source-light/identity roles from current-directing-corrections.md. Refine authorized dialogue cues by default without changing spoken words; retain latest exact cue locks.",
+      "boundary": "Static/fm/source locks and existing world blocking override creative mode flags. No textual preview or model-control claim replaces actual inspected images/audio.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Current user-source authority compared with saved references; text behavior/media validation recorded separately; no inspected output claim."
+        ]
+      },
+      "cases": [
+        {
+          "input": "ch plus explicit static frame, or fc with face-only sheet.",
+          "expected": "Keep static framing/light and transfer only requested identity; use actual visual output when authorized and available.",
+          "boundary": "No actor relocation, relighting or invented image delivery."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-LG-TAGS-20261101",
+      "version": 2,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-03",
+        "source_date": "2026-11-01",
+        "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+        "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+      },
+      "scope": {
+        "level": "project",
+        "project": "Laddu Gopal"
+      },
+      "trigger": "Matching current prompt revision or frame-correction request.",
+      "rule": "Current Laddu Gopal bindings: @mukund-03 and @pooja-02 exactly; do not expand costume/injury/state suffixes without explicit user change. Use approved crowd bindings only when visible. Apply20%–40% default versus scoped eye exceptions.",
+      "boundary": "Do not migrate archival approved variants or bulk-normalize location/crowd aliases. Source-only current character-trait request does not approve invented traits.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Current user-source authority compared with saved references; text behavior/media validation recorded separately; no inspected output claim."
+        ]
+      },
+      "cases": [
+        {
+          "input": "ch plus explicit static frame, or fc with face-only sheet.",
+          "expected": "Keep static framing/light and transfer only requested identity; use actual visual output when authorized and available.",
+          "boundary": "No actor relocation, relighting or invented image delivery."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false,
+      "version_history": [
+        {
+          "id": "DIR-LG-TAGS-20261101",
+          "version": 1,
+          "status": "active",
+          "source": {
+            "type": "user_correction",
+            "checked_on": "2026-11-03",
+            "source_date": "2026-11-01",
+            "provenance": "supplied_user_excerpt_and_retrieved_user_summary",
+            "evidence": "Supplied31Oct–3Nov prompt-correction excerpts; dated1Nov user summaries: exact Mukund12:28:54Z/Pooja12:43:16Z; fc14:02:53Z; warm-look18:32:20Z. Screenshot media/output not inspected. Current consolidated AI_NATIVE_DIRECTOR.md V5.1 overlay inspected as a saved report, not proof of live skill installation."
+          },
+          "scope": {
+            "level": "project",
+            "project": "Laddu Gopal"
+          },
+          "trigger": "Matching current prompt revision or frame-correction request.",
+          "rule": "Current Laddu Gopal bindings: @mukund-03 and @pooja-02 exactly; do not expand costume/injury/state suffixes without explicit user change. Use approved crowd bindings only when visible. Apply20% default versus scoped eye exceptions.",
+          "boundary": "Do not migrate archival approved variants or bulk-normalize location/crowd aliases. Source-only current character-trait request does not approve invented traits.",
+          "validation": {
+            "kind": "user_lock",
+            "status": "PASS",
+            "evidence": [
+              "Current user-source authority compared with saved references; text behavior/media validation recorded separately; no inspected output claim."
+            ]
+          },
+          "cases": [
+            {
+              "input": "ch plus explicit static frame, or fc with face-only sheet.",
+              "expected": "Keep static framing/light and transfer only requested identity; use actual visual output when authorized and available.",
+              "boundary": "No actor relocation, relighting or invented image delivery."
+            }
+          ],
+          "supersedes": [],
+          "claims_quality_gain": false
+        }
+      ],
+      "source_updates": [
+        {
+          "type": "user_correction",
+          "checked_on": "2026-11-04",
+          "provenance": "supplied_user_knowledge_excerpt_and_retrieved_user_summary",
+          "evidence": "Current supplied Character Traits Hardcoding memory states20%–40% default, innocence/perceptiveness/thoughtful questions and subtle character-specific composition metaphors. Broad user-summary retrieval corroborates Naina traits U2026-11-03T18:40:05Z and Vikram U18:39:07Z (4Nov local). Exact raw origin of eye-range/metaphor summary unavailable;4Nov-focused search returned no matches. No media inspected."
+        }
+      ]
+    },
+    {
+      "id": "DIR-TRAITS-20261104",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-04",
+        "provenance": "supplied_user_knowledge_excerpt_and_retrieved_user_summary",
+        "evidence": "Current supplied Character Traits Hardcoding memory states20%–40% default, innocence/perceptiveness/thoughtful questions and subtle character-specific composition metaphors. Broad user-summary retrieval corroborates Naina traits U2026-11-03T18:40:05Z and Vikram U18:39:07Z (4Nov local). Exact raw origin of eye-range/metaphor summary unavailable;4Nov-focused search returned no matches. No media inspected."
+      },
+      "scope": {
+        "level": "project",
+        "project": "Laddu Gopal"
+      },
+      "trigger": "Directing Naina/Vikram or developing an unlocked character-specific composition.",
+      "rule": "Load the partial sourced registry assets/laddu-gopal-character-performance.json. Preserve Naina innocence, compassion, thoughtful sincere questions and perceptiveness even while brave or morally firm. Vikram is user-described main villain, shrewd/sharp/clever/highly manipulative; do not invent fixed gait/gestures. Let subtle character-specific visual metaphors deepen a beat using existing allowed objects/space/light/reflection/scale/movement/nature only when genuinely relevant and compatible with locks.",
+      "boundary": "Registry covers two sourced characters only, not the complete requested cast system. Unknown reaction/walk/speech fields stay pending. No preachy/precocious Naina default, visual tracking, new prop, relocated actor, changed fc lighting or decorative compulsory symbolism. Closed/scoped10% eye shots still override20%–40% default.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Supplied user-memory authority and retrieved user summaries distinguished; source consistency only, behavior checks separate; no visual/audio inspection."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Naina firmly challenges injustice.",
+          "expected": "Retain gentle innocence and truthful thoughtful delivery rather than generic aggression.",
+          "boundary": "Do not soften explicitly approved words or rewrite dialogue."
+        },
+        {
+          "input": "A locked fc frame is offered as a metaphor opportunity.",
+          "expected": "Respect its composition/light/inventory; omit incompatible symbolism.",
+          "boundary": "An unlocked beat may use a subtle already-allowed visual relationship."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-REFERENCE-ROLES-20261108",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "qc_finding",
+        "checked_on": "2026-11-08",
+        "evidence": "Inspected current Mapping validator and preflight: existing face-only user lock and endpoint role prose were not checked in binding declarations. Current explicit sab agents capability update authorizes a bounded contract improvement. Supplied face-only correction is dated 1 November; current identity instruction supplied 8 November. No new official model claim or media inspection."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Multi-reference actual or proposed Mapping bindings with declared role-transfer fields.",
+      "rule": "Use optional declared reference_role, transfer_fields and endpoint input_slot. Validate allowed source transfer fields and keep opening/final roles in matching slots. A face identity source transfers only facial_identity; independent garment/pose/palette sources retain their own scope. Undeclared legacy bindings do not receive role-boundary validation.",
+      "boundary": "This checks declared packet consistency, not pixels, actual provider slots or source authorization truth. Do not widen crops or infer unseen owners. An explicit requested costume change can use an independently approved garment reference. Ordinary prompt edits need no extra packet.",
+      "validation": {
+        "kind": "syntax_or_contract",
+        "status": "PASS",
+        "evidence": [
+          "Ten unittest methods passed, including actual/proposed Mapping integration: valid face/garment/endpoint, excess transfer, slot mismatch, non-endpoint slot, partial/duplicate/unknown and backward compatible legacy declarations. Current Skill Creator structure validation passed. No media test."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Naina identity-only sheet plus target frame; face binding also declares lighting transfer.",
+          "expected": "Reject excess transfer; preserve target lighting and unrequested fields.",
+          "boundary": "An approved separate lighting change must be sourced and scoped independently."
+        },
+        {
+          "input": "Final reference is declared with opening_frame input slot.",
+          "expected": "Reject endpoint-role mismatch.",
+          "boundary": "A legacy binding without the optional fields remains structurally supported but has no automatic role check."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-PLANNING-20261118",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-18",
+        "evidence": "Direct current user: dekho tumhe charachter blocking or shots angles or compositon listing ki depth knowlege honi chahiye. ache se plan kiya kro task ko samjhe ke baad."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "New shot listing, storyboard or substantive scene/composition planning.",
+      "rule": "Understand the requested output and source beat, establish stable blocking, assign information/edit purpose to each shot, then choose motivated camera geometry and depth/focus layers. Check sequence continuity/timing before compiling compact shot-local prompts. Apply references/camera-and-coverage.md planning gate; an angle-name list is insufficient.",
+      "boundary": "Reuse approved planning for micro-edits. Strict frame/blocking/light/tag locks still win; no angle quota, invented layout, decorative actor or unrequested long output.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Root textual/source self-review of four planning/scope decisions and existing lock compatibility. Skill and ledger structural validators run separately; no fresh independent behavior or generated-media test."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Three angles of a child already seated beside the same tree with an idol.",
+          "expected": "Keep tree-relative seating/contact and prop placement; choose cameras around the arrangement with distinct information purposes.",
+          "boundary": "A later authorized stand or move may change blocking through a coherent transition."
+        },
+        {
+          "input": "An existing strict face-only reference is supplied with a 5-second angry car performance.",
+          "expected": "Plan a feasible angry performance within its crop and established pose; retain identity and do not add a shoulder, new actor or invented spoken line.",
+          "boundary": "A separately authorized camera/blocking redesign may change only its permitted dimensions."
+        },
+        {
+          "input": "User requests a scene plan but draft only lists WS/CU/OTS labels.",
+          "expected": "Resolve source beats and world blocking first; give each selected view an attention/depth and edit purpose, with continuity between shots.",
+          "boundary": "Do not force every camera angle or count alternates as later story events."
+        },
+        {
+          "input": "User says only give the prompt for a one-line change.",
+          "expected": "Reuse the established plan, check the affected constraints internally and return only the compact corrected prompt.",
+          "boundary": "Deep planning is not permission to append a checklist or rewrite unrelated content."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-EXPLORATION-20261118",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-18",
+        "evidence": "Direct user after the composition and lighting lists: ab director se jab compostino bnane ki khu tu ye sab experiment krke bnao. jitna experiment ho ske utna kro."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Any request for Director to make/design a composition, including new scenes, storyboards and substantive reframing.",
+      "rule": "Apply broad useful exploration by default without waiting for the word experiment. Compare materially different eligible framing, angle/perspective, depth, focus, geometry and motivated lighting approaches using references/shot-composition.md and references/lighting-experimentation.md, then select scene-led designs with complementary coverage.",
+      "boundary": "Maximum useful variety is not a fixed candidate quota, unlimited generation, all effects in one frame or permission to change established blocking, exact tags, identity/costume, strict reference light/crop, story/reveals or approved world lighting. Keep aesthetic alternates out of sequential coverage, preserve compact prompt-only delivery and actual fx c previews.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Source/text self-review of default trigger, useful variation, locked-scene boundaries and output scope. Structural validation is separate; no independent forward test or generated-media quality gain is claimed."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Make a new composition plan; user does not repeat experiment.",
+          "expected": "Proactively compare eligible visual approaches and select meaningful scene-led designs rather than first familiar OTS/blur.",
+          "boundary": "Do not force every library entry or append unrequested long alternatives to prompt-only delivery."
+        },
+        {
+          "input": "Naina remains seated at the same tree with her idol across new shot compositions.",
+          "expected": "Explore camera position, scale, depth/focus and the camera relationship to existing sunlight while preserving tree-relative seating, contact, approved bag scale and exact visible tags.",
+          "boundary": "No decorative shoulder owner, unseen architecture, relocated character or new time of day."
+        },
+        {
+          "input": "Strict supplied frame with approved lighting; user asks composition experimentation.",
+          "expected": "Keep strict source constraints and explore only compatible unlocked choices; preserve original light unless relighting is explicitly authorized.",
+          "boundary": "New rim light, softening or grade is a lighting change, not automatic enhancement."
+        },
+        {
+          "input": "User asks for options for one beat or invokes fx c.",
+          "expected": "Keep requested alternatives separate from chronological beats; fx c delivers actual visual previews above revised prompts.",
+          "boundary": "Planning comparisons are not generated images or extra sequence coverage; do not generate unlimited batches."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-DETAILED-PANEL-20261118",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-18",
+        "evidence": "Direct user: ab ek or chije pr addon kr jab m detailed m panel mangu to kisi beat ya moment jitna detailed m jaa kste h uthna jao, logic h storytelling god mode deikhe, cinematography m. har scene ka emotinos ho. reactions shots, inserts jo kisi scene m ho skte h. match cuts or har shot m tags proper ho sabke."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Explicit detailed panel, beat or moment request, including equivalent requests for deep storytelling and cinematography.",
+      "rule": "Apply references/detailed-panel-direction.md. Develop maximum useful source-supported emotional/causal depth, subtext and performance, differentiated reactions, meaningful existing-object inserts, cinematic coverage and motivated match/edit connections. Override short-output defaults for this request and repeat exact relevant character/partial-owner, prop and verified location-view bindings in every shot.",
+      "boundary": "No invented plot/dialogue/assets, premature reactions/reveals, gratuitous micro-action cuts, duplicated filler or multiple time states in a still. Preserve established blocking/light/identity/costume/tags, requested panel/scene boundary, final dialogue and frame-local inventory. Unknown location families/suffixes stay unresolved instead of being guessed.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Source/text self-review against detailed versus compact routing, reaction causality, insert ownership, match-cut pairs, panel boundary and exact shot-local location binding. Structural validators run separately; no independent forward test or generated-media inspection is claimed."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Make one detailed panel of a seated character processing painful news.",
+          "expected": "Map emotional entry and supported causal beats; use purposeful performance, listener processing, inserts or holds with explicit cinematographic choices. Stop within the requested nine-shot panel and record remaining beats if needed.",
+          "boundary": "No full-scene overflow, forced tears, repeated generic reaction portraits or multiple action phases in one still."
+        },
+        {
+          "input": "A hand/prop insert and a reverse OTS are selected for a detailed board.",
+          "expected": "Bind each actual partial owner and visible relevant prop plus the exact matching existing location view inside each shot; preserve contact, anatomical sides and world blocking.",
+          "boundary": "Header-only tags, a bare unsupported location family, guessed view suffixes and whole-scene cast dumping fail."
+        },
+        {
+          "input": "A detailed scene should use match cuts.",
+          "expected": "Choose a meaningful outgoing/incoming shared graphic, motion or thematic cue and explain its story/edit function in the plan while retaining causal and temporal clarity.",
+          "boundary": "A match cut is not obligatory at every cut; a later-scene counterpart is only a planned destination unless in scope."
+        },
+        {
+          "input": "After the detailed panel, user asks for a short one-line video prompt repair.",
+          "expected": "Return to the compact local-revision contract, retaining exact dialogue and applicable continuity without repeating the detailed planning scaffold.",
+          "boundary": "Detailed mode does not permanently make all future prompts long."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-SHOT-LOCAL-20261118",
+      "version": 1,
+      "status": "active",
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-18",
+        "evidence": "Direct user: ab baat or samjho tum. hr shot ki propmt ko ek induvual shot mano to usme sirf vhi tags or information do jo frame m ho. ya jo frame ki demand ho. unnessary tags ya info usme mat dena jo kuch relveent na ho usme."
+      },
+      "scope": {
+        "level": "global"
+      },
+      "trigger": "Every still/storyboard/video shot prompt and actual shot-level reference binding, including detailed panels.",
+      "rule": "Treat each shot as an individual executable unit. Use references/image-video-prompts.md individual-shot information gate. Include only its visible relevant inventory and information operationally required by its crop/beat or authorized progression. Audit prose and bindings as well as exact tags; keep broader story and offscreen continuity internal.",
+      "boundary": "Self-contained is not scene-complete. Detailed output adds relevant precision only; omit absent cast/props, irrelevant unseen traits/accessories, neighbouring beats and scene-context dumps. Retain required visible crowd/partial owners and exact location views. Necessary offscreen light may explain visible illumination; required offscreen audio remains audio-only, not a visual asset.",
+      "validation": {
+        "kind": "user_lock",
+        "status": "PASS",
+        "evidence": [
+          "Source/text self-review of face CU, owned-hand insert, OTS and offscreen-role scope; existing frame-local and detailed-mode contracts remain compatible. Structural validators run separately. No independent forward test or generated-media claim."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Tight Naina face CU in a detailed panel.",
+          "expected": "Keep active identity/face-eye state, performance, crop/focus and necessary local light/location; omit out-of-crop bag, cane, footwear and absent listener.",
+          "boundary": "Do not remove a truly visible strap or required second subject from a different crop."
+        },
+        {
+          "input": "Owned hand-and-idol insert.",
+          "expected": "Keep necessary owner/prop tags, contact/support, scale and local surface; omit the off-frame face/eye description.",
+          "boundary": "Owner identity tag does not require the absent whole body to appear."
+        },
+        {
+          "input": "OTS with a visible shoulder and required offscreen line.",
+          "expected": "Tag the actual shoulder owner and target locally; separate any additional audio-only speaker from visual inventory.",
+          "boundary": "No anonymous decorative head or whole-scene cast bindings."
+        },
+        {
+          "input": "Night close-up whose illumination comes from an offscreen lamp.",
+          "expected": "Retain the necessary motivated lighting instruction without inserting an unseen lamp as a visible object/reference.",
+          "boundary": "Frame-local filtering does not delete operational light/camera instructions or authorize a new lamp/look in a locked frame."
+        }
+      ],
+      "supersedes": [],
+      "claims_quality_gain": false
+    },
+    {
+      "id": "DIR-SHOT-LOGIC-20261129",
+      "version": 1,
+      "status": "active",
+      "scope": {
+        "level": "global"
+      },
+      "source": {
+        "type": "user_correction",
+        "checked_on": "2026-11-29",
+        "evidence": "Direct 29 Nov Filmmaking request: “locations glt aati h tags issue hota h. video prompts m charachter movement specific nhi hoti. or dialouges m emotions tags missing h. proper. kha kya bolna h kitna bolna h”. Prior project corrections about single-frame bindings and requested sheet count remain scoped."
+      },
+      "trigger": "Create, repair or check storyboard cells, video prompts, or a dialogue-driven sequence.",
+      "rule": "Run references/direct-a-shot.md on the actual outgoing prompt. Trace camera station and sightline against the approved location master before binding one exact primary view. Use frame-local entities; name the moving actor, start, action cue/path/contact and finish or intentional hold. For spoken video place speaker, addressee, source, planned interval and exact assigned words with an unspoken first-phrase delivery cue; audit chosen script parts across cuts. Count sheets and actual output type independently.",
+      "boundary": "No emitted dialogue in silent stills/reactions; explicitly required offscreen sound does not create a visual actor. Do not attach or fabricate an unresolved location view, force a camera move, or shorten an approved line. Verbatim-only and verified model-specific audio routes retain exact words. Full film asset QC needs the actual film/inputs.",
+      "validation": {
+        "kind": "behavioral_text",
+        "status": "PASS",
+        "evidence": [
+          "Existing literal checker reproduced a false completion signal for extra Hindi words and a vague move. scripts/test_shot_logic.py covers paired source/candidate cases incl. wrong registered reverse, missing/stale mapping, vague movement, missing/misplaced cue, speaker, exact dialogue, overlaps, duplicates across cuts and recorded duration shortfall.",
+          "Three independent prompt/planning applications: locked offscreen voice in a reverse MCU, a missing V5 reverse in a two-cell board, and eight distinct sheets plus a 5.2s speech shortfall. Text and arithmetic only; no media inspected."
+        ]
+      },
+      "cases": [
+        {
+          "input": "Two real location view tags look plausible for a seated actor. Only one faces the entry from the altar. Offscreen caller speaks after the knock.",
+          "expected": "Use that one projected view, hold seated support, turn toward the knock, keep caller out of picture and place exact line plus cue in its allotted window.",
+          "boundary": "An unbound reverse stays pending; do not fall back to an archived similar angle."
+        },
+        {
+          "input": "A measured 8.2s line follows a non-overlapping 2s silent action in a locked 5s shot.",
+          "expected": "Only 3s are available: report 5.2s shortfall and the minimum 10.2s uncut alternative subject to authorization.",
+          "boundary": "Do not infer timing from Hindi word count; an approved overlapping action or sound bridge has different timing."
         }
       ],
       "supersedes": [],
@@ -3069,6 +3807,31 @@
         "limits": "Synthetic text fixtures only, not real source-image inspection or live input attachment verification. No image/video/audio generation, measured motion/geometry, original-media fidelity or scheduled run claimed."
       },
       "save_protocol": "Complete only after affected skill validation and confirmed scoped Git push; report actual save outcome in task result."
+    },
+    {
+      "reviewed_on": "2026-11-01",
+      "kind": "explicit_fx_composition_shortcut_correction",
+      "source": "Direct current user instruction to hard-code fx as a full composition rethink, followed by nine Scene 17 Panel 2 prompts with fx.",
+      "updated": [
+        "DIR-FX-001",
+        "DIR-REV-20261027"
+      ],
+      "scope": "Director shortcut, composition routing and prompt compiler; no unrelated agent or project-canon changes.",
+      "research_checkpoint_advanced": false,
+      "chat_archive_checkpoint_advanced": false,
+      "validation": "Instruction consistency only; no generated-media quality claim."
+    },
+    {
+      "reviewed_on": "2026-11-01",
+      "kind": "explicit_physical_blocking_continuity_correction",
+      "updated": [
+        "DIR-BLOCK-001",
+        "DIR-FX-001"
+      ],
+      "scope": "Default character/object blocking continuity across shots and fx revisions; no project positions or tags changed.",
+      "research_checkpoint_advanced": false,
+      "chat_archive_checkpoint_advanced": false,
+      "validation": "Direct user instruction and instruction-consistency review only; no generated-media test."
     }
   ],
   "chat_review_checkpoint": {
@@ -3169,8 +3932,8 @@
       "scope": "bounded20–23October chat review and explicit current correction; no live research or media validation"
     },
     "shared_project_save": {
-      "library_file_id": "libfile_3c31602922b08191a25c77593280bb60",
-      "file_id": "file_000000006fe481f7a34a16628ca8b5b1",
+      "library_file_id": "<private-library-id>",
+      "file_id": "<private-file-id>",
       "current_version_number": 6
     }
   },
@@ -3250,7 +4013,7 @@
         "limits": "Text behavior only; original videos/images, generated media, native model cue support, actual clip timing and measured quality/speed not validated. Entrance lesson's positive application remains scope-pending because the exact shot ID was not retrieved."
       },
       "shared_project_record": {
-        "library_file_id": "libfile_3c31602922b08191a25c77593280bb60",
+        "library_file_id": "<private-library-id>",
         "record_revision": 2,
         "current_version_number": 1,
         "save_status": "succeeded",
@@ -3275,7 +4038,7 @@
   "binding_history": [
     {
       "status": "configured",
-      "automation_id": "6ad5d8166eec8191b8ab50b313c4aa13",
+      "automation_id": "<private-runtime-id>",
       "coordinator": "daksh",
       "mode": "one_coordinator_with_weekly_branch",
       "cadence": "P1D",
@@ -3298,7 +4061,7 @@
         {
           "configuration": {
             "status": "configured",
-            "automation_id": "6ad5db10004c8191b8484c777e4c8c6b",
+            "automation_id": "<private-runtime-id>",
             "cadence": "P3D",
             "timezone": "Asia/Kolkata",
             "is_enabled": true,
@@ -3314,46 +4077,58 @@
     }
   ],
   "last_partial_chat_review": {
-    "id": "nightly-chat-20261029-2300",
-    "reviewed_on": "2026-10-29",
-    "scheduled_for": "2026-10-29T23:00:00+05:30",
-    "started_at": "2026-10-29T23:04:22.537005+05:30",
+    "id": "nightly-chat-20261108-2300",
+    "reviewed_on": "2026-11-08",
+    "scheduled_for": "2026-11-08T23:00:00+05:30",
+    "started_at": "2026-11-08T23:00:02+05:30",
     "window": {
       "from": "2026-10-23",
-      "through": "2026-10-29T23:04:24+05:30"
+      "through": "2026-11-08T23:03:28+05:30"
     },
-    "coverage_kind": "partial_accessible_excerpts_and_retrieved_summaries",
-    "coverage": "One broad23–29October retrieval,24–26 and27–29 partitions, focused28–29 specialist/maniik gap check; supplied26–29 direct excerpts. Query restatements, out-of-window16October results and assistant-only claims excluded as correction evidence. No full raw chats or original media inspected.",
-    "source_types": {
-      "direct_user": "Current instructions and supplied user excerpts; global maintenance limits are run authority, not new domain facts.",
-      "retrieved_user": "Dated user-message summaries; not verbatim raw transcripts.",
-      "assistant_reports": "Historical maintenance, briefing, synthesis and output claims; deduplicated against saved records, never promoted to user approval.",
-      "inspected_outputs": "Current saved skills/records, current brain and live automation receipts; no production media."
-    },
+    "coverage_kind": "partial",
+    "coverage": "Broad23Oct–8Nov retrieval; focused4–8Nov and retained-gap24–31Oct/5–7Nov checks. Prior saved partial nightly reviews and8Nov manual review reused. Direct supplied excerpts separated from dated user summaries, assistant reports/proposals and inspected software/docs. Gap retrieval c0 was query echo and excluded. No full raw chat or original/output media.",
     "complete_history_checkpoint_advanced": false,
     "research_checkpoint_advanced": false,
-    "research_review_performed": false,
-    "branch": "Thursday chat-only; manual29October research records preserved",
+    "research_review_performed": true,
+    "research_extent": "Selected official dated docs/changelogs and original paper/repo only; per-source records retain dates and coverage gaps. No complete ecosystem/release scan.",
     "media_tests": 0,
     "timer_changes": false,
+    "agent_outcomes": {
+      "Daksh": "Retained source-role/continuation rules; bounded research baseline review and pilot acceptance-case increment recorded.",
+      "Director": "No new chat rule; exact identity/frame/cast locks retained. Dated export/Flow/research candidates pending media/account checks.",
+      "Dubbing": "Current remote directory absent; prior recovery HTTP422 recorded in current saved state. Official clone-strength/SFX findings returned unapplied; no checkpoint moved.",
+      "Music/Suno": "Retained scoped lyrics/4minute target; verified Studio added-audio exclusions/fine pitch and MCP boundaries. Helper unchanged.",
+      "Socials": "Saved-source candidate:8Nov five portrait remove-specs/light-pink batch separate from orange half-sleeve portrait and vertical/horizontal poster variants.",
+      "maniik": "No new responsibility/plan correction. Refined pagination evidence completeness from official baseline; no monitoring duplicated."
+    },
     "pending": [
-      "Unretrieved raw chats and sparse dates/ranges; no account-complete coverage",
-      "Original image/video/audio and exact marked-image mappings",
-      "Existing unresolved research candidates, pronunciation conflicts, human calibration and customer/media tests"
+      "Raw account chats/sparse retained dates and exact media/reference mappings",
+      "Current Dubbing skill unavailable; known-good and validated8Nov candidate recovery still unapplied",
+      "Prior unresolved independent media/audio/native-resolution/voice/duration/geometry/customer tests",
+      "Meta changelog429 transient gap; no finding inferred",
+      "Writer original task paused;29Oct pending result consumed with8Nov manual recovery status; not executed/resumed",
+      "Location skill untouched; separately saved/result history only; earlier unverified missed runs not backfilled"
     ],
     "validation": {
-      "kind": "record_structure_and_source_scope",
       "status": "passed",
-      "independent_domain_review": "/root/specialist_review; read-only current saved specialist records; no new missing domain lessons",
-      "record_preservation_assertions": 55,
-      "skill_structures_valid": 6,
-      "director_ledger": "VALID34lessons",
-      "independent_integration_review": "Read-only /root/integration_qc: checkpoint/lesson/target scope passed; historical Writer fields moved out of current binding before save; no media pass.",
-      "media_tests": 0
+      "preservation_assertions": 107,
+      "skill_structures": 5,
+      "director_ledger": "VALID40",
+      "music_runtime_regressions": 37,
+      "socials_media_contract_regressions": 14,
+      "daksh_source_audit_regressions": 8,
+      "music_resource_and_runtime": "PASS7platforms18lessons and runtime validator",
+      "independent_text_cases": 10,
+      "independent_text_review": "PASS /root/integration_qc; source/scope only",
+      "media_tests": 0,
+      "limits": "No media/audio/native resolution/model/account/customer/speed or whole-archive proof"
     },
-    "persistence_contract": "This partial-review record is durable only after scoped save and remote verification; complete-history and research checkpoints retained.",
-    "agent": "ai-native-director",
-    "outcome": "No new lesson: dialogue-last, exact tags, frame-local inventory, pm/fm/fx/sc/se and scoped 2S/OTS already saved. No motorcycle mapping inferred from missing media."
+    "persistence_contract": "Actual scoped Git push and reconciled remote content verification required; canonical Brain replacement separately guarded.",
+    "start_evidence": "Clock gate observed23:00:02IST; maintenance retrieval initiated after gate. Initial22:58runtime wake used only preflight/discovery.",
+    "separately_owned_results": {
+      "Writer": "Own original task observedpaused; matching29Oct resultunapplied.8Nov manual recovery separately saved, not nightly execution.",
+      "Location": "Own8Nov00:00 matching result reports saved no-change review; original media pending. Result only consumed; no skill read/write."
+    }
   },
   "partial_chat_review_history": [
     {
@@ -3382,6 +4157,256 @@
         "prompt_contract": "4/4 expected text decisions; independent read-only worker /root/review_director",
         "media_tests": 0
       }
+    },
+    {
+      "id": "nightly-chat-20261029-2300",
+      "reviewed_on": "2026-10-29",
+      "scheduled_for": "2026-10-29T23:00:00+05:30",
+      "started_at": "2026-10-29T23:04:22.537005+05:30",
+      "window": {
+        "from": "2026-10-23",
+        "through": "2026-10-29T23:04:24+05:30"
+      },
+      "coverage_kind": "partial_accessible_excerpts_and_retrieved_summaries",
+      "coverage": "One broad23–29October retrieval,24–26 and27–29 partitions, focused28–29 specialist/maniik gap check; supplied26–29 direct excerpts. Query restatements, out-of-window16October results and assistant-only claims excluded as correction evidence. No full raw chats or original media inspected.",
+      "source_types": {
+        "direct_user": "Current instructions and supplied user excerpts; global maintenance limits are run authority, not new domain facts.",
+        "retrieved_user": "Dated user-message summaries; not verbatim raw transcripts.",
+        "assistant_reports": "Historical maintenance, briefing, synthesis and output claims; deduplicated against saved records, never promoted to user approval.",
+        "inspected_outputs": "Current saved skills/records, current brain and live automation receipts; no production media."
+      },
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "branch": "Thursday chat-only; manual29October research records preserved",
+      "media_tests": 0,
+      "timer_changes": false,
+      "pending": [
+        "Unretrieved raw chats and sparse dates/ranges; no account-complete coverage",
+        "Original image/video/audio and exact marked-image mappings",
+        "Existing unresolved research candidates, pronunciation conflicts, human calibration and customer/media tests"
+      ],
+      "validation": {
+        "kind": "record_structure_and_source_scope",
+        "status": "passed",
+        "independent_domain_review": "/root/specialist_review; read-only current saved specialist records; no new missing domain lessons",
+        "record_preservation_assertions": 55,
+        "skill_structures_valid": 6,
+        "director_ledger": "VALID34lessons",
+        "independent_integration_review": "Read-only /root/integration_qc: checkpoint/lesson/target scope passed; historical Writer fields moved out of current binding before save; no media pass.",
+        "media_tests": 0
+      },
+      "persistence_contract": "This partial-review record is durable only after scoped save and remote verification; complete-history and research checkpoints retained.",
+      "agent": "ai-native-director",
+      "outcome": "No new lesson: dialogue-last, exact tags, frame-local inventory, pm/fm/fx/sc/se and scoped 2S/OTS already saved. No motorcycle mapping inferred from missing media."
+    },
+    {
+      "id": "nightly-chat-20261103-2300",
+      "reviewed_on": "2026-11-03",
+      "scheduled_for": "2026-11-03T23:00:00+05:30",
+      "started_at": "2026-11-03T23:04:46.352147+05:30",
+      "window": {
+        "from": "2026-10-30T23:04:28+05:30",
+        "through": "2026-11-03T23:04:50+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad31Oct–3Nov retrieval plus focused1–2Nov and3Nov partitions; supplied direct recent user excerpts; reused saved23–30 partial baseline. Current remote38874e1, current brainv16 and Director MD V5.1 overlay/reports inspected. Raw chats/media and gaps remain unavailable; query restatements/assistant claims excluded as approvals.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Tuesday chat review;31Oct interrupted review not reported saved;1–2Nov completed coordinator results and1Nov Sunday research remain unverified, not fabricated or backfilled.",
+      "agent_outcomes": {
+        "Daksh": "Current source/package-vs-install evidence audit; requested character-trait asset absent from current remote, no invented traits/completion.",
+        "Director": "Current modes/compiler/frame correction/eye/tag defaults reconciled; older scoped exceptions and physical blocking retained.",
+        "Dubbing": "No new supported domain rule; current audible/visual and exact-word controls retained.",
+        "Music/Suno": "Scoped vocal/humming/flute progression, separate high-peak cue and both-fields reference delivery; helper unchanged.",
+        "Socials": "Shared FB/IG and separate Pinterest fields applied to active routing; source-local outfit restoration retained.",
+        "maniik": "Dated review-first/Director-PC/attribution addendum; no new claimed assignments or completed tasks."
+      },
+      "pending": [
+        "Full raw history and source/output visual/audio inspection",
+        "Actual composition previews/corrected images and current face-sheet mapping",
+        "3Nov character-performance request: canonical asset/approved traits and mirror evidence unavailable",
+        "Writer paused/unapplied; canonical source absent; no maintenance executed",
+        "Sunday1Nov research and intervening coordinator save outcomes unverified; old research checkpoints retained",
+        "V6.2 motion selector/catalog and other exports not treated as live-installed from report alone"
+      ],
+      "validation": {
+        "preservation_assertions": 105,
+        "skill_structures": 5,
+        "literal_tag_cases": 3,
+        "music_mode_cases": 2,
+        "director_ledger": "VALID38",
+        "music_resources": "PASS7platforms16lessons",
+        "music_runtime": "PASS",
+        "media_tests": 0,
+        "independent_text_review": "10 cases reviewed by /root/qc_nov3; root repaired both active-case contradictions and retained historical copies",
+        "independent_text_cases": 10,
+        "status": "passed",
+        "limits": "Text/source/structure only; no media, live model, native-resolution, speed, popularity or archive-completeness claim"
+      },
+      "persistence_contract": "Saved only after actual scoped pushes/remote content verification and same-identity brain replacement."
+    },
+    {
+      "id": "nightly-chat-20261104-2300",
+      "reviewed_on": "2026-11-04",
+      "scheduled_for": "2026-11-04T23:00:00+05:30",
+      "started_at": "2026-11-04T23:00:11.516362+05:30",
+      "window": {
+        "from": "2026-11-03T23:04:50+05:30",
+        "through": "2026-11-04T23:00:13+05:30"
+      },
+      "coverage_kind": "partial",
+      "coverage": "Broad3–4Nov retrieval returned mostly3Nov UTC summaries, including lateUTC trait corrections on4Nov local;4Nov-only gap query returned no matches. Supplied current user excerpts/user-knowledge summaries reviewed separately; previous partial review reused. No raw archive/media/audio inspection; query restatements/assistant claims excluded. Current saved remotea1ba2f7/brainv17 and current Director MD read.",
+      "complete_history_checkpoint_advanced": false,
+      "research_checkpoint_advanced": false,
+      "research_review_performed": false,
+      "media_tests": 0,
+      "timer_changes": false,
+      "branch": "Wednesday chat-only; earlier unverified Sunday research remains pending.",
+      "agent_outcomes": {
+        "Daksh": "Registry task advances partially with two source-backed characters; all-cast/source/media gaps retained, no invented approval/completion.",
+        "Director": "Versioned20%–40% default with local exceptions; innocent/perceptive Naina, source-confirmed Vikram traits and optional locked-scope visual metaphors; MD latest layer synchronized pending save.",
+        "Music/Suno": "MUS-017 reference-preserving lyric expansion/at-least4-minute target with actual-duration boundary; helper unchanged.",
+        "Dubbing": "No new supported domain correction.",
+        "Socials": "Existing identity/outfit preservation and caption grouping retained; no new global rule from repeated image requests.",
+        "maniik": "No new sourced responsibility/plan correction; no monitoring duplicated."
+      },
+      "pending": [
+        "Raw chat/media/source coverage gaps and exact origin timestamps for supplied eye/metaphor summaries",
+        "Remaining full cast registry/source audit and shared project mirror",
+        "Actual audio duration/reference listening and image/performance QA",
+        "Writer paused/unapplied; excluded maintenance and Location untouched",
+        "Earlier1November Sunday research unverified; research checkpoint retained"
+      ],
+      "validation": {
+        "preservation_assertions": 79,
+        "skill_structures": 2,
+        "director_ledger": "VALID39",
+        "music_resource_and_runtime": "PASS7platforms17lessons",
+        "registry_characters": 2,
+        "registry_complete": false,
+        "mirror_latest_layer_matches": true,
+        "prior_md_bytes_preserved": true,
+        "media_tests": 0,
+        "independent_review": "PASS read-only /root/qc_nov4;7 text boundary decisions; separate approved tag source added",
+        "independent_text_cases": 7,
+        "status": "passed",
+        "limits": "Source/text/record validation only; no visual/audio/runtime/performance or full-history claim"
+      },
+      "persistence_contract": "Saved only after actual skill pushes and guarded same-identity Library replacements."
+    }
+  ],
+  "bounded_research_reviews": [
+    {
+      "id": "sunday-research-20261108-director",
+      "reviewed_on": "2026-11-08",
+      "requested_window": {
+        "after": "2026-10-17",
+        "through": "2026-11-08"
+      },
+      "coverage": "Bounded official Runway API changelog, Flow model-support help and original WorldCast abstract/HTML; selected research sources, not exhaustive release coverage. Existing cast/costume/acting locks unchanged. No user media/account inspected.",
+      "checkpoint_advanced": false,
+      "sources": [
+        {
+          "url": "https://docs.dev.runwayml.com/api-details/api_changelog/",
+          "kind": "official_released_interface_documentation",
+          "event_dates": [
+            "2026-10-21",
+            "2026-10-27",
+            "2026-11-05"
+          ],
+          "checked_on": "2026-11-08",
+          "finding": "Runway Dev documents21Oct MOV for seedance2_5,27Oct bitrate selection for Seedance2.0 family and5Nov kling_4_flash plus gemini_omni_flash_1.2. Vendor release/interface evidence; no measured fidelity gain or user-account access."
+        },
+        {
+          "url": "https://support.google.com/flow/answer/16352836?hl=en",
+          "kind": "official_current_help",
+          "publication_date": null,
+          "event_dates": [
+            "2026-11-05",
+            "2026-12-05"
+          ],
+          "checked_on": "2026-11-08",
+          "finding": "Help states Veo Extend retired5Nov; Omni Flash1.2 extend needs Plus/Pro/Ultra and web.5Dec retirement is future, not completed. Help has no exposed publication date; do not call all listed features new today."
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.33135",
+          "kind": "original_paper",
+          "publication_date": "2026-10-23",
+          "version": "v1",
+          "checked_on": "2026-11-08",
+          "finding": "WorldCast studies unseen character-region drift under large-angle camera trajectories using geometry-aligned multiview anchors. Abstract/HTML reviewed; author evaluation is not our production result; public code/weights availability not established."
+        },
+        {
+          "url": "https://research.google/blog/coherent-long-form-video-generation/",
+          "kind": "older_research_baseline",
+          "publication_date": "2026-09-24",
+          "checked_on": "2026-11-08",
+          "finding": "Earlier-than-checkpoint orchestration/consistency research baseline; not an in-window release."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "DIR-PENDING-20261108-EXPORT",
+          "status": "pending",
+          "scope": "Only later authorized Runway Dev Seedance exports with exact model/interface identified",
+          "proposal": "Compare requested output container and bitrate against current endpoint support; separate container/encoding choice from native resolution and face/costume quality.",
+          "example": "seedance2_5 MOV export candidate for grading;27Oct bitrate belongs to Seedance2.0 family, not automatically2.5.",
+          "boundary": "No blanket high-bitrate or MOV rule; draft previews may remain MP4; no parameter injection into other providers.",
+          "validation": {
+            "kind": "primary_source_contract_review",
+            "result": "Source/interface family distinction checked; actual endpoint/container/media comparison pending. No generation or account test."
+          }
+        },
+        {
+          "id": "DIR-PENDING-20261108-FLOW",
+          "status": "pending",
+          "scope": "Later user-requested Google Flow extend work",
+          "proposal": "Reconfirm active model/subscription/interface before promising extension; retired Veo Extend cannot be silently assumed.",
+          "example": "A Flow extend request should resolve current Omni1.2 eligibility before execution.",
+          "boundary": "API support is not the same as Flow web UI; no model migration, subscription change or production-media generation authorized here.",
+          "validation": {
+            "kind": "primary_source_contract_review",
+            "result": "Retirement/eligibility text verified; user-account availability and continuity/acting quality pending."
+          }
+        },
+        {
+          "id": "DIR-PENDING-20261108-WORLDCAST",
+          "status": "pending",
+          "scope": "Research evaluation of authorized large-angle character/costume views only",
+          "proposal": "Evaluate newly revealed face/costume regions against approved multiview identity anchors and exact blocking while varying camera alone.",
+          "example": "A later approved orbit needs unseen-view identity/costume checks, not just first-frame face resemblance.",
+          "boundary": "Paper is not a guarantee that a current generator supports camera matrices or preserves Naina; do not create missing cast traits or transfer anchors from another scope.",
+          "validation": {
+            "kind": "original_source_review",
+            "result": "Paper v1 date/problem/method reviewed; no code/model execution or visual comparison, adoption pending."
+          }
+        }
+      ],
+      "adopted_domain_rules": [],
+      "limits": "No production-media generation/spend, measured quality/speed result, account inspection or model-adapter modification. Existing pending candidates retained."
+    },
+    {
+      "id": "SHOT-LOGIC-20261129",
+      "reviewed_on": "2026-11-29",
+      "requested_window": "On-demand shot-logic diagnosis, not a full scheduled news review.",
+      "coverage": "Script supervision, image-to-video movement, separate audio direction, optional supported emotion tags and spoken-word alignment.",
+      "checkpoint_advanced": false,
+      "sources": [
+        "https://www.screenskills.com/job-profiles/browse/film-and-tv-drama/technical/script-supervisor-film-and-tv-drama/",
+        "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide",
+        "https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/how-do-audio-tags-work-with-eleven-v3-and-v4",
+        "https://elevenlabs.io/docs/overview/capabilities/forced-alignment"
+      ],
+      "candidates": [],
+      "adopted_domain_rules": [
+        "DIR-SHOT-LOGIC-20261129"
+      ],
+      "limits": "Research supports the directing method, not project tags, actual media fidelity or measured lip-sync. Schedule and global review checkpoint unchanged."
     }
   ]
 }

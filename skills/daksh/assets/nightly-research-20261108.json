@@ -1,0 +1,63 @@
+{
+  "id": "sunday-research-20261108-daksh",
+  "checked_on": "2026-11-08",
+  "requested_after": "2026-10-29",
+  "coverage": "Bounded official engineering pages and original author repository; older baseline distinguished from new releases. Not exhaustive research or market scan.",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "publication_date": "2026-03-24",
+      "decision": "Older baseline supports existing planner/evaluator and task contract. No new controller adoption."
+    },
+    {
+      "url": "https://www.anthropic.com/research/redesigning-source-control",
+      "publication_date": "2026-10-13",
+      "updated_date": "2026-10-15",
+      "decision": "Predates checkpoint; in-house source-control case, not available replacement for this Git persistence workflow. No adoption."
+    },
+    {
+      "url": "https://github.com/anthropics/cwc-long-running-agents",
+      "publication_date": null,
+      "decision": "Original repo source inspected for structured progress/evidence gates; exact release/commit not pinned. No hooks installed or capability inferred."
+    }
+  ],
+  "validation": {
+    "kind": "primary-source relevance and scope self-review",
+    "result": "Existing continuation/evidence rules retained; no runtime, speed or cost measurement"
+  },
+  "research_checkpoint_advanced": false,
+  "business_increment": {
+    "opportunity_id": "opp-hinglish-workflow-acceptance",
+    "decision": "Keep experiment_ready status; add release-vs-installation acceptance case to existing pilot rubric",
+    "inference": "This run and saved Dubbing failure show why an accepted write is insufficient for installed-skill delivery. This is internal failure evidence, not buyer demand.",
+    "example": "Accepted push then absent reconciled remote target must remain failed/pending.",
+    "boundary": "A verified current remote path and content can establish installed bytes; still cannot prove media quality or customer value.",
+    "observable_test": "On next separately authorized customer staging audit compare accepted write receipt with post-reconciliation path/content. Fail success claims when missing or divergent.",
+    "validation": "Internal saved-state/source comparison only; customer staging test pending; no outreach or spending",
+    "customer_validation": "pending"
+  },
+  "unapplied_dubbing": {
+    "status": "UNAPPLIED_CURRENT_SKILL_ABSENT",
+    "observed_remote": "8e36153b60b16b86e83ac5446454d7385119ee60",
+    "source_state": "Current Daksh runtime current_persistence_gaps.ai-dubbing and Brainv22; historical8Nov restore attemptsHTTP422. No new failed restore asserted this run.",
+    "target": "skill-<private-runtime-id>/references/interface-specific-controls.md when actual canonical target recovered",
+    "patch_result": "For later authorized Eleven v4 PVC tests, pin model and TTS voice_settings vs dialogue settings; record effective clone_strength0–1 explicitly.2Nov omission now inherits saved value. Never conflate Dubbing cloning_strength0–10, pronounce Haryanvi certified, change exact dialogue/speaker, train/tune voice or universally choose1. Singing controls are a separate interface.",
+    "source_urls": [
+      "https://elevenlabs.io/docs/changelog/2026/11/2",
+      "https://elevenlabs.io/docs/changelog/2026/10/26",
+      "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4"
+    ],
+    "dates": [
+      "2026-11-02",
+      "2026-10-26"
+    ],
+    "example": "A repeated approved Hindi cue with omitted strength may inherit a changed saved value; compare explicit supported settings on next authorized audio test.",
+    "boundary": "0 is documented recommended baseline, not measured best regional delivery; account/voice eligibility unobserved.",
+    "validation": "Official release/source comparison only. No current Dubbing install/software/audio test this scheduled run;55tests in morning report are historical.",
+    "pending": [
+      "Recover current canonical source and persist with reconciled remote verification",
+      "Native Hindi/Haryanvi listening, exact-word/speaker/identity/sync test"
+    ],
+    "checkpoint_advanced": false
+  }
+}

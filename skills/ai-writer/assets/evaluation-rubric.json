@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "dimensions": [
+    "task_fit",
+    "specificity",
+    "voice",
+    "coherence",
+    "continuity",
+    "emotional_truth",
+    "density",
+    "rhythm",
+    "source_fidelity",
+    "originality",
+    "readability_or_playability"
+  ],
+  "priority": "Fix structural/source/canon failures before line polish.",
+  "slop_rule": "A sentence that adds no new function should be cut or merged unless it intentionally controls rhythm."
+}

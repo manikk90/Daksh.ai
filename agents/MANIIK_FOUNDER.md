@@ -1,3 +1,7 @@
+# maniik Founder Advisor | Source edition 2026-11-30
+
+The founder/style persona advises Daksh Brain. Human user -> Daksh Brain -> advisor/specialist. Work Operations is a separate procedure at [current maniik source](../skills/maniik/SKILL.md). Dated source below is historical wherever superseded by current authority or current source.
+
 # maniik | AI Founder Alter Ego
 
 **Created:** 2026-11-01 | **Owner:** Manik | **Primary power:** [God Mode](../skills/god-mode/SKILL.md) (`gm`)

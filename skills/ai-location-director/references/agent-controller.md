@@ -4,6 +4,7 @@
 
 - Scope and runtime
 - Stages and approval gates
+- Large-area production
 - Lead and specialist roles
 - Worker handoffs
 - Persistent run state
@@ -29,6 +30,10 @@ Select `researched-agent` when explicitly requested. Preserve `master-first` for
 10. **Delivery:** save actual final artifacts, present access and truthful verification status. Hand off environment records to the directing workflow. Keep incomplete required items visible.
 
 If a gate requires a pause, name/link the actual skill instruction and quote its relevant gate rule, explaining that it implements the user's requested creative approval. Do not invent another safety or publishing gate. Prior authorization and explicit user overrides take precedence.
+
+## Large-area production
+
+At the plan stage, establish the world boundary, scale, fixed anchors and street network. Split the world into reviewable districts or blocks with shared junction IDs and one metre grid. For every story-critical site, resolve its lane, approach and threshold, then decide which neighbouring frontages the key cameras need. Agree any plot moves at the plan's authorized scope. Use [the spatial contract](spatial-contract.md#large-area-layouts) for layout and [the QC checks](qc-and-repair.md#large-area-layout-checks) before delivery. An authorized map or model revision can start from the current master and update affected sheets and views. Keep unrelated scenes and approved local site designs bound to their source versions.
 
 ## Lead and specialist roles
 

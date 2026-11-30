@@ -3,3 +3,12 @@ interface:
   short_description: Cohesive fashion campaigns, styling and image prompts.
   default_prompt: Use AI Fashion Campaigner to turn my brief and references into a
     cohesive campaign while preserving model identity and garment details.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

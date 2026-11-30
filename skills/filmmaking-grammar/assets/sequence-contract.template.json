@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "_fixture_note": "SYNTHETIC teaching data only; no actual project tags, approval or media. Replace from the approved source, not from the candidate. States are internal, not executable prompt inventory.",
+  "sequence_id": "synthetic-handover",
+  "source_version": "synthetic-approved-v1",
+  "expected_shot_count": 2,
+  "required_beats": [
+    "handover",
+    "response"
+  ],
+  "locks": {
+    "@maker-01.bag_side": "right",
+    "@maker-01.cane_hand": "left"
+  },
+  "perception_rules": {
+    "@maker-01": {
+      "vision": "none"
+    },
+    "@crowd": {
+      "vision": "normal",
+      "hidden_entities": [
+        "@guide-01"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "@fixture-s1",
+      "beats": [
+        "handover"
+      ],
+      "visible_entities": [
+        "@maker-01",
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "allowed_visible": [
+        "@maker-01",
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "required_visible": [
+        "@maker-01",
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "audio_only_entities": [],
+      "entry_state": {
+        "@maker-01.bag_side": "right",
+        "@maker-01.cane_hand": "left",
+        "parcel.owner": "@maker-01"
+      },
+      "exit_state": {
+        "@maker-01.bag_side": "right",
+        "@maker-01.cane_hand": "left",
+        "parcel.owner": "@visitor-01"
+      },
+      "cut_changes": [],
+      "actions": [
+        {
+          "key": "parcel.owner",
+          "from": "@maker-01",
+          "to": "@visitor-01",
+          "source_ref": "synthetic-script:beat-1"
+        }
+      ],
+      "duration_s": 5,
+      "minimum_required_s": 3,
+      "timing_basis": "estimate",
+      "reactions": [],
+      "artifact": null,
+      "observations": []
+    },
+    {
+      "shot_id": "@fixture-s2",
+      "beats": [
+        "response"
+      ],
+      "visible_entities": [
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "allowed_visible": [
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "required_visible": [
+        "@visitor-01",
+        "@parcel-01",
+        "@counter.front-view"
+      ],
+      "audio_only_entities": [],
+      "entry_state": {
+        "@maker-01.bag_side": "right",
+        "@maker-01.cane_hand": "left",
+        "parcel.owner": "@visitor-01"
+      },
+      "exit_state": {
+        "@maker-01.bag_side": "right",
+        "@maker-01.cane_hand": "left",
+        "parcel.owner": "@visitor-01"
+      },
+      "cut_changes": [],
+      "actions": [],
+      "duration_s": 5,
+      "minimum_required_s": 3,
+      "timing_basis": "estimate",
+      "reactions": [],
+      "artifact": null,
+      "observations": []
+    }
+  ]
+}

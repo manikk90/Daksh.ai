@@ -2,6 +2,7 @@
 
 ## Contents
 - Choose the scope
+- Episode costume and prop state
 - Separate identity, look and scene state
 - Develop the cast and outfit
 - Design readable reference sheets
@@ -25,7 +26,25 @@ Apply this branch to cast design, character sheets, costume/look sheets, turnaro
 
 A costume sheet is a reference asset, not a nine-shot storyboard. Do not apply storyboard panel counts or fill nine cells by default. Respect the requested number of views, one-image delivery, aspect ratio and no-text preference. Costume work does not authorize media generation unless the user requests it; this enhancement alone does not generate a new cast.
 
+## Episode costume and prop state
+
+Use this gate for episode planning and every numbered-scene prompt fix or activation. Reuse the current verified register from CUT Screenplay, Cast & Costumes, World Builder/props and approved continuity notes. Pull only the relevant scene span and change points. Board/clip samples can flag a mismatch; they do not approve a tag or story change.
+
+1. Resolve story day, time, chronology, flashbacks/parallel strands and the scene's entry beat from approved source. Scene order, day/night labels or a change of location alone do not grant a wardrobe change. Carry the last verified look through intervening offscreen scenes on the same story day. A new day prompts a source check, not an automatic new outfit.
+2. Store costume as character identity/source | story day and beat span | base look and exact approved tag if one exists | approved change beat, reason, scope and exact approved variant/source. Keep the intrinsic look separate from a local condition (e.g. displaced pallu, grime or wetness). For a temporary condition track onset and return; never promote a shot-local override to later scenes or invent a tag for it.
+3. Track props as exact registered tag | state | owner/support and anatomical hand | world position | transfer, release, return or reset beat. Carry offscreen state internally. A reverse can change screen side, not the actual hand; visibility is not proof of ownership or a transfer.
+4. At the target scene resolve entry state, in-scene change points and relevant exit join. For each shot compare the tool's suggested tags and actual asset bindings with the verified state; replace wrong/stale values only with confirmed exact matches. Retain separate identity and costume roles where supported. Include only the visible/required garment, prop or partial-owner bindings; do not attach hidden carryover items. Flag conflicts and unknown exact variants, proceed with unaffected scope, and hold dependent activation rather than guessing. A prompt fix does not authorize generation or timeline edits.
+
+### Laddu Gopal Episode 1 text checks
+
+- **S20→21, Pooja:** The audited frames show similar sari continuity; the S21 screenplay makes the pallu change an explicit beat inside the scene. Keep the exact approved character lock `@pooja-02`; preserve the entry wardrobe and apply the drape change only from its scripted beat. Similar frames do not verify a separate costume alias, so an auto-selected variant without a confirmed source remains pending.
+- **Temple coverage, Naina:** A verified shot that shows the bag/strap uses `@canvas-travel-bag`; a face-only crop omits it while retaining its approved offscreen placement. Use `@wooden-stick` only when visible/needed and respect a newer scoped omission or handoff. No arbitrary prop swap or invented suffix.
+- **S17, Vikram:** The sampled entrance board shows a red checked shirt. Treat this as a visual clue, not an exact costume binding. Check the approved Cast & Costumes continuity span; a different variant suggested by the tool or used in another episode is not authority.
+
+Evidence: November 24, 2026 CUT Episode 1 board samples and Scene 21 screenplay, plus existing approved project corrections. These are logic cases, not an exhaustive or freshly reconciled episode tag register.
+
 ## Separate identity, look and scene state
+
 
 Keep three linked records rather than one mutable character image:
 

@@ -52,3 +52,21 @@ Other optional taste: emotional cinematic piano around 85 BPM, 4/4, A minor, sof
 ## Update context
 
 User requested Friday official Suno/ElevenLabs reviews for Jai Hanuman. A historical mention does not prove a presently enabled task or automatic skill editing. Inspect existing task state before changing it; do not create duplicates from this reference.
+
+## Scoped vocal and ending revisions, reviewed3November (MUS-015/016)
+
+31October lyrical extension: Krishna/Laddu Gopal metaphor, inward personal grief and light raag/alap, not automatically Naina's literal story.2November female wordless humming first excluded instruments, then explicitly allowed flute and later flute-heavy support. Follow the newest same-branch instruction; no full backing band, sung words or assistant-proposed80/20 ratio. A generic helper instrumental exclusion must not erase a requested voice.
+
+3November separate epic cue starts with the requested raga/vocal phrase and returns to it at a high final peak, retaining requested flute/bells/conch; MUS-014's older flute tail is not a universal ending. The separate supplied Battle Flag reference request asks for Lyrics AND Styles, with English lyrics there. Original audio was not inspected: no guessed BPM, listening, exact reproduction or copied song/melody claim. No named raga, singer, canonical final lyrics or note identity is established. Source: supplied user excerpts and retrieved user summaries; validation: text only, AUDIO_PENDING.
+
+## 4 November emotional-map reference extension (MUS-017)
+
+For the supplied emotional-map reference request preserve the requested music/arrangement anchor and develop deeper raag-oriented lyrics toward **at least4minutes**. Provide sufficient meaningful sections/authorized repetition and the requested Lyrics/Styles fields; retain locked words and scoped language. Audio was not inspected: duration is a target until measured, and no exact BPM/melody/raga/support or successful reference match is established. A word count or repeated hook cannot prove elapsed performance time. Example: fuller lyric/timing plan with provisional section lengths; boundary: other cues retain their own lengths and the previous English request stays local. Source: supplied4Nov user excerpt; focused retrieval no matches. Text-only validation, AUDIO_PENDING.
+
+For MUS-017, deeper raag/lyrical treatment does not establish a deep-pitch singer casting.
+
+## 10 November reference vocals and experimental cue (MUS-019/020)
+
+For the supplied **hype.mp3** branch, preserve the reference music as the requested anchor and use the requested wordless “haaa”/“hmm” vocal phrases. The later “bilkul chota” instruction establishes requested brevity in this branch, but the excerpt does not settle prompt wording versus cue length. Keep the response compact as an operational interpretation, leave numeric audio duration unresolved, and do not transfer or cancel MUS-017's separate at-least4-minute target. Route this branch through vocal Music Director, retaining no-voice exclusions for unrelated instrumentals. Example: a brief reference-preserving wordless-vocal direction with no added lyric verses. Boundary: no inferred singer, raga, BPM, melody, instrument identity or verified reference match. Source: supplied direct excerpts; coordinator-relayed user summary at2026-11-10T06:15:46Z; exact compactness-request timestamp unavailable.
+
+For the separate **dark, slow** style request, keep mood/pace and experiment with a small, coherent palette, giving each unusual timbre a musical role. Example proposal: sparse glass harmonica lead, low bowed-metal resonance and occasional dry wood clicks. Compare with known current-brief choices where available, without claiming an instrument was never used across inaccessible history. Boundary: no global experimental-instrument default, no changed locked palette/voice contract and no guessed kitchen.mp3 instrumentation. Source: supplied excerpts; coordinator-relayed user summaries at2026-11-10T15:21:16Z and15:22:46Z. These are text-scoped directions; both reference files remain uninspected and acoustic results AUDIO_PENDING.

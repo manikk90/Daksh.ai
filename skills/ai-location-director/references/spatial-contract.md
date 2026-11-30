@@ -5,6 +5,7 @@
 - World coordinates and evidence
 - Objects, appearance and scene state
 - Connected zones and openings
+- Large-area layouts
 - Coverage boundary and movement
 - Cameras
 - Panorama anchors
@@ -53,6 +54,15 @@ Use records like these as shapes, not project facts; replace example IDs and val
 ```
 
 Add a route record with `id`, `points_m` and its actual clearance/contact evidence. Record external image files separately from geometric dimensions. Dimensions of a bounding box do not replace an opening mesh or a collision check.
+
+## Large-area layouts
+
+Use this branch when the brief needs a settlement, campus or district with connected story sites. A single set or an intentionally isolated site follows its own brief.
+
+1. **World.** Establish units, axes, extent, terrain, landscape and infrastructure locks from the current plan. Lay out the main roads, links between districts and local approaches first. Maintain one versioned geometry source and shared IDs for junctions, streets, plots and openings so detail work can be split by district and joined at the same seams. Carry the same objects into the master map, Blender scene or other 3D scene, camera register and viewer.
+2. **Street and block.** Put sites described as being inside the settlement within its occupied street fabric. Design street-facing neighbours to either side, opposite or behind as required by the brief and planned views. Reserve a continuous approach before filling nearby plots. Vary built footprints, setbacks, storeys, rooflines and yards using the setting and period. Where the brief calls for a mixed neighbourhood, compare actual building mass and frontage with the hero sites as well as plot area. Show small homes, comparable ones and larger homes or compounds where supported. Keep fields, deliberate gaps and intentional isolation where the story places them.
+3. **Gate and interior.** Trace required journeys from public route through junction, approach, gate, courtyard, room or stair as applicable. Record pedestrian, vehicle and restricted links with their permitted modes, width, level and actual joints. A line that intersects on paper is connected only if its physical level, access and endpoint agree. Check the reverse approach with the same shared gate or opening.
+4. **Scoped revision.** Resolve an annotated screenshot to a stable object, surface or boundary in the source layout before editing. Remove or replace that source element within the authorized scope. For a relocated compound, move the exterior, interior and local anchors together, then reconnect its gate to the public route. Retain local blocking and floor plans unless separately changed. Refresh affected neighbourhoods, adjoining routes, labels, plans, crops, cutaways and camera references from that revision. Account for changed backgrounds even when a camera's pose remains valid.
 
 ## Coverage boundary and movement
 

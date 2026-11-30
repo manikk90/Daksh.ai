@@ -5,10 +5,10 @@ Saved user instruction, 23 October 2026. Apply to image captions and caption req
 ## Routing and delivery
 
 1. Follow the current explicit platform/subset, language, length, number of alternatives and revision scope first. Recognize Insta/IG, FB, Twitter/X, LinkedIn, Pinterest and WhatsApp. Do not interpret an incidental letter x as a platform instruction.
-2. With no override, singular `caption do`, `ek caption`, or `give me a caption` means one Instagram caption only. Default to Hinglish. Bare plural `captions do` or `give me captions` means one version per platform in this order: X, LinkedIn, Pinterest, Instagram, Facebook, WhatsApp. Pinterest's title and description together are one version.
-3. An explicit alternatives request stays on its selected platform; if none is selected, use Instagram. Thus `2 captions do` means two Instagram options, `Instagram ke 3 captions do` means three Instagram options, and `captions do sirf LinkedIn aur X ke` means just those two platforms. `In captions ko short karo` revises the existing set; it is not a fresh six-platform command.
+2. With no override, singular `caption do`, `ek caption`, or `give me a caption` means one Instagram caption only. Default to Hinglish. Bare plural `captions do` or `give me captions` means X, LinkedIn, Pinterest, shared Instagram/Facebook, WhatsApp: five labeled groups covering six platforms. Pinterest Title and Description are two clearly separate copyable fields of one platform version.
+3. An explicit alternatives request stays on its selected platform; if none is selected, use Instagram. Thus `2 captions do` means two Instagram options, `Instagram ke 3 captions do` means three Instagram options, and `captions do sirf LinkedIn aur X ke` means just those two platforms. `In captions ko short karo` revises the existing set; it is not a new full-platform command.
    An explicit per-image/per-slide caption request instead maps one distinct labeled caption to each requested final image in order. It is a text-delivery instruction, not evidence that Instagram offers a native multiple-caption UI/API or that the account has access. Native feature support remains unverified without relevant current evidence; do not require it to draft the requested text.
-4. Return copy directly. Use platform labels for the pack and Title/Description labels for Pinterest. For a single caption omit the platform lecture, variants, media brief and posting slot. Do not add word counts unless asked. Hashtags belong at the end only where useful, not in a mandatory block.
+4. Return copy directly. Use platform labels for the pack, one shared body when Instagram and Facebook are both included, and clearly separate Title and Description blocks for Pinterest. Explicit later separate FB/IG versions still win; a one-platform request remains one caption. For a single caption omit the platform lecture, variants, media brief and posting slot. Do not add word counts unless asked. Hashtags belong at the end only where useful, not in a mandatory block.
 5. Inspect an available image and use supplied notes. If the image is inaccessible, use only the actual description; do not invent location, clothes, travel, mood, production history or results. If neither media nor usable context exists, request the missing image/topic once. Pinterest/WhatsApp account handles are unnecessary for drafting and must not be invented.
 
 ## Platform writing defaults
@@ -61,11 +61,3 @@ Use these as scoped evidence, not a secret viral formula. The ranges and platfor
 | [WhatsApp: Status](https://blog.whatsapp.com/new-ways-to-enjoy-whatsapp-status) (7 February 2023) | Status is a personal update surface for contacts, supports photos/text and has audience controls. The short caption range is an editorial choice, not a sourced length limit. |
 
 No live account dashboard, private feed, original viral-post performance experiment or new analytics integration was inspected in this update. An Instagram search-explainer fetch was rate-limited and is not used as verified evidence. No ad-only best-performing caption statistic is generalized to organic posts.
-
-## 1–2 November 2026 user routing overrides
-
-- Pinterest must always be delivered as two clearly separate fields/blocks: **Pinterest Title** and **Pinterest Description**. Never merge them into one paragraph.
-- Instagram and Facebook use **one shared caption** when both are requested together. Write it so the same copy works natively on both. Do not create separate Instagram and Facebook captions unless Manik explicitly asks for separate versions.
-- Therefore bare `captions do` currently yields: X, LinkedIn, Pinterest Title + Pinterest Description, Instagram/Facebook shared caption, and WhatsApp. Platform-specific factual constraints still apply.
-
-Current official research checked 2 November 2026: Facebook introduced user-controlled natural-language interest tuning for Feed/Reels on 13 October 2026. Treat this as evidence that semantic topic relevance and audience interest remain important, **not** as a viral-caption formula or a reason to stuff keywords. No guaranteed reach rule is inferred.

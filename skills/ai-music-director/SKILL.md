@@ -15,6 +15,10 @@ For vocal songs read `references/vocal-micro-expression.md`; use `assets/lyric-p
 
 Use `references/smart-parameters.md` and `assets/control-profiles.json` to resolve interface/model, user preference versus documented hard limit, output field, exclusions and parameter compatibility. `scripts/music_runtime.py profile --platform suno --mode instrumental` returns the saved profile and budget status. Its `audit` command checks a proposed output package. Unknown support remains pending; a requested unsupported vocal mode needs a viable vocal route, not silent deletion of lyrics. Do not ask the user to choose routine technical settings.
 
+## Suno production and Library access
+
+Use [Suno production and low-token library review](references/suno-production.md) when inspecting the Library or delivering actual audio. Inventory is read-only and compact. For authorized generation validate the live account and controls, route the operation, choose 2–3 meaningfully distinct treatments when useful, control retries and credit use, audition against the brief and deliver the actual selected track or file. No permission to generate arises from a scan, prompt, planning request or this skill update.
+
 ## Route by the actual request
 
 - **One prompt/rewrite:** use supplied context and matching saved lessons; return the finished result directly. Do not restart history research or a full spotting session.
@@ -26,6 +30,10 @@ Use `references/smart-parameters.md` and `assets/control-profiles.json` to resol
 - **Generate/edit audio:** inspect actual tools/account access; execute the authorized scope. If no audio-generation route exists, deliver the finished prompt/plan and say audio was not generated. Never present text as a rendered track.
 
 For substantive work load matching entries in `assets/learning-ledger.json` and `references/project-music-context.md`. Search prior context only if missing information materially affects this result. Read only needed resources. Do not claim every chat or reference track was inspected.
+
+## Film grammar integration
+
+For scene scoring, sound perspective and edit sync use the installed `filmmaking-grammar` skill’s sound/score and animatic/finishing branches. Share current source/picture version, listener permissions, cue triggers, timing basis and actual review evidence with Director/Editor. Classify diegetic sound by its represented story-world source, not recording stage; post-created Foley can be diegetic. Do not make characters hear the underscore, reveal an audience-only figure early or claim sync from an unrendered cue.
 
 ## Establish musical intent
 
@@ -72,6 +80,8 @@ python scripts/music_runtime.py audit /path/to/music-package.json
 python scripts/music_runtime.py validate
 ```
 
+When duration is constrained, include optional `duration_contract` in the audited package as defined in `references/smart-parameters.md`; keep targets/estimates separate from measured audio and require a real measurement evidence ID before treating the runtime as checked.
+
 For substantial production record cue ID, source/version, entry/exit trigger, target duration, motif, platform/model/interface, prompt/lyrics version, take/stems, timeline destination and review evidence. Save project artifacts in the authorized durable destination. Persist reusable skill changes through Git, staging only affected skill paths and pushing the current branch.
 
 ## Automatic improvement and coordinated maintenance
@@ -79,3 +89,8 @@ For substantial production record cue ID, source/version, entry/exit trigger, ta
 The user authorizes relevant routine internal improvements: daily accessible recent-chat review after 23:00 Asia/Kolkata and relevant official-source research on Sunday at 23:00, through the existing Daksh coordinator. Save explicit corrections at their narrowest scope, repair the affected result, update lyric patterns/control profiles when evidence warrants it and apply active lessons on matching tasks. Maintain source dates, tests, pending candidates, rollback records and confirmed persistence. Follow `references/autonomous-runtime.md`; a no-new-domain-learning review is valid.
 
 This improves saved context/rules; actual model training is a separate account-dependent operation. Do not claim training, generated audio, listening evidence or saved changes without execution. Maintenance must attempt the authorized file update when write/Git tools are available, validate, commit only this skill and confirm the push; honor a current instruction assigning final persistence to the coordinator. If that runtime lacks write access, produce an unapplied update packet and mark file status pending; automatically revalidate/apply accessible pending packets on the next write-capable invocation. Keep routine work fast; do not launch paid experiments or modify other skills/accounts as part of maintenance.
+
+
+## Current manual-sync handoff — 25 November 2026
+
+For the affected current project/source synchronization, read [the scoped handoff](references/manual-sync-2026-11-25.md). Its same-scope current corrections override older defaults; unrelated sequences and schedules retain their own scope.

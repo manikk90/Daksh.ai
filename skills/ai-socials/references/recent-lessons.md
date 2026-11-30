@@ -1,5 +1,15 @@
 # Recent lessons, through 23 October 2026
 
+## Manual review — 24 November 2026
+
+The user instructed `sab auto update rok do` on 14 November. The existing Daksh maintenance automation was verified paused on 24 November; this manual `upgrade kro khud ko` request updates instructions without restarting it. Earlier nightly/Sunday scheduling text is superseded. Source: retrieved direct user message and live automation state; no full account archive was read.
+
+In this chat, the 8 November orange portrait underwent two face-match corrections. For that selected output, the latest supplied close-up is the primary identity reference; earlier generated portraits are composition/lighting references, not proof of identity. Keep the orange half-sleeve T-shirt and reference shot. Compare width/shape of face and jaw, eyes, nose, lips, hairline and moustache/beard pattern in the actual output. A side-profile or deep shadow can limit visible identity; do not claim an exact match from a prompt or one generated result alone. This rule refines existing identity QC and does not make an orange outfit or no-glasses treatment universal. Source: direct messages and inspected references/output in this conversation; no external likeness metric or user approval of the final match.
+
+On 10 November, a selected pasta photo requested editing and a background change. Preserve the actual pasta, green peas, sauce, plate and spoon while cleaning the background and correcting the food shot. Avoid inventing garnish or a different dish. This is an asset-specific illustration of source-role separation, not a default dark-wood background for future food photos. Source: direct user request and visually inspected source/output in this conversation; no user preference for a permanent food style was stated.
+
+The 20 November LinkedIn role-copy request and 22 November authorized likes are distinct workflows: draft role text against the selected role's actual details; live likes require an explicit scoped action and observed account state. Neither is proof of a published post, permanent liking preference or performance lift. Source: retrieved user-message summaries; original LinkedIn account/post state was not inspected in this manual review.
+
 ## Historical aspect-ratio correction recovered 29 October
 
 Retrieved4October2026 user summary: make the selected image4:5 without cropping, fit the existing image and generate matching side space. For that request preserve the complete original subject/composition and identity; extend only the authorized canvas space, then verify actual4:5 dimensions and the real image. Do not apply a crop-to-fill shortcut or claim native detail recovery. Boundary: an explicitly requested crop in another task remains valid, and a no-regeneration collage does not authorize generative extension. Text-only review establishes the instruction, not a finished resize or visual match.
@@ -67,3 +77,36 @@ Sources: retrieved user-summary c0 in the 24–27 October gap lookup, plus the r
 ## 30 October selected duck photograph
 
 Honor the selected source's requested30% zoom, clearer framing of already-present flying ducks and lighting correction; retain unrequested source identity/content. This is a photo-local edit request, not a new batch default. No bird count/species, guessed crop anchor or restored-detail claim follows from missing media. Source: supplied Ai socials user excerpt, reviewed30October; assistant image-ready report remains uninspected. Example: preserve existing flying ducks through the zoom. Boundary: a different explicit no-crop request still keeps its full image. Validation: text/source scope only; original/output crop, likeness, clarity and lighting QA pending.
+
+## Current caption grouping —1–2November user correction
+
+When FB and Instagram are both included, use one shared caption that fits both; an explicit later separate-variant request wins. Keep Pinterest Title and Description in separate copyable fields. Full pack is5 groups covering6 platforms; singular caption do stays Instagram. Source: supplied user excerpts and dated user summaries. This updates delivery formatting, not publishing/analytics support. Preserve requested image identity, pose, expression, texture and outfit locally; the3November correction asks to retain the user's actual source clothes; the later supplied clarification says that source had a black T-shirt. This does not authorize outfit redesign or make every later photo black-shirted. Actual likeness/crop/output remains uninspected.
+
+## 5 November selected two-photo anatomy/pose correction
+
+Current supplied user excerpts: keep the photo natural, correct both hands' shape, make2photos and match biceps to the original. Retrieved user summaries corroborate U5Nov14:51:17Z (two/natural/reduce),14:55:27Z (both hands) and15:01:29Z (twophotos/original biceps). Use the applicable selected source/pose reference to preserve actual arm/biceps proportions and hand/finger shape; preserve unrequested pose/contact and identity by the existing edit-scope default; correct prior exaggeration without inventing measurements or a generic smaller-body preset. Produce two separate finals with a source/output mapping when authorized editing is executed. Do not substitute one collage, duplicate one image or claim two source-matched results from file count alone.
+
+Example: compare each final against its applicable selected original/pose reference for hand geometry, arm proportions and natural appearance. Boundary: this is the selected Nov5 brief, not every future image; a later explicit pose/body-size change governs its own target. Exact selected original/reference/output pairings and image/anatomy/likeness QA remain pending: no images were inspected or generated in maintenance. Earlier black-T-shirt clarification belongs to its own source portrait; do not impose it on this two-photo set. Source type: supplied user excerpts plus retrieved user-message summaries, not assistant output claims. Validation: source/text boundaries only; media comparison required for visual success.
+
+The request establishes two final photos, not by itself two different original identities or a specific source-to-output pairing. Resolve the actual supplied source/pose mapping when those images are inspected.
+
+## 6 November selected phone/hand removal
+
+Source: dated retrieved user-message summary U2026-11-06T04:02:45Z (09:32:45 Asia/Kolkata), corroborated by broad and focused retrieval. The request removes the phone and hand on the phone from the selected image and says `granny`. Exact selected asset and intended meaning of that word are unresolved; raw transcript/images were not inspected. Do not promote a retrieval paraphrase into a verbatim quote.
+
+Resolve the selected image first. Remove only its requested phone and phone-associated hand, treating this as a local explicit exception to unrequested hand/contact preservation. Preserve other visible hands, identity, source proportions, pose, clothing, crop and other outputs outside the requested region. The Nov5 two-final-photo count establishes neither this selection nor a source/output pairing.
+
+Example: retain an unrelated hand while removing the selected phone and the hand on it. Boundary: do not remove all hands, edit the whole prior set, or claim natural anatomy/likeness/removal from filenames or text. `Granny` stays unresolved; grain/texture is only a proposed interpretation, not an approved global style or an instruction to change age. A distinct explicit texture/age request may govern its own scope. Validation is text/source scope only; original/output comparison and style clarification remain pending.
+
+## 7 November selected poster and separate emoji
+
+Source: supplied user excerpts plus retrieved user summary U2026-11-07T04:50:56Z. For this poster use9:16, fix the Laddu Gopal title from images2–3 and remove other informational copy, retaining the corrected title and only Stage AI Studio at the top. Resolve the numbered attachment roles before execution; title references do not supply faces or full composition. Example: keep requested title/top branding while removing other info. Boundary: this does not change the series16:9 default or another poster. Actual title mapping, pixels, legibility and ratio QA remain pending.
+
+The separate supplied emoji excerpt, corroborated U05:48:17Z/05:51:00Z, requests the actual own face and bottom text `kya baat h sir g`. Existing identity/reference QC already covers this; do not create a new face policy or mistake `ok krdo` for output approval. No poster or emoji media inspected/generated. Validation: source/text boundaries only; actual checks recorded in learning ledger.
+
+
+## 8 November selected portrait batches and poster variants
+
+Source: supplied direct Ai socials excerpts plus dated retrieved user-summary pointers U08:15:21Z, U12:31:54Z and U14:50:14Z. In the selected five-photo batch improve composition, remove specs in each selected photo and keep the kurta light pink. The separate orange portrait keeps its own reference lighting, texture, composition and shot, with Manik's facial identity and latest half-sleeve T-shirt correction. Face identity and style references have separate roles; repeated face-match corrections leave actual likeness QA pending until inspected.
+
+The More Saware vertical9:16 poster and later separately requested horizontal16:9 version remain two scoped outputs. Example: do not transfer the orange half-sleeve outfit to the five kurta photos, or use the poster ratio as a portrait/series default. Boundary: the old same-glasses brief cannot override this remove-specs batch; no universal no-glasses preference follows. Actual source/output maps, appearance, pixel dimensions and delivery were not inspected; filenames do not prove success. Validation: same-context source/text scope review only, with three positive briefs and two cross-brief negative cases.

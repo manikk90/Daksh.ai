@@ -1,0 +1,14 @@
+interface:
+  display_name: AI Art Direction
+  short_description: Story-led visual worlds, concepts and shot design
+  default_prompt: Use $ai-art-direction to develop a story-led visual concept, practical
+    design rules and frame-specific prompts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -26,6 +26,13 @@ Populate `required_output_ids` with the authorized deliverables at coverage plan
 
 Use overlays with aligned camera references where possible. Compare landmark positions, silhouettes and occlusion rather than expecting all textured pixels to match a gray blockout. Inspect significant texture/detail locks against the approved appearance reference. Keep any numerical alignment metrics tied to an actual recorded method.
 
+## Large-area layout checks
+
+- Trace each required story route in the saved model and the master plan to the same threshold. Check junction contact and grade, gate clearances and obstructions along the approach, including original buildings and recently added infill. Check sampled route surface support and actor/vehicle requirements only to the extent the model and method allow.
+- Inspect a master top view for occupancy, open edges and gaps, a district view for the surrounding frontage mix, and gate-level views or cutaways for the actual interface. Compare building mass, height and setbacks as well as lot outlines. A ring of uniformly tiny background buildings or an empty buffer around an in-settlement home fails the requested street context. Judge intentional gaps using the brief.
+- Compare actual saved geometry and exported views at changed boundaries. Verify that marked deletions are absent from the current model and every relevant output, moved sites land at the new coordinates, and adjacent viewpoints still carry the same geometry. Before reusing a render, check whether its sightline crosses an affected district or changed background.
+- Record evidence separately for network connection, modeled clearance/support and visual context. When only a 2D plan is available, check its route topology and mark model, clearance and rendered-view inspection pending. Use the shared spatial contract's existing evidence distinctions.
+
 ## Critical failures
 
 Do not deliver an approved pack with any of these unresolved:
