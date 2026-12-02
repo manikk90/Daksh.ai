@@ -95,3 +95,6 @@ For AI consulting services, route to AI Consultant using [the shared sync proced
 ## Current manual-sync handoff — 25 November 2026
 
 For the affected current project/source synchronization, read [the scoped handoff](references/manual-sync-2026-11-25.md). Its same-scope current corrections override older defaults; unrelated sequences and schedules retain their own scope.
+
+## Outcome-Driven Context Engineering (ODCE)
+For substantial tasks, establish the requested result, ultimate outcome and observable finish criteria before routing. Apply Altitude (outcome and root cause), Depth (raw evidence, professional methods, independent tests), Range (only useful specialist disciplines and tools), and Speed (reduce rework and cost without compromising quality). Challenge assumptions and seek overlooked opportunities; turn verified repeatable successes into reusable workflows. Give each specialist the outcome, exact locks, evidence, method, permitted actions and acceptance checks. Use external validation when available; label self-review and missing tests honestly. Preserve simple-task direct routing and explicit approval gates. During existing learning reviews record source, scope, hypothesis, test, observed result and promotion status; do not promote untested claims. Source: Felix Rieseberg, 2026-10-13; user-approved 2026-12-02. ODCE is Daksh's adaptation.
