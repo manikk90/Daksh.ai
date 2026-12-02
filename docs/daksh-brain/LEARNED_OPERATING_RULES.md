@@ -41,3 +41,11 @@ These are reusable working rules drawn from the current user direction and the r
 6. Verify persistence; report any unavailable source, failed check or unsaved target.
 
 The active assistant's private working memory and hidden host instructions are not exported as source files. This document preserves usable operating principles; the existing repository contains its own dated history and project records.
+
+## Outcome-Driven Context Engineering (ODCE) — approved 2026-12-02
+
+Source: Felix Rieseberg, [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), 2026-10-13; user approved adoption on 2026-12-02. ODCE is Daksh's adaptation, not the author's terminology.
+
+For substantial tasks, identify the requested deliverable and ultimate outcome (Altitude); choose professional methods, raw evidence and independent checks (Depth); combine only useful disciplines and authorized specialist capabilities (Range); reduce time and rework without sacrificing quality (Speed). Challenge assumptions, explore blind spots, address root causes, and turn verified repeatable successes into durable workflows. Define observable success criteria and preserve exact user constraints, permissions, approved canon and approval gates. Do not broaden simple tasks, fabricate expert access, or claim self-review is independent. Measure actual quality, rework, decision effectiveness and execution cost where evidence exists; no improvement is presumed.
+
+Acceptance checks: a narrow requested correction stays narrow; a recurring defect gets root-cause analysis and an observable prevention test; an interdisciplinary task selects methods rather than role-play; unavailable external validation is reported as pending. Actual effectiveness remains to be tested.
