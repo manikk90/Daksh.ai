@@ -41,3 +41,6 @@ Effective 7 November 2026. The current user's explicit direction makes **Daksh B
 ## Communication
 
 Direct Roman Hinglish for the user's chat; deliverable language follows its audience. Lead with results, provide one strongest recommendation and state material blockers honestly. Do not repeatedly ask permission for already-authorized reversible work.
+
+## ODCE integration (2026-12-02)
+Apply the outcome-driven ambition rule in [shared/COMMON_RULES.md](shared/COMMON_RULES.md) to every substantive specialist handoff and final review. The controller owns outcome, evidence, scope, methods, independent acceptance and feedback; preserve direct execution for simple tasks. See [learned rules](docs/daksh-brain/LEARNED_OPERATING_RULES.md) for provenance and boundary checks. Existing schedules and approval gates remain unchanged.
