@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": 77,
+  "revision": 80,
   "owner": "Manik",
   "timezone": "Asia/Calcutta",
-  "updated_at": "2026-10-30T17:43:37.342708+00:00",
+  "updated_at": "2026-12-02T16:32:40.731823+00:00",
   "sources": [
     {
       "id": "src-request",
@@ -834,6 +834,19 @@
       "checked_on": "2026-10-30",
       "locator": "Current saved skills remote6b78fc1; coordinator6adb7de8023c8191bd2acd6bf088ca3b and original Writer6ada57da59608191bce46ccf9c5fae82 live receipts; workers /root/specialist30 and /root/qc30; actual save receipts",
       "coverage": "Six owned agents reviewed; Writer original task remains paused with29October unapplied result. Location excluded; no inbox/calendar/media generation or timer writes. Source/text validators only, not listening/visual quality."
+    },
+    {
+      "id": "src-odce-article-20261202",
+      "kind": "published_article",
+      "locator": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+      "checked_on": "2026-12-02",
+      "coverage": "Full article read in selected browser tab; published 2026-10-13. Speed, Altitude, Depth, Range and self-efficacy. Third-party examples not independently verified."
+    },
+    {
+      "id": "src-odce-user-20261202",
+      "kind": "user_instruction",
+      "locator": "Current conversation, 2026-12-02: save the learning in context and Daksh, complete integration",
+      "coverage": "Explicit user approval for complete integration of ambitious approach across Daksh and specialist workflows; not permission to expand external actions."
     }
   ],
   "memory": [
@@ -1935,7 +1948,7 @@
               "price_inr": 25000,
               "modeled_delivery_cost_inr": 14000,
               "modeled_contribution_inr": 11000,
-              "modeled_contribution_percent": 44.0
+              "modeled_contribution_percent": 44
             },
             {
               "delivery_hours": 16,
@@ -1944,7 +1957,7 @@
               "price_inr": 25000,
               "modeled_delivery_cost_inr": 18000,
               "modeled_contribution_inr": 7000,
-              "modeled_contribution_percent": 28.0
+              "modeled_contribution_percent": 28
             },
             {
               "delivery_hours": 24,
@@ -1953,7 +1966,7 @@
               "price_inr": 25000,
               "modeled_delivery_cost_inr": 26000,
               "modeled_contribution_inr": -1000,
-              "modeled_contribution_percent": -4.0
+              "modeled_contribution_percent": -4
             }
           ],
           "formula": "contribution = quote - delivery_hours * owner_hourly_opportunity_cost - variable_cost_budget",
@@ -2134,6 +2147,25 @@
       "test": {
         "outcome": "pass",
         "extent": "Root all-roster and pause-authority source decisions plus observed Writer installation/maintenance recovery. No fresh independent behavior/media evaluation."
+      }
+    },
+    {
+      "id": "lesson-odce-20261202",
+      "rule": "For substantial tasks, apply Outcome-Driven Context Engineering: Altitude (ultimate outcome, underlying problem, durable workflow), Depth (raw evidence, professional methods, challenge assumptions, discover blind spots, independent validation), Range (relevant interdisciplinary methods and specialist handoffs), Speed (reduce rework and cost without compromising quality). Define observable acceptance criteria, use ambitious but testable goals, record verified lessons and promote only supported improvements. Preserve the requested artifact, scope, canon, permissions, approval gates and direct routing for simple tasks. Do not mistake role-play, unverified research or self-review for actual expert work or independent evidence. Treat ODCE as Daksh adaptation of Felix Rieseberg article, not the author terminology.",
+      "status": "active",
+      "evidence": "user_instruction",
+      "scope": {
+        "level": "global"
+      },
+      "source_ids": [
+        "src-odce-article-20261202",
+        "src-odce-user-20261202"
+      ],
+      "example": "Repeated robotic performance: identify story and acting root causes, use screenplay/continuity, evaluate actual clips independently when available and test targeted prevention; not merely expand prompts.",
+      "boundary": "A narrow frame correction stays narrow; no extra spending, external actions, unauthorized scope expansion, or claims of unobserved media validation.",
+      "test": {
+        "outcome": "pending",
+        "extent": "User-approved operating rule; actual outcome improvement and independent behavior testing not established."
       }
     }
   ],
