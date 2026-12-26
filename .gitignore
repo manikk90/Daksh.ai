@@ -13,3 +13,6 @@ __pycache__/
 # Private production work and exported media live outside committed source.
 projects/
 exports/
+
+# Local Waza binary (not committed)
+.waza-bin/

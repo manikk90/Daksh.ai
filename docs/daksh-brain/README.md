@@ -31,6 +31,7 @@ flowchart TB
 | All discovered skills, tool families and activation limits | [Skills and tools](SKILLS_AND_TOOLS.md), [complete skill table](../../catalog/SKILLS.md) |
 | What is learned, how provenance works, conflict and promotion rules | [Memory and learning](MEMORY_AND_LEARNING.md) |
 | Reproducible local commands, operations and failure runbooks | [Operations](OPERATIONS.md) |
+| Optional Waza offline evaluation harness | [Waza installation and smoke checks](WAZA_EVALS.md) |
 | Reusable lessons and working preferences that shape the system | [Learned operating rules](LEARNED_OPERATING_RULES.md) |
 | Source dates, licensing, omissions and migration decisions | [Coverage and provenance](COVERAGE_AND_PROVENANCE.md) |
 | Check results for this edition | [Validation report](VALIDATION_REPORT.md) |
